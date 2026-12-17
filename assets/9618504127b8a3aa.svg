@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" font-family="Inter, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1536" height="1024" fill="#ffffff"/>
+
+  <!-- Main Plot Frame -->
+  <g id="main-plot-frame">
+    <rect x="76" y="18" width="1432" height="876" fill="none" stroke="#000000" stroke-width="4"/>
+  </g>
+
+  <!-- Main Axes Ticks and Labels -->
+  <g id="main-axes">
+    <!-- X-axis ticks and labels -->
+    <line x1="76" y1="894" x2="76" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="76" y="946" font-size="30" text-anchor="middle" fill="#000000">20</text>
+
+    <line x1="296" y1="894" x2="296" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="296" y="946" font-size="30" text-anchor="middle" fill="#000000">30</text>
+
+    <line x1="516" y1="894" x2="516" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="516" y="946" font-size="30" text-anchor="middle" fill="#000000">40</text>
+
+    <line x1="736" y1="894" x2="736" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="736" y="946" font-size="30" text-anchor="middle" fill="#000000">50</text>
+
+    <line x1="956" y1="894" x2="956" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="956" y="946" font-size="30" text-anchor="middle" fill="#000000">60</text>
+
+    <line x1="1176" y1="894" x2="1176" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="1176" y="946" font-size="30" text-anchor="middle" fill="#000000">70</text>
+
+    <line x1="1396" y1="894" x2="1396" y2="910" stroke="#000000" stroke-width="3"/>
+    <text x="1396" y="946" font-size="30" text-anchor="middle" fill="#000000">80</text>
+
+    <!-- X-axis title -->
+    <g class="scivector-math" data-latex="2\theta\ (^\circ)" data-x="792" data-y="1002" data-font-size="38" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="2θ (°)" transform="translate(745.7616, 1002) scale(0.038)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g><g data-mml-node="mi" transform="translate(500,0)"><path data-c="1D703" d="M35 200Q35 302 74 415T180 610T319 704Q320 704 327 704T339 705Q393 701 423 656Q462 596 462 495Q462 380 417 261T302 66T168 -10H161Q125 -10 99 10T60 63T41 130T35 200ZM383 566Q383 668 330 668Q294 668 260 623T204 521T170 421T157 371Q206 370 254 370L351 371Q352 372 359 404T375 484T383 566ZM113 132Q113 26 166 26Q181 26 198 36T239 74T287 161T335 307L340 324H145Q145 321 136 286T120 208T113 132Z"/></g><g data-mml-node="mtext" transform="translate(969,0)"><path data-c="A0" d=""/></g><g data-mml-node="msup" transform="translate(1219,0)"><g data-mml-node="mo"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="mo" transform="translate(422,363) scale(0.707)"><path data-c="2218" d="M55 251Q55 328 112 386T249 444T386 388T444 249Q444 171 388 113T250 55Q170 55 113 112T55 251ZM245 403Q188 403 142 361T96 250Q96 183 141 140T250 96Q284 96 313 109T354 135T375 160Q403 197 403 250Q403 313 360 358T245 403Z"/></g></g><g data-mml-node="mo" transform="translate(2044.6,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+
+    <!-- Y-axis title -->
+    <text x="44" y="456" font-size="38" text-anchor="middle" fill="#000000" transform="rotate(-90 44 456)">Intensity (a.u.)</text>
+  </g>
+
+  <!-- Main XRD Patterns -->
+  <g id="main-patterns">
+    <!-- Doped-10% (Red) -->
+    <path d="M 76 580 L 540 580 C 560 580 570 578 580 578 C 590 578 594 560 598 480 C 602 400 606 480 610 560 C 614 578 620 580 640 580 L 720 580 C 730 580 735 578 740 578 C 745 578 748 560 752 530 C 756 500 760 560 764 578 C 768 580 775 580 790 580 L 1000 580 C 1010 580 1015 578 1020 578 C 1025 578 1028 560 1032 530 C 1036 500 1040 560 1044 578 C 1048 580 1055 580 1070 580 L 1220 580 C 1230 580 1235 578 1240 578 C 1245 578 1248 560 1252 535 C 1256 510 1260 560 1264 578 C 1268 580 1275 580 1290 580 L 1508 580" fill="none" stroke="#e60000" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Doped-5% (Green) -->
+    <path d="M 76 678 L 540 678 C 560 678 570 676 580 676 C 590 676 594 658 598 578 C 602 498 606 578 610 658 C 614 676 620 678 640 678 L 720 678 C 730 678 735 676 740 676 C 745 676 748 658 752 628 C 756 598 760 658 764 676 C 768 678 775 678 790 678 L 1000 678 C 1010 678 1015 676 1020 676 C 1025 676 1028 658 1032 628 C 1036 598 1040 658 1044 676 C 1048 678 1055 678 1070 678 L 1220 678 C 1230 678 1235 676 1240 676 C 1245 676 1248 658 1252 633 C 1256 608 1260 658 1264 676 C 1268 678 1275 678 1290 678 L 1508 678" fill="none" stroke="#008000" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Pristine (Blue) -->
+    <path d="M 76 776 L 540 776 C 560 776 570 774 580 774 C 590 774 594 756 598 676 C 602 596 606 676 610 756 C 614 774 620 776 640 776 L 720 776 C 730 776 735 774 740 774 C 745 774 748 756 752 726 C 756 696 760 756 764 774 C 768 776 775 776 790 776 L 1000 776 C 1010 776 1015 774 1020 774 C 1025 774 1028 756 1032 726 C 1036 696 1040 756 1044 774 C 1048 776 1055 776 1070 776 L 1220 776 C 1230 776 1235 774 1240 774 C 1245 774 1248 756 1252 731 C 1256 706 1260 756 1264 774 C 1268 776 1275 776 1290 776 L 1508 776" fill="none" stroke="#0000e6" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main Pattern Labels -->
+  <g id="main-labels">
+    <text x="1410" y="530" font-size="32" font-weight="bold" text-anchor="middle" fill="#000000">Doped-10%</text>
+    <text x="1410" y="628" font-size="32" font-weight="bold" text-anchor="middle" fill="#000000">Doped-5%</text>
+    <text x="1410" y="726" font-size="32" font-weight="bold" text-anchor="middle" fill="#000000">Pristine</text>
+  </g>
+
+  <!-- Peak Labels and Reference Bars -->
+  <g id="peak-labels">
+    <!-- (111) -->
+    <text x="602" y="832" font-size="28" text-anchor="middle" fill="#000000">(111)</text>
+    <line x1="602" y1="846" x2="602" y2="894" stroke="#808080" stroke-width="5"/>
+
+    <!-- (200) -->
+    <text x="752" y="832" font-size="28" text-anchor="middle" fill="#000000">(200)</text>
+    <line x1="752" y1="846" x2="752" y2="894" stroke="#808080" stroke-width="5"/>
+
+    <!-- (220) -->
+    <text x="1032" y="832" font-size="28" text-anchor="middle" fill="#000000">(220)</text>
+    <line x1="1032" y1="846" x2="1032" y2="894" stroke="#808080" stroke-width="5"/>
+
+    <!-- (311) -->
+    <text x="1252" y="832" font-size="28" text-anchor="middle" fill="#000000">(311)</text>
+    <line x1="1252" y1="846" x2="1252" y2="894" stroke="#808080" stroke-width="5"/>
+  </g>
+
+  <!-- Dashed Highlight Box around (111) -->
+  <g id="highlight-box">
+    <rect x="556" y="462" width="96" height="330" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="10,6"/>
+  </g>
+
+  <!-- Arrow from Highlight Box to Inset -->
+  <g id="inset-arrow">
+    <line x1="652" y1="462" x2="776" y2="344" stroke="#000000" stroke-width="4" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <!-- Inset Plot -->
+  <g id="inset-plot">
+    <!-- Inset Frame -->
+    <rect x="832" y="30" width="656" height="320" fill="#ffffff" stroke="#000000" stroke-width="3.5"/>
+
+    <!-- Inset Title (111) -->
+    <text x="896" y="82" font-size="34" font-weight="bold" text-anchor="middle" fill="#000000">(111)</text>
+
+    <!-- Peak Shift Annotation -->
+    <line x1="1110" y1="88" x2="1020" y2="88" stroke="#000000" stroke-width="3.5" marker-end="url(#arrowhead)"/>
+    <text x="1170" y="68" font-size="26" text-anchor="middle" fill="#000000">Peak shift</text>
+    <text x="1170" y="98" font-size="26" text-anchor="middle" fill="#000000">(to lower 2θ)</text>
+
+    <!-- Inset Y-axis label -->
+    <text x="808" y="190" font-size="28" text-anchor="middle" fill="#000000" transform="rotate(-90 808 190)">Intensity (a.u.)</text>
+
+    <!-- Inset X-axis ticks and labels -->
+    <line x1="832" y1="350" x2="832" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="832" y="388" font-size="22" text-anchor="middle" fill="#000000">42.5</text>
+
+    <line x1="932" y1="350" x2="932" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="932" y="388" font-size="22" text-anchor="middle" fill="#000000">43.0</text>
+
+    <line x1="1032" y1="350" x2="1032" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="1032" y="388" font-size="22" text-anchor="middle" fill="#000000">43.5</text>
+
+    <line x1="1132" y1="350" x2="1132" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="1132" y="388" font-size="22" text-anchor="middle" fill="#000000">44.0</text>
+
+    <line x1="1232" y1="350" x2="1232" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="1232" y="388" font-size="22" text-anchor="middle" fill="#000000">44.5</text>
+
+    <line x1="1332" y1="350" x2="1332" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="1332" y="388" font-size="22" text-anchor="middle" fill="#000000">45.0</text>
+
+    <line x1="1432" y1="350" x2="1432" y2="362" stroke="#000000" stroke-width="2.5"/>
+    <text x="1432" y="388" font-size="22" text-anchor="middle" fill="#000000">45.5</text>
+
+    <!-- Inset X-axis title -->
+    <g class="scivector-math" data-latex="2\theta\ (^\circ)" data-x="1160" data-y="420" data-font-size="28" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="2θ (°)" transform="translate(1125.9296, 420) scale(0.028)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g><g data-mml-node="mi" transform="translate(500,0)"><path data-c="1D703" d="M35 200Q35 302 74 415T180 610T319 704Q320 704 327 704T339 705Q393 701 423 656Q462 596 462 495Q462 380 417 261T302 66T168 -10H161Q125 -10 99 10T60 63T41 130T35 200ZM383 566Q383 668 330 668Q294 668 260 623T204 521T170 421T157 371Q206 370 254 370L351 371Q352 372 359 404T375 484T383 566ZM113 132Q113 26 166 26Q181 26 198 36T239 74T287 161T335 307L340 324H145Q145 321 136 286T120 208T113 132Z"/></g><g data-mml-node="mtext" transform="translate(969,0)"><path data-c="A0" d=""/></g><g data-mml-node="msup" transform="translate(1219,0)"><g data-mml-node="mo"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="mo" transform="translate(422,363) scale(0.707)"><path data-c="2218" d="M55 251Q55 328 112 386T249 444T386 388T444 249Q444 171 388 113T250 55Q170 55 113 112T55 251ZM245 403Q188 403 142 361T96 250Q96 183 141 140T250 96Q284 96 313 109T354 135T375 160Q403 197 403 250Q403 313 360 358T245 403Z"/></g></g><g data-mml-node="mo" transform="translate(2044.6,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+
+    <!-- Inset Curves -->
+    <!-- Doped-10% (Red) -->
+    <path d="M 832 190 L 960 190 C 980 190 990 188 1000 185 C 1010 182 1015 170 1020 140 C 1025 110 1030 170 1035 185 C 1040 190 1050 190 1070 190 L 1488 190" fill="none" stroke="#e60000" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Doped-5% (Green) -->
+    <path d="M 832 260 L 960 260 C 980 260 990 258 1000 255 C 1010 252 1015 240 1020 210 C 1025 180 1030 240 1035 255 C 1040 260 1050 260 1070 260 L 1488 260" fill="none" stroke="#008000" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Pristine (Blue) -->
+    <path d="M 832 330 L 960 330 C 980 330 990 328 1000 325 C 1010 322 1015 310 1020 280 C 1025 250 1030 310 1035 325 C 1040 330 1050 330 1070 330 L 1488 330" fill="none" stroke="#0000e6" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Vertical Dashed Peak Position Lines -->
+    <line x1="1020" y1="110" x2="1020" y2="350" stroke="#e60000" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <line x1="1050" y1="180" x2="1050" y2="350" stroke="#008000" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <line x1="1080" y1="250" x2="1080" y2="350" stroke="#0000e6" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+    <!-- Inset Curve Labels -->
+    <text x="1410" y="175" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">Doped-10%</text>
+    <text x="1410" y="245" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">Doped-5%</text>
+    <text x="1410" y="315" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">Pristine</text>
+  </g>
+</svg>
