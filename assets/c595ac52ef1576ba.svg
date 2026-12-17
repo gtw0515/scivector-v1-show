@@ -1,0 +1,516 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9fafc"/>
+      <stop offset="50%" stop-color="#fbfcfe"/>
+      <stop offset="100%" stop-color="#f5f7fb"/>
+    </linearGradient>
+
+    <!-- Compartment Pill Gradient -->
+    <linearGradient id="pill-gray-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eceef2"/>
+      <stop offset="100%" stop-color="#dfe2e8"/>
+    </linearGradient>
+
+    <linearGradient id="pill-nucleus-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dcd9e8"/>
+      <stop offset="100%" stop-color="#cbc7db"/>
+    </linearGradient>
+
+    <!-- Phospholipid Head 3D Gradient -->
+    <radialGradient id="lipid-head-grad" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="55%" stop-color="#c6cbd3"/>
+      <stop offset="100%" stop-color="#8b929e"/>
+    </radialGradient>
+
+    <!-- Phospholipid Bilayer Seamless Pattern (96 units across 1536px) -->
+    <pattern id="bilayer-pattern" x="0" y="184" width="16" height="84" patternUnits="userSpaceOnUse">
+      <rect x="0" y="10" width="16" height="64" fill="#f3f4f6" fill-opacity="0.6"/>
+      <!-- Top tails -->
+      <path d="M 5.4 17 C 4.2 25, 6.8 33, 5.4 41" fill="none" stroke="#9ca3af" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M 10.6 17 C 9.4 25, 12.0 33, 10.6 41" fill="none" stroke="#9ca3af" stroke-width="1.25" stroke-linecap="round"/>
+      <!-- Bottom tails -->
+      <path d="M 5.4 67 C 4.2 59, 6.8 51, 5.4 43" fill="none" stroke="#9ca3af" stroke-width="1.25" stroke-linecap="round"/>
+      <path d="M 10.6 67 C 9.4 59, 12.0 51, 10.6 43" fill="none" stroke="#9ca3af" stroke-width="1.25" stroke-linecap="round"/>
+      <!-- Top & Bottom heads -->
+      <circle cx="8" cy="10" r="6.7" fill="url(#lipid-head-grad)" stroke="#6b7280" stroke-width="1.3"/>
+      <circle cx="8" cy="74" r="6.7" fill="url(#lipid-head-grad)" stroke="#6b7280" stroke-width="1.3"/>
+    </pattern>
+
+    <!-- EGF Ligand Gradient -->
+    <radialGradient id="egf-grad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="45%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </radialGradient>
+
+    <!-- EGFR Receptor Gradient -->
+    <linearGradient id="egfr-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a5d8ff"/>
+      <stop offset="45%" stop-color="#7ec0fa"/>
+      <stop offset="100%" stop-color="#5da9f5"/>
+    </linearGradient>
+
+    <!-- PI3K Deep Blue Gradient -->
+    <linearGradient id="pi3k-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b8cff"/>
+      <stop offset="100%" stop-color="#1565e8"/>
+    </linearGradient>
+
+    <!-- Drug-X Red Gradient -->
+    <linearGradient id="drug-red-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f43f3f"/>
+      <stop offset="100%" stop-color="#d61c1c"/>
+    </linearGradient>
+
+    <!-- Sky Blue Signaling Node Gradient -->
+    <linearGradient id="sky-node-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9ad7ff"/>
+      <stop offset="100%" stop-color="#69bbf7"/>
+    </linearGradient>
+
+    <!-- Pale Blue Gene / PIP2 Gradient -->
+    <linearGradient id="gene-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4ecff"/>
+      <stop offset="100%" stop-color="#a6d7fc"/>
+    </linearGradient>
+
+    <linearGradient id="pip2-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#edf5fc"/>
+      <stop offset="100%" stop-color="#d4e4f4"/>
+    </linearGradient>
+
+    <!-- Regulatory Complex Gray Gradient -->
+    <linearGradient id="tsc-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dcdfe4"/>
+      <stop offset="100%" stop-color="#c3c7cf"/>
+    </linearGradient>
+
+    <!-- Phosphorylation Yellow Gradient -->
+    <radialGradient id="phos-grad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff45c"/>
+      <stop offset="70%" stop-color="#fceb19"/>
+      <stop offset="100%" stop-color="#e5cf00"/>
+    </radialGradient>
+
+    <!-- Nucleus Interior Gradient -->
+    <radialGradient id="nucleus-fill-grad" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f2effb"/>
+      <stop offset="65%" stop-color="#e7e1f7"/>
+      <stop offset="100%" stop-color="#dbd3f2"/>
+    </radialGradient>
+
+    <!-- Nuclear Pore Capsule Gradient -->
+    <linearGradient id="pore-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e7e0f8"/>
+      <stop offset="50%" stop-color="#c3b6e0"/>
+      <stop offset="100%" stop-color="#9e8ec4"/>
+    </linearGradient>
+
+    <!-- Legend Header Gradient -->
+    <linearGradient id="legend-header-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#174a87"/>
+      <stop offset="100%" stop-color="#0f3461"/>
+    </linearGradient>
+
+    <!-- Clip for Legend Header -->
+    <clipPath id="legend-header-clip">
+      <rect x="1162" y="552" width="370" height="458" rx="14"/>
+    </clipPath>
+
+    <!-- Clip for Nucleus Viewport -->
+    <clipPath id="canvas-clip">
+      <rect x="0" y="0" width="1536" height="1024"/>
+    </clipPath>
+
+    <!-- Subtle Drop Shadow for Nodes -->
+    <filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arrow-black" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 Z" fill="#111827"/>
+    </marker>
+
+    <marker id="arrow-small" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1.2 L 9 5 L 1 8.8 Z" fill="#111827"/>
+    </marker>
+
+    <!-- Reusable Nuclear Pore Complex -->
+    <g id="nuclear-pore">
+      <rect x="-7" y="-17" width="14" height="34" fill="#ece7fa"/>
+      <rect x="-15" y="-18" width="12" height="36" rx="6" fill="url(#pore-grad)" stroke="#5c4d80" stroke-width="2"/>
+      <rect x="3" y="-18" width="12" height="36" rx="6" fill="url(#pore-grad)" stroke="#5c4d80" stroke-width="2"/>
+    </g>
+
+    <!-- Reusable Membrane Lipid Anchor for PIP2 / PIP3 -->
+    <g id="pip-anchor">
+      <line x1="-16" y1="0" x2="-16" y2="28" stroke="#374151" stroke-width="2"/>
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#374151" stroke-width="2"/>
+      <line x1="16" y1="0" x2="16" y2="28" stroke="#374151" stroke-width="2"/>
+      <circle cx="-16" cy="0" r="4.5" fill="url(#lipid-head-grad)" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="4.5" fill="url(#lipid-head-grad)" stroke="#374151" stroke-width="1.5"/>
+      <circle cx="16" cy="0" r="4.5" fill="url(#lipid-head-grad)" stroke="#374151" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <!-- Layer 1: Canvas Background -->
+  <g id="layer-background">
+    <rect x="0" y="0" width="1536" height="1024" fill="url(#bg-grad)"/>
+  </g>
+
+  <!-- Layer 2: Plasma Membrane -->
+  <g id="layer-plasma-membrane">
+    <rect x="0" y="184" width="1536" height="84" fill="url(#bilayer-pattern)"/>
+  </g>
+
+  <!-- Layer 3: Nucleus Compartment & Nuclear Envelope -->
+  <g id="layer-nucleus" clip-path="url(#canvas-clip)">
+    <!-- Nuclear Interior -->
+    <ellipse cx="340" cy="1230" rx="529" ry="486" fill="url(#nucleus-fill-grad)"/>
+    <!-- Double Nuclear Membrane -->
+    <ellipse cx="340" cy="1230" rx="535" ry="492" fill="none" stroke="#7c6c9e" stroke-width="3"/>
+    <ellipse cx="340" cy="1230" rx="523" ry="480" fill="none" stroke="#8b7cae" stroke-width="2.5"/>
+    <!-- Inter-membrane faint band -->
+    <ellipse cx="340" cy="1230" rx="529" ry="486" fill="none" stroke="#dcd4ee" stroke-width="9" stroke-opacity="0.55"/>
+    <!-- Crisp Outer & Inner Borders -->
+    <ellipse cx="340" cy="1230" rx="535" ry="492" fill="none" stroke="#705f94" stroke-width="2.6"/>
+    <ellipse cx="340" cy="1230" rx="523" ry="480" fill="none" stroke="#705f94" stroke-width="2.2"/>
+
+    <!-- Nuclear Pore Complexes along the envelope -->
+    <use href="#nuclear-pore" transform="translate(69, 811) rotate(-33)"/>
+    <use href="#nuclear-pore" transform="translate(189, 764) rotate(-17)"/>
+    <!-- Top Central Pore (wider lumen for STAT3 translocation) -->
+    <g transform="translate(341, 744)">
+      <rect x="-13" y="-18" width="26" height="36" fill="#f3f1fb"/>
+      <rect x="-25" y="-19" width="14" height="38" rx="7" fill="url(#pore-grad)" stroke="#5c4d80" stroke-width="2.2"/>
+      <rect x="11" y="-19" width="14" height="38" rx="7" fill="url(#pore-grad)" stroke="#5c4d80" stroke-width="2.2"/>
+    </g>
+    <use href="#nuclear-pore" transform="translate(495, 765) rotate(17)"/>
+    <use href="#nuclear-pore" transform="translate(627, 821) rotate(35)"/>
+    <use href="#nuclear-pore" transform="translate(747, 915) rotate(53)"/>
+  </g>
+
+  <!-- Layer 4: Compartment Labels -->
+  <g id="layer-compartment-labels" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="700" fill="#111827">
+    <!-- Extracellular Space -->
+    <rect x="8" y="10" width="265" height="40" rx="10" fill="url(#pill-gray-grad)" stroke="#cfd3da" stroke-width="1.5"/>
+    <text x="140" y="38" font-size="24" text-anchor="middle">Extracellular Space</text>
+
+    <!-- Plasma Membrane -->
+    <rect x="8" y="205" width="162" height="56" rx="10" fill="url(#pill-gray-grad)" stroke="#9ca3af" stroke-width="1.8"/>
+    <text x="32" y="229" font-size="23" text-anchor="start">Plasma</text>
+    <text x="32" y="253" font-size="23" text-anchor="start">Membrane</text>
+
+    <!-- Cytoplasm -->
+    <rect x="10" y="384" width="165" height="42" rx="10" fill="url(#pill-gray-grad)" stroke="#cfd3da" stroke-width="1.5"/>
+    <text x="92" y="413" font-size="24" text-anchor="middle">Cytoplasm</text>
+
+    <!-- Nucleus -->
+    <rect x="24" y="851" width="151" height="42" rx="10" fill="url(#pill-nucleus-grad)" stroke="#a8a3ba" stroke-width="1.5"/>
+    <text x="100" y="881" font-size="27" text-anchor="middle">Nucleus</text>
+  </g>
+
+  <!-- Layer 5: Receptors & Extracellular Signaling -->
+  <g id="layer-receptors" font-family="Inter, Arial, Helvetica, sans-serif">
+    <!-- EGF Ligand -->
+    <g filter="url(#soft-shadow)">
+      <circle cx="140" cy="122" r="29" fill="url(#egf-grad)" stroke="#0f3a8a" stroke-width="2.5"/>
+      <text x="140" y="130" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">EGF</text>
+    </g>
+
+    <!-- Binds / Activates Arrow -->
+    <path d="M 178 123 Q 238 122 281 145" fill="none" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+    <text x="232" y="88" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Binds /</text>
+    <text x="232" y="110" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Activates</text>
+
+    <!-- EGFR Monomer -->
+    <text x="328" y="92" font-size="24" font-weight="700" fill="#111827" text-anchor="middle">EGFR</text>
+    <g transform="translate(326, 0)" filter="url(#soft-shadow)">
+      <path d="M -23 113                C -29 113, -32 121, -31 130                C -29 144, -18 151, -9 156                L -9 275                A 9 9 0 0 0 9 275                L 9 156                C 18 151, 29 144, 31 130                C 32 121, 29 113, 23 113                C 19 113, 18 119, 17 125                C 15 133, 8 137, 0 137                C -8 137, -15 133, -17 125                C -18 119, -19 113, -23 113 Z" fill="url(#egfr-grad)" stroke="#0f3a6b" stroke-width="2.8" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Dimerization & Autophosphorylation Arrow -->
+    <line x1="373" y1="162" x2="549" y2="162" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+    <text x="456" y="124" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Dimerization &amp;</text>
+    <text x="456" y="147" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Autophosphorylation</text>
+
+    <!-- p-EGFR (EGFR dimer) -->
+    <text x="619" y="49" font-size="26" font-weight="700" fill="#111827" text-anchor="middle">p-EGFR</text>
+    <text x="619" y="76" font-size="23" font-weight="700" fill="#111827" text-anchor="middle">(EGFR dimer)</text>
+
+    <!-- Left Dimer Subunit -->
+    <g transform="translate(586, 0)" filter="url(#soft-shadow)">
+      <!-- Bound EGF -->
+      <circle cx="0" cy="111" r="21" fill="url(#egf-grad)" stroke="#0f3a8a" stroke-width="2.3"/>
+      <!-- Receptor Body -->
+      <path d="M -25 107                C -31 107, -33 117, -31 128                C -28 142, -18 149, -10 155                L -10 301                A 10 10 0 0 0 10 301                L 10 155                C 18 149, 28 142, 31 128                C 33 117, 31 107, 25 107                C 21 107, 20 116, 18 122                C 15 130, 8 134, 0 134                C -8 134, -15 130, -18 122                C -20 116, -21 107, -25 107 Z" fill="url(#egfr-grad)" stroke="#0f3a6b" stroke-width="2.8" stroke-linejoin="round"/>
+      <!-- Phosphorylation Site P -->
+      <circle cx="0" cy="274" r="18" fill="url(#phos-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="0" y="282" font-size="23" font-weight="700" fill="#111827" text-anchor="middle">P</text>
+    </g>
+
+    <!-- Right Dimer Subunit -->
+    <g transform="translate(644, 0)" filter="url(#soft-shadow)">
+      <!-- Bound EGF -->
+      <circle cx="0" cy="111" r="21" fill="url(#egf-grad)" stroke="#0f3a8a" stroke-width="2.3"/>
+      <!-- Receptor Body -->
+      <path d="M -25 107                C -31 107, -33 117, -31 128                C -28 142, -18 149, -10 155                L -10 301                A 10 10 0 0 0 10 301                L 10 155                C 18 149, 28 142, 31 128                C 33 117, 31 107, 25 107                C 21 107, 20 116, 18 122                C 15 130, 8 134, 0 134                C -8 134, -15 130, -18 122                C -20 116, -21 107, -25 107 Z" fill="url(#egfr-grad)" stroke="#0f3a6b" stroke-width="2.8" stroke-linejoin="round"/>
+      <!-- Phosphorylation Site P -->
+      <circle cx="0" cy="274" r="18" fill="url(#phos-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="0" y="282" font-size="23" font-weight="700" fill="#111827" text-anchor="middle">P</text>
+    </g>
+  </g>
+
+  <!-- Layer 6: PI3K / AKT / mTOR Pathway -->
+  <g id="layer-pi3k-pathway" font-family="Inter, Arial, Helvetica, sans-serif">
+    <!-- Arrow: p-EGFR -> PI3K -->
+    <line x1="660" y1="309" x2="794" y2="311" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+    <text x="740" y="298" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Activates</text>
+
+    <!-- PI3K Node -->
+    <g filter="url(#soft-shadow)">
+      <rect x="803" y="280" width="100" height="54" rx="12" fill="url(#pi3k-grad)" stroke="#0f2544" stroke-width="2.8"/>
+      <text x="853" y="316" font-size="27" font-weight="700" fill="#ffffff" text-anchor="middle">PI3K</text>
+    </g>
+
+    <!-- Drug-X Inhibitor -->
+    <g filter="url(#soft-shadow)">
+      <polygon points="742,411 868,411 888,442 868,473 742,473 722,442" fill="url(#drug-red-grad)" stroke="#5c1111" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="805" y="451" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Drug-X</text>
+    </g>
+
+    <!-- Red T-Bar: Drug-X -| PI3K -->
+    <line x1="838" y1="410" x2="840" y2="347" stroke="#ef1b1b" stroke-width="5"/>
+    <line x1="824" y1="347" x2="856" y2="347" stroke="#ef1b1b" stroke-width="5"/>
+    <text x="780" y="380" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Inhibits</text>
+
+    <!-- Arrow: PI3K -> PIP2 -->
+    <line x1="911" y1="294" x2="1067" y2="289" stroke="#111827" stroke-width="3.4" marker-end="url(#arrow-black)"/>
+    <text x="996" y="223" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Catalyzes</text>
+    <text x="1000" y="245" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">PIP2 → PIP3</text>
+
+    <!-- PIP2 Node & Membrane Anchors -->
+    <g transform="translate(1111, 235)">
+      <use href="#pip-anchor"/>
+    </g>
+    <g filter="url(#soft-shadow)">
+      <rect x="1077" y="263" width="69" height="43" rx="20" fill="url(#pip2-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="1111" y="292" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">PIP2</text>
+    </g>
+
+    <!-- Arrow: PIP2 -> PIP3 -->
+    <line x1="1153" y1="288" x2="1217" y2="288" stroke="#111827" stroke-width="3.4" marker-end="url(#arrow-black)"/>
+
+    <!-- PIP3 Node & Membrane Anchors -->
+    <g transform="translate(1263, 235)">
+      <use href="#pip-anchor"/>
+    </g>
+    <g filter="url(#soft-shadow)">
+      <rect x="1226" y="263" width="74" height="44" rx="20" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="1263" y="292" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">PIP3</text>
+    </g>
+
+    <!-- Curved Arrow: PIP3 -> PDK1 (Recruits) -->
+    <path d="M 1239 313 C 1205 335, 1152 331, 1110 331 C 1074 331, 1054 345, 1042 372" fill="none" stroke="#111827" stroke-width="3.4" marker-end="url(#arrow-black)"/>
+    <text x="1007" y="346" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Recruits</text>
+
+    <!-- Curved Arrow: PIP3 -> AKT (Recruits) -->
+    <path d="M 1286 313 Q 1312 339 1311 372" fill="none" stroke="#111827" stroke-width="3.4" marker-end="url(#arrow-black)"/>
+    <text x="1365" y="344" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Recruits</text>
+
+    <!-- PDK1 Node -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="1015" cy="412" rx="54" ry="29" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="1015" y="421" font-size="24" font-weight="700" fill="#111827" text-anchor="middle">PDK1</text>
+    </g>
+
+    <!-- Arrow: PDK1 -> AKT (Phosphorylates) -->
+    <line x1="1075" y1="412" x2="1220" y2="412" stroke="#111827" stroke-width="3.4" marker-end="url(#arrow-black)"/>
+    <text x="1152" y="402" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Phosphorylates</text>
+
+    <!-- AKT Node -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="1288" cy="411" rx="51" ry="28" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="1288" y="420" font-size="26" font-weight="700" fill="#111827" text-anchor="middle">AKT</text>
+    </g>
+
+    <!-- Arrow: PDK1 -> p-AKT -->
+    <line x1="1012" y1="452" x2="1012" y2="511" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+
+    <!-- p-AKT Node -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="998" cy="558" rx="64" ry="31" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="998" y="567" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">p-AKT</text>
+      <!-- Phosphorylation Badge P -->
+      <circle cx="1053" cy="526" r="18" fill="url(#phos-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="1053" y="534" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">P</text>
+    </g>
+
+    <!-- Red T-Bar: p-AKT -| FOXO -->
+    <line x1="925" y1="557" x2="756" y2="557" stroke="#ef1b1b" stroke-width="5"/>
+    <line x1="756" y1="542" x2="756" y2="572" stroke="#ef1b1b" stroke-width="5"/>
+    <text x="842" y="515" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Inhibits</text>
+    <text x="848" y="537" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">nuclear entry</text>
+
+    <!-- FOXO Node -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="679" cy="557" rx="63" ry="31" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="679" y="566" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">FOXO</text>
+    </g>
+
+    <!-- Red T-Bar: p-AKT -| TSC1/TSC2 -->
+    <line x1="982" y1="596" x2="982" y2="639" stroke="#ef1b1b" stroke-width="5"/>
+    <line x1="967" y1="639" x2="997" y2="639" stroke="#ef1b1b" stroke-width="5"/>
+    <text x="1044" y="624" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Inhibits</text>
+
+    <!-- TSC1/TSC2 Regulatory Complex -->
+    <g filter="url(#soft-shadow)">
+      <rect x="891" y="651" width="192" height="57" rx="28" fill="url(#tsc-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="987" y="689" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">TSC1/TSC2</text>
+    </g>
+
+    <!-- Arrow: TSC1/TSC2 -> mTORC1 (Inhibits) -->
+    <line x1="981" y1="719" x2="981" y2="766" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+    <text x="1033" y="747" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Inhibits</text>
+
+    <!-- mTORC1 Node -->
+    <g filter="url(#soft-shadow)">
+      <rect x="895" y="779" width="184" height="59" rx="29" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.4"/>
+      <text x="987" y="817" font-size="28" font-weight="700" fill="#111827" text-anchor="middle">mTORC1</text>
+    </g>
+
+    <!-- Arrow: mTORC1 -> Cell Growth / Protein Synthesis (Promotes) -->
+    <line x1="981" y1="848" x2="981" y2="903" stroke="#111827" stroke-width="3.6" marker-end="url(#arrow-black)"/>
+    <text x="1049" y="878" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Promotes</text>
+
+    <!-- Cell Growth / Protein Synthesis Box -->
+    <g filter="url(#soft-shadow)">
+      <rect x="839" y="920" width="293" height="83" rx="22" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.5"/>
+      <text x="985" y="953" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">Cell Growth /</text>
+      <text x="985" y="983" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">Protein Synthesis</text>
+    </g>
+  </g>
+
+  <!-- Layer 7: STAT3 Nuclear Translocation & Target Genes -->
+  <g id="layer-stat3-pathway" font-family="Inter, Arial, Helvetica, sans-serif">
+    <!-- Cytoplasmic STAT3 -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="341" cy="556" rx="63" ry="31" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="341" y="566" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">STAT3</text>
+    </g>
+
+    <!-- Translocates Dashed Arrow (Cytoplasm -> Nuclear Pore -> Nucleus) -->
+    <line x1="341" y1="595" x2="341" y2="727" stroke="#111827" stroke-width="3.6" stroke-dasharray="10,7" marker-end="url(#arrow-black)"/>
+    <line x1="341" y1="744" x2="341" y2="786" stroke="#111827" stroke-width="3.6" stroke-dasharray="9,6" marker-end="url(#arrow-black)"/>
+    <text x="426" y="669" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Translocates</text>
+
+    <!-- Nuclear STAT3 -->
+    <g filter="url(#soft-shadow)">
+      <ellipse cx="339" cy="822" rx="61" ry="30" fill="url(#sky-node-grad)" stroke="#111827" stroke-width="2.2"/>
+      <text x="339" y="832" font-size="27" font-weight="700" fill="#111827" text-anchor="middle">STAT3</text>
+    </g>
+
+    <!-- Activates transcription Arrow -->
+    <line x1="339" y1="858" x2="339" y2="890" stroke="#111827" stroke-width="3.2" marker-end="url(#arrow-black)"/>
+    <text x="469" y="880" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Activates transcription</text>
+
+    <!-- Branching Transcriptional Arrows -->
+    <line x1="197" y1="902" x2="578" y2="902" stroke="#111827" stroke-width="3"/>
+    <line x1="197" y1="901" x2="197" y2="942" stroke="#111827" stroke-width="3" marker-end="url(#arrow-black)"/>
+    <line x1="392" y1="902" x2="392" y2="942" stroke="#111827" stroke-width="3" marker-end="url(#arrow-black)"/>
+    <line x1="578" y1="901" x2="578" y2="942" stroke="#111827" stroke-width="3" marker-end="url(#arrow-black)"/>
+
+    <!-- Gene 1: MYC -->
+    <g>
+      <!-- TSS Bent Arrow -->
+      <line x1="132" y1="975" x2="157" y2="975" stroke="#111827" stroke-width="2.8"/>
+      <path d="M 147 975 L 147 942 L 182 942" fill="none" stroke="#111827" stroke-width="2.8" marker-end="url(#arrow-small)"/>
+      <!-- Gene Box -->
+      <rect x="157" y="956" width="110" height="42" rx="10" fill="url(#gene-grad)" stroke="#111827" stroke-width="2.4"/>
+      <text x="212" y="985" font-size="25" font-weight="700" fill="#111827" text-anchor="middle">MYC</text>
+    </g>
+
+    <!-- Gene 2: CCND1 -->
+    <g>
+      <!-- TSS Bent Arrow -->
+      <line x1="322" y1="975" x2="348" y2="975" stroke="#111827" stroke-width="2.8"/>
+      <path d="M 336 975 L 336 942 L 372 942" fill="none" stroke="#111827" stroke-width="2.8" marker-end="url(#arrow-small)"/>
+      <!-- Gene Box -->
+      <rect x="348" y="956" width="116" height="42" rx="10" fill="url(#gene-grad)" stroke="#111827" stroke-width="2.4"/>
+      <text x="406" y="985" font-size="24" font-weight="700" fill="#111827" text-anchor="middle">CCND1</text>
+    </g>
+
+    <!-- Gene 3: BCL2 -->
+    <g>
+      <!-- TSS Bent Arrow -->
+      <line x1="508" y1="975" x2="536" y2="975" stroke="#111827" stroke-width="2.8"/>
+      <path d="M 523 975 L 523 942 L 558 942" fill="none" stroke="#111827" stroke-width="2.8" marker-end="url(#arrow-small)"/>
+      <!-- Gene Box -->
+      <rect x="536" y="956" width="116" height="42" rx="10" fill="url(#gene-grad)" stroke="#111827" stroke-width="2.4"/>
+      <text x="594" y="985" font-size="24" font-weight="700" fill="#111827" text-anchor="middle">BCL2</text>
+    </g>
+  </g>
+
+  <!-- Layer 8: Legend Panel -->
+  <g id="layer-legend" font-family="Inter, Arial, Helvetica, sans-serif">
+    <!-- Container Background -->
+    <rect x="1162" y="552" width="370" height="458" rx="14" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+
+    <!-- Header Bar -->
+    <g clip-path="url(#legend-header-clip)">
+      <rect x="1162" y="552" width="370" height="42" fill="url(#legend-header-grad)"/>
+    </g>
+    <text x="1185" y="581" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start">Legend</text>
+
+    <!-- Legend Item 1: Activation / Promotion -->
+    <line x1="1183" y1="615" x2="1238" y2="615" stroke="#111827" stroke-width="3.5" marker-end="url(#arrow-black)"/>
+    <text x="1264" y="620" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Activation / Promotion</text>
+
+    <!-- Legend Item 2: Inhibition -->
+    <line x1="1183" y1="645" x2="1236" y2="645" stroke="#ef1b1b" stroke-width="4.2"/>
+    <line x1="1236" y1="635" x2="1236" y2="655" stroke="#ef1b1b" stroke-width="4.2"/>
+    <text x="1264" y="650" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Inhibition</text>
+
+    <!-- Legend Item 3: Phosphorylation -->
+    <circle cx="1211" cy="679" r="15" fill="url(#phos-grad)" stroke="#111827" stroke-width="2"/>
+    <text x="1211" y="686" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">P</text>
+    <text x="1264" y="677" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Phosphorylation</text>
+    <text x="1283" y="696" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">(e.g., p-EGFR, p-AKT)</text>
+
+    <!-- Legend Item 4: Nuclear translocation -->
+    <line x1="1183" y1="719" x2="1241" y2="719" stroke="#111827" stroke-width="3.4" stroke-dasharray="8,5" marker-end="url(#arrow-black)"/>
+    <text x="1264" y="723" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Nuclear translocation</text>
+    <text x="1283" y="742" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">(e.g., STAT3)</text>
+
+    <!-- Divider -->
+    <line x1="1178" y1="762" x2="1516" y2="762" stroke="#9ca3af" stroke-width="1.6"/>
+
+    <!-- Color Coding Subheader -->
+    <text x="1178" y="787" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Color coding (components):</text>
+
+    <!-- Color Item 1: Proteins / signaling components -->
+    <rect x="1179" y="803" width="60" height="29" rx="10" fill="#62abff" stroke="#111827" stroke-width="2"/>
+    <text x="1258" y="814" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">= Proteins / signaling components</text>
+    <text x="1277" y="833" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">(e.g., EGFR, PI3K, PDK1, AKT,</text>
+    <text x="1277" y="852" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">mTORC1, STAT3, FOXO)</text>
+
+    <!-- Color Item 2: Inhibitor / drug -->
+    <polygon points="1188,865 1230,865 1241,882 1230,899 1188,899 1177,882" fill="#f74444" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+    <text x="1258" y="879" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Inhibitor / drug</text>
+    <text x="1277" y="898" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">(e.g., Drug-X)</text>
+
+    <!-- Color Item 3: Phosphorylation site -->
+    <circle cx="1209" cy="928" r="15" fill="url(#phos-grad)" stroke="#111827" stroke-width="2"/>
+    <text x="1209" y="935" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">P</text>
+    <text x="1258" y="933" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Phosphorylation site</text>
+
+    <!-- Color Item 4: Regulatory complex -->
+    <rect x="1179" y="957" width="60" height="29" rx="14" fill="url(#tsc-grad)" stroke="#111827" stroke-width="2"/>
+    <text x="1258" y="963" font-size="17" font-weight="600" fill="#111827" text-anchor="start">= Regulatory complex</text>
+    <text x="1277" y="983" font-size="16.5" font-weight="600" fill="#111827" text-anchor="start">(e.g., TSC1/TSC2)</text>
+  </g>
+</svg>

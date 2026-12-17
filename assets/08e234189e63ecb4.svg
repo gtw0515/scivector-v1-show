@@ -1,0 +1,622 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <!-- Viridis Colorbar Gradient (bottom 2.0 to top 12.0) -->
+    <linearGradient id="viridisGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#440154"/>
+      <stop offset="10%" stop-color="#482475"/>
+      <stop offset="20%" stop-color="#414487"/>
+      <stop offset="30%" stop-color="#355F8D"/>
+      <stop offset="40%" stop-color="#2A788E"/>
+      <stop offset="50%" stop-color="#21918C"/>
+      <stop offset="60%" stop-color="#22A884"/>
+      <stop offset="70%" stop-color="#44BF70"/>
+      <stop offset="80%" stop-color="#7AD151"/>
+      <stop offset="90%" stop-color="#BDDF26"/>
+      <stop offset="100%" stop-color="#FDE725"/>
+    </linearGradient>
+
+    <!-- Arrowhead marker for gene annotations -->
+    <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#000000"/>
+    </marker>
+
+    <!-- Clip path for Panel A plot area -->
+    <clipPath id="panelAClip">
+      <rect x="95" y="68" width="600" height="432"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1536" height="1024" fill="#FFFFFF"/>
+
+  <!-- Panel A: Volcano Plot -->
+  <g id="panel-a" font-family="Inter, Arial, Helvetica, sans-serif">
+    <text x="395" y="36" font-size="35" font-weight="700" text-anchor="middle" fill="#000000">Panel A: Volcano Plot</text>
+
+    <!-- Volcano Scatter Points (clipped to plot box) -->
+    <g id="volcano-points" clip-path="url(#panelAClip)">
+      <!-- NS Points (Grey) -->
+      <g fill="#CCCCCC" fill-opacity="0.82">
+        <!-- Dense base band near y = 0..1.3 across x = -5..5.6 -->
+        <circle cx="110" cy="493" r="3"/><circle cx="122" cy="491" r="3"/><circle cx="135" cy="489" r="3"/><circle cx="146" cy="494" r="3"/>
+        <circle cx="158" cy="486" r="3"/><circle cx="170" cy="492" r="3"/><circle cx="182" cy="483" r="3"/><circle cx="195" cy="490" r="3"/>
+        <circle cx="206" cy="485" r="3"/><circle cx="218" cy="492" r="3"/><circle cx="228" cy="480" r="3"/><circle cx="239" cy="488" r="3"/>
+        <circle cx="248" cy="476" r="3"/><circle cx="256" cy="491" r="3"/><circle cx="264" cy="484" r="3"/><circle cx="272" cy="474" r="3"/>
+        <circle cx="279" cy="489" r="3"/><circle cx="286" cy="478" r="3"/><circle cx="292" cy="493" r="3"/><circle cx="298" cy="472" r="3"/>
+        <circle cx="304" cy="485" r="3"/><circle cx="309" cy="476" r="3"/><circle cx="314" cy="491" r="3"/><circle cx="318" cy="471" r="3"/>
+        <circle cx="322" cy="488" r="3"/><circle cx="325" cy="479" r="3"/><circle cx="328" cy="494" r="3"/><circle cx="332" cy="474" r="3"/>
+        <circle cx="336" cy="486" r="3"/><circle cx="340" cy="471" r="3"/><circle cx="344" cy="492" r="3"/><circle cx="348" cy="481" r="3"/>
+        <circle cx="352" cy="473" r="3"/><circle cx="356" cy="489" r="3"/><circle cx="360" cy="477" r="3"/><circle cx="364" cy="494" r="3"/>
+        <circle cx="368" cy="475" r="3"/><circle cx="372" cy="487" r="3"/><circle cx="376" cy="472" r="3"/><circle cx="380" cy="491" r="3"/>
+        <circle cx="384" cy="478" r="3"/><circle cx="388" cy="485" r="3"/><circle cx="392" cy="471" r="3"/><circle cx="396" cy="493" r="3"/>
+        <circle cx="400" cy="480" r="3"/><circle cx="404" cy="474" r="3"/><circle cx="408" cy="489" r="3"/><circle cx="412" cy="476" r="3"/>
+        <circle cx="416" cy="492" r="3"/><circle cx="420" cy="482" r="3"/><circle cx="424" cy="473" r="3"/><circle cx="428" cy="488" r="3"/>
+        <circle cx="432" cy="477" r="3"/><circle cx="436" cy="494" r="3"/><circle cx="441" cy="483" r="3"/><circle cx="446" cy="472" r="3"/>
+        <circle cx="452" cy="490" r="3"/><circle cx="458" cy="479" r="3"/><circle cx="465" cy="486" r="3"/><circle cx="472" cy="474" r="3"/>
+        <circle cx="480" cy="492" r="3"/><circle cx="488" cy="481" r="3"/><circle cx="496" cy="476" r="3"/><circle cx="505" cy="489" r="3"/>
+        <circle cx="514" cy="483" r="3"/><circle cx="523" cy="493" r="3"/><circle cx="533" cy="478" r="3"/><circle cx="543" cy="490" r="3"/>
+        <circle cx="554" cy="485" r="3"/><circle cx="566" cy="492" r="3"/><circle cx="578" cy="487" r="3"/><circle cx="590" cy="494" r="3"/>
+        <circle cx="604" cy="489" r="3"/><circle cx="618" cy="493" r="3"/><circle cx="632" cy="488" r="3"/><circle cx="648" cy="492" r="3"/>
+        <circle cx="662" cy="490" r="3"/><circle cx="678" cy="494" r="3"/>
+        <!-- Second base fill layer -->
+        <circle cx="242" cy="496" r="3.5"/><circle cx="258" cy="495" r="3.5"/><circle cx="274" cy="496" r="3.5"/><circle cx="290" cy="495" r="3.5"/>
+        <circle cx="306" cy="496" r="3.5"/><circle cx="322" cy="496" r="3.5"/><circle cx="338" cy="495" r="3.5"/><circle cx="354" cy="496" r="3.5"/>
+        <circle cx="370" cy="495" r="3.5"/><circle cx="386" cy="496" r="3.5"/><circle cx="402" cy="495" r="3.5"/><circle cx="418" cy="496" r="3.5"/>
+        <circle cx="434" cy="495" r="3.5"/><circle cx="450" cy="496" r="3.5"/><circle cx="466" cy="495" r="3.5"/><circle cx="482" cy="496" r="3.5"/>
+        <circle cx="498" cy="495" r="3.5"/><circle cx="514" cy="496" r="3.5"/><circle cx="530" cy="495" r="3.5"/><circle cx="546" cy="496" r="3.5"/>
+        <!-- Central volcano funnel (-1 < x < 1, y > 1.3) -->
+        <circle cx="325" cy="462" r="3"/><circle cx="331" cy="458" r="3"/><circle cx="338" cy="464" r="3"/><circle cx="345" cy="455" r="3"/>
+        <circle cx="352" cy="462" r="3"/><circle cx="360" cy="457" r="3"/><circle cx="367" cy="465" r="3"/><circle cx="374" cy="459" r="3"/>
+        <circle cx="381" cy="463" r="3"/><circle cx="388" cy="456" r="3"/><circle cx="395" cy="464" r="3"/><circle cx="402" cy="458" r="3"/>
+        <circle cx="410" cy="462" r="3"/><circle cx="417" cy="454" r="3"/><circle cx="424" cy="461" r="3"/><circle cx="430" cy="456" r="3"/>
+        <circle cx="324" cy="445" r="3"/><circle cx="330" cy="438" r="3"/><circle cx="337" cy="448" r="3"/><circle cx="343" cy="441" r="3"/>
+        <circle cx="351" cy="449" r="3"/><circle cx="359" cy="443" r="3"/><circle cx="368" cy="450" r="3"/><circle cx="377" cy="446" r="3"/>
+        <circle cx="386" cy="449" r="3"/><circle cx="395" cy="442" r="3"/><circle cx="403" cy="448" r="3"/><circle cx="412" cy="440" r="3"/>
+        <circle cx="419" cy="447" r="3"/><circle cx="426" cy="439" r="3"/><circle cx="431" cy="446" r="3"/>
+        <circle cx="323" cy="428" r="3"/><circle cx="329" cy="418" r="3"/><circle cx="335" cy="430" r="3"/><circle cx="342" cy="422" r="3"/>
+        <circle cx="349" cy="433" r="3"/><circle cx="357" cy="426" r="3"/><circle cx="366" cy="435" r="3"/><circle cx="389" cy="434" r="3"/>
+        <circle cx="398" cy="425" r="3"/><circle cx="406" cy="432" r="3"/><circle cx="413" cy="421" r="3"/><circle cx="420" cy="429" r="3"/>
+        <circle cx="427" cy="417" r="3"/><circle cx="432" cy="426" r="3"/>
+        <circle cx="324" cy="406" r="3"/><circle cx="330" cy="396" r="3"/><circle cx="337" cy="410" r="3"/><circle cx="344" cy="402" r="3"/>
+        <circle cx="353" cy="413" r="3"/><circle cx="403" cy="412" r="3"/><circle cx="411" cy="401" r="3"/><circle cx="418" cy="409" r="3"/>
+        <circle cx="425" cy="395" r="3"/><circle cx="431" cy="405" r="3"/>
+        <circle cx="324" cy="384" r="3"/><circle cx="331" cy="374" r="3"/><circle cx="339" cy="388" r="3"/><circle cx="347" cy="380" r="3"/>
+        <circle cx="409" cy="382" r="3"/><circle cx="417" cy="389" r="3"/><circle cx="424" cy="373" r="3"/><circle cx="430" cy="383" r="3"/>
+        <circle cx="325" cy="362" r="3"/><circle cx="332" cy="350" r="3"/><circle cx="340" cy="366" r="3"/>
+        <circle cx="416" cy="364" r="3"/><circle cx="423" cy="352" r="3"/><circle cx="430" cy="361" r="3"/>
+        <circle cx="325" cy="338" r="3"/><circle cx="334" cy="326" r="3"/><circle cx="421" cy="330" r="3"/><circle cx="429" cy="340" r="3"/>
+        <circle cx="327" cy="312" r="3"/><circle cx="336" cy="298" r="3"/><circle cx="419" cy="306" r="3"/><circle cx="428" cy="316" r="3"/>
+        <circle cx="329" cy="284" r="3"/><circle cx="425" cy="288" r="3"/><circle cx="331" cy="260" r="3"/><circle cx="423" cy="266" r="3"/>
+        <circle cx="326" cy="242" r="3"/><circle cx="428" cy="245" r="3"/><circle cx="332" cy="218" r="3"/><circle cx="426" cy="222" r="3"/>
+      </g>
+
+      <!-- Down Points (Blue #007FFF) -->
+      <g fill="#007FFF" fill-opacity="0.88">
+        <!-- Dense lower-right core near (-1, 1.3) -->
+        <circle cx="317" cy="463" r="3.2"/><circle cx="311" cy="457" r="3.2"/><circle cx="305" cy="464" r="3.2"/><circle cx="299" cy="455" r="3.2"/>
+        <circle cx="293" cy="462" r="3.2"/><circle cx="287" cy="456" r="3.2"/><circle cx="281" cy="464" r="3.2"/><circle cx="275" cy="454" r="3.2"/>
+        <circle cx="269" cy="461" r="3.2"/><circle cx="263" cy="457" r="3.2"/><circle cx="257" cy="463" r="3.2"/><circle cx="251" cy="455" r="3.2"/>
+        <circle cx="245" cy="462" r="3.2"/><circle cx="239" cy="456" r="3.2"/><circle cx="233" cy="464" r="3.2"/><circle cx="226" cy="458" r="3.2"/>
+        <circle cx="218" cy="462" r="3.2"/><circle cx="210" cy="455" r="3.2"/><circle cx="201" cy="463" r="3.2"/><circle cx="192" cy="457" r="3.2"/>
+        <circle cx="182" cy="462" r="3.2"/><circle cx="171" cy="456" r="3.2"/><circle cx="159" cy="463" r="3.2"/><circle cx="145" cy="459" r="3.2"/>
+        <circle cx="131" cy="462" r="3.2"/><circle cx="115" cy="457" r="3.2"/><circle cx="102" cy="463" r="3.2"/>
+        <!-- y = 2..3.5 band -->
+        <circle cx="318" cy="446" r="3.2"/><circle cx="312" cy="439" r="3.2"/><circle cx="306" cy="448" r="3.2"/><circle cx="300" cy="441" r="3.2"/>
+        <circle cx="294" cy="449" r="3.2"/><circle cx="288" cy="440" r="3.2"/><circle cx="282" cy="447" r="3.2"/><circle cx="276" cy="438" r="3.2"/>
+        <circle cx="270" cy="446" r="3.2"/><circle cx="264" cy="441" r="3.2"/><circle cx="258" cy="448" r="3.2"/><circle cx="252" cy="439" r="3.2"/>
+        <circle cx="246" cy="447" r="3.2"/><circle cx="239" cy="442" r="3.2"/><circle cx="231" cy="449" r="3.2"/><circle cx="222" cy="443" r="3.2"/>
+        <circle cx="213" cy="448" r="3.2"/><circle cx="204" cy="440" r="3.2"/><circle cx="194" cy="447" r="3.2"/><circle cx="183" cy="441" r="3.2"/>
+        <circle cx="170" cy="446" r="3.2"/><circle cx="155" cy="442" r="3.2"/><circle cx="138" cy="447" r="3.2"/><circle cx="122" cy="439" r="3.2"/>
+        <!-- y = 3.5..5.5 band -->
+        <circle cx="317" cy="426" r="3.2"/><circle cx="311" cy="417" r="3.2"/><circle cx="305" cy="429" r="3.2"/><circle cx="299" cy="420" r="3.2"/>
+        <circle cx="293" cy="431" r="3.2"/><circle cx="287" cy="421" r="3.2"/><circle cx="281" cy="428" r="3.2"/><circle cx="275" cy="418" r="3.2"/>
+        <circle cx="269" cy="427" r="3.2"/><circle cx="263" cy="419" r="3.2"/><circle cx="257" cy="430" r="3.2"/><circle cx="250" cy="422" r="3.2"/>
+        <circle cx="243" cy="428" r="3.2"/><circle cx="235" cy="420" r="3.2"/><circle cx="227" cy="431" r="3.2"/><circle cx="217" cy="424" r="3.2"/>
+        <circle cx="207" cy="429" r="3.2"/><circle cx="196" cy="418" r="3.2"/><circle cx="184" cy="426" r="3.2"/><circle cx="171" cy="417" r="3.2"/>
+        <circle cx="156" cy="427" r="3.2"/><circle cx="138" cy="414" r="3.2"/><circle cx="116" cy="422" r="3.2"/>
+        <!-- y = 5.5..8 band -->
+        <circle cx="316" cy="404" r="3.2"/><circle cx="310" cy="394" r="3.2"/><circle cx="304" cy="408" r="3.2"/><circle cx="298" cy="397" r="3.2"/>
+        <circle cx="292" cy="410" r="3.2"/><circle cx="286" cy="399" r="3.2"/><circle cx="280" cy="407" r="3.2"/><circle cx="273" cy="395" r="3.2"/>
+        <circle cx="267" cy="406" r="3.2"/><circle cx="260" cy="398" r="3.2"/><circle cx="252" cy="409" r="3.2"/><circle cx="244" cy="396" r="3.2"/>
+        <circle cx="235" cy="405" r="3.2"/><circle cx="225" cy="393" r="3.2"/><circle cx="214" cy="407" r="3.2"/><circle cx="201" cy="397" r="3.2"/>
+        <circle cx="187" cy="404" r="3.2"/><circle cx="169" cy="392" r="3.2"/><circle cx="144" cy="399" r="3.2"/><circle cx="119" cy="384" r="3.2"/>
+        <!-- y = 8..11 band -->
+        <circle cx="315" cy="381" r="3.2"/><circle cx="308" cy="368" r="3.2"/><circle cx="301" cy="384" r="3.2"/><circle cx="294" cy="371" r="3.2"/>
+        <circle cx="287" cy="386" r="3.2"/><circle cx="279" cy="374" r="3.2"/><circle cx="271" cy="383" r="3.2"/><circle cx="263" cy="369" r="3.2"/>
+        <circle cx="254" cy="380" r="3.2"/><circle cx="245" cy="372" r="3.2"/><circle cx="235" cy="384" r="3.2"/><circle cx="223" cy="367" r="3.2"/>
+        <circle cx="210" cy="379" r="3.2"/><circle cx="195" cy="365" r="3.2"/><circle cx="177" cy="374" r="3.2"/><circle cx="154" cy="356" r="3.2"/>
+        <circle cx="131" cy="368" r="3.2"/>
+        <!-- y = 11..15 band -->
+        <circle cx="314" cy="352" r="3.2"/><circle cx="306" cy="338" r="3.2"/><circle cx="298" cy="356" r="3.2"/><circle cx="290" cy="342" r="3.2"/>
+        <circle cx="281" cy="358" r="3.2"/><circle cx="272" cy="345" r="3.2"/><circle cx="262" cy="355" r="3.2"/><circle cx="252" cy="339" r="3.2"/>
+        <circle cx="241" cy="351" r="3.2"/><circle cx="229" cy="336" r="3.2"/><circle cx="215" cy="348" r="3.2"/><circle cx="199" cy="332" r="3.2"/>
+        <circle cx="179" cy="344" r="3.2"/><circle cx="152" cy="322" r="3.2"/>
+        <!-- Upper sparse blue tail -->
+        <circle cx="312" cy="320" r="3.2"/><circle cx="301" cy="306" r="3.2"/><circle cx="291" cy="324" r="3.2"/><circle cx="280" cy="309" r="3.2"/>
+        <circle cx="268" cy="326" r="3.2"/><circle cx="256" cy="312" r="3.2"/><circle cx="243" cy="322" r="3.2"/><circle cx="228" cy="304" r="3.2"/>
+        <circle cx="211" cy="318" r="3.2"/><circle cx="189" cy="296" r="3.2"/><circle cx="163" cy="310" r="3.2"/><circle cx="136" cy="272" r="3.2"/>
+        <circle cx="314" cy="288" r="3.2"/><circle cx="303" cy="272" r="3.2"/><circle cx="290" cy="291" r="3.2"/><circle cx="276" cy="276" r="3.2"/>
+        <circle cx="262" cy="289" r="3.2"/><circle cx="247" cy="281" r="3.2"/><circle cx="229" cy="286" r="3.2"/><circle cx="209" cy="274" r="3.2"/>
+        <circle cx="311" cy="261" r="3.2"/><circle cx="295" cy="248" r="3.2"/><circle cx="282" cy="259" r="3.2"/><circle cx="265" cy="245" r="3.2"/>
+        <circle cx="248" cy="256" r="3.2"/><circle cx="224" cy="244" r="3.2"/><circle cx="304" cy="233" r="3.2"/><circle cx="285" cy="218" r="3.2"/>
+        <circle cx="267" cy="231" r="3.2"/><circle cx="239" cy="219" r="3.2"/><circle cx="298" cy="202" r="3.2"/><circle cx="274" cy="188" r="3.2"/>
+        <circle cx="255" cy="204" r="3.2"/><circle cx="288" cy="168" r="3.2"/><circle cx="262" cy="156" r="3.2"/><circle cx="242" cy="144" r="3.2"/>
+        <circle cx="316" cy="278" r="3.2"/><circle cx="308" cy="296" r="3.2"/><circle cx="294" cy="264" r="3.2"/>
+      </g>
+
+      <!-- Up Points (Orange-Red #FF3B00) -->
+      <g fill="#FF3B00" fill-opacity="0.88">
+        <!-- Dense lower-left core near (1, 1.3) -->
+        <circle cx="438" cy="463" r="3.2"/><circle cx="444" cy="457" r="3.2"/><circle cx="450" cy="464" r="3.2"/><circle cx="456" cy="455" r="3.2"/>
+        <circle cx="462" cy="462" r="3.2"/><circle cx="468" cy="456" r="3.2"/><circle cx="474" cy="464" r="3.2"/><circle cx="480" cy="454" r="3.2"/>
+        <circle cx="486" cy="461" r="3.2"/><circle cx="492" cy="457" r="3.2"/><circle cx="498" cy="463" r="3.2"/><circle cx="504" cy="455" r="3.2"/>
+        <circle cx="510" cy="462" r="3.2"/><circle cx="517" cy="456" r="3.2"/><circle cx="524" cy="464" r="3.2"/><circle cx="532" cy="458" r="3.2"/>
+        <circle cx="541" cy="462" r="3.2"/><circle cx="550" cy="455" r="3.2"/><circle cx="560" cy="463" r="3.2"/><circle cx="571" cy="457" r="3.2"/>
+        <circle cx="583" cy="462" r="3.2"/><circle cx="596" cy="456" r="3.2"/><circle cx="611" cy="463" r="3.2"/><circle cx="628" cy="459" r="3.2"/>
+        <circle cx="648" cy="462" r="3.2"/><circle cx="670" cy="458" r="3.2"/><circle cx="688" cy="463" r="3.2"/>
+        <!-- y = 2..3.5 band -->
+        <circle cx="437" cy="446" r="3.2"/><circle cx="443" cy="439" r="3.2"/><circle cx="449" cy="448" r="3.2"/><circle cx="455" cy="441" r="3.2"/>
+        <circle cx="461" cy="449" r="3.2"/><circle cx="467" cy="440" r="3.2"/><circle cx="473" cy="447" r="3.2"/><circle cx="479" cy="438" r="3.2"/>
+        <circle cx="485" cy="446" r="3.2"/><circle cx="491" cy="441" r="3.2"/><circle cx="497" cy="448" r="3.2"/><circle cx="503" cy="439" r="3.2"/>
+        <circle cx="510" cy="447" r="3.2"/><circle cx="517" cy="442" r="3.2"/><circle cx="525" cy="449" r="3.2"/><circle cx="534" cy="443" r="3.2"/>
+        <circle cx="543" cy="448" r="3.2"/><circle cx="553" cy="440" r="3.2"/><circle cx="564" cy="447" r="3.2"/><circle cx="576" cy="441" r="3.2"/>
+        <circle cx="590" cy="446" r="3.2"/><circle cx="606" cy="442" r="3.2"/><circle cx="624" cy="447" r="3.2"/><circle cx="645" cy="439" r="3.2"/>
+        <circle cx="668" cy="444" r="3.2"/>
+        <!-- y = 3.5..5.5 band -->
+        <circle cx="438" cy="426" r="3.2"/><circle cx="444" cy="417" r="3.2"/><circle cx="450" cy="429" r="3.2"/><circle cx="456" cy="420" r="3.2"/>
+        <circle cx="462" cy="431" r="3.2"/><circle cx="468" cy="421" r="3.2"/><circle cx="474" cy="428" r="3.2"/><circle cx="480" cy="418" r="3.2"/>
+        <circle cx="486" cy="427" r="3.2"/><circle cx="492" cy="419" r="3.2"/><circle cx="499" cy="430" r="3.2"/><circle cx="506" cy="422" r="3.2"/>
+        <circle cx="514" cy="428" r="3.2"/><circle cx="522" cy="420" r="3.2"/><circle cx="531" cy="431" r="3.2"/><circle cx="541" cy="424" r="3.2"/>
+        <circle cx="552" cy="429" r="3.2"/><circle cx="564" cy="418" r="3.2"/><circle cx="578" cy="426" r="3.2"/><circle cx="594" cy="417" r="3.2"/>
+        <circle cx="613" cy="427" r="3.2"/><circle cx="634" cy="414" r="3.2"/><circle cx="659" cy="422" r="3.2"/>
+        <!-- y = 5.5..8 band -->
+        <circle cx="439" cy="404" r="3.2"/><circle cx="445" cy="394" r="3.2"/><circle cx="451" cy="408" r="3.2"/><circle cx="457" cy="397" r="3.2"/>
+        <circle cx="463" cy="410" r="3.2"/><circle cx="469" cy="399" r="3.2"/><circle cx="475" cy="407" r="3.2"/><circle cx="482" cy="395" r="3.2"/>
+        <circle cx="489" cy="406" r="3.2"/><circle cx="496" cy="398" r="3.2"/><circle cx="504" cy="409" r="3.2"/><circle cx="513" cy="396" r="3.2"/>
+        <circle cx="523" cy="405" r="3.2"/><circle cx="534" cy="393" r="3.2"/><circle cx="546" cy="407" r="3.2"/><circle cx="560" cy="397" r="3.2"/>
+        <circle cx="576" cy="404" r="3.2"/><circle cx="595" cy="392" r="3.2"/><circle cx="618" cy="399" r="3.2"/><circle cx="644" cy="388" r="3.2"/>
+        <!-- y = 8..11 band -->
+        <circle cx="440" cy="381" r="3.2"/><circle cx="447" cy="368" r="3.2"/><circle cx="454" cy="384" r="3.2"/><circle cx="461" cy="371" r="3.2"/>
+        <circle cx="468" cy="386" r="3.2"/><circle cx="476" cy="374" r="3.2"/><circle cx="484" cy="383" r="3.2"/><circle cx="493" cy="369" r="3.2"/>
+        <circle cx="502" cy="380" r="3.2"/><circle cx="512" cy="372" r="3.2"/><circle cx="524" cy="384" r="3.2"/><circle cx="537" cy="367" r="3.2"/>
+        <circle cx="551" cy="379" r="3.2"/><circle cx="568" cy="365" r="3.2"/><circle cx="588" cy="374" r="3.2"/><circle cx="612" cy="356" r="3.2"/>
+        <!-- y = 11..15 band -->
+        <circle cx="441" cy="352" r="3.2"/><circle cx="449" cy="338" r="3.2"/><circle cx="457" cy="356" r="3.2"/><circle cx="465" cy="342" r="3.2"/>
+        <circle cx="474" cy="358" r="3.2"/><circle cx="484" cy="345" r="3.2"/><circle cx="494" cy="355" r="3.2"/><circle cx="505" cy="339" r="3.2"/>
+        <circle cx="517" cy="351" r="3.2"/><circle cx="531" cy="336" r="3.2"/><circle cx="547" cy="348" r="3.2"/><circle cx="565" cy="332" r="3.2"/>
+        <circle cx="586" cy="344" r="3.2"/><circle cx="610" cy="328" r="3.2"/>
+        <!-- Upper sparse red-orange tail -->
+        <circle cx="443" cy="320" r="3.2"/><circle cx="454" cy="306" r="3.2"/><circle cx="464" cy="324" r="3.2"/><circle cx="475" cy="309" r="3.2"/>
+        <circle cx="487" cy="326" r="3.2"/><circle cx="500" cy="312" r="3.2"/><circle cx="514" cy="322" r="3.2"/><circle cx="530" cy="304" r="3.2"/>
+        <circle cx="548" cy="318" r="3.2"/><circle cx="570" cy="296" r="3.2"/><circle cx="596" cy="310" r="3.2"/><circle cx="622" cy="285" r="3.2"/>
+        <circle cx="441" cy="288" r="3.2"/><circle cx="452" cy="272" r="3.2"/><circle cx="465" cy="291" r="3.2"/><circle cx="479" cy="276" r="3.2"/>
+        <circle cx="493" cy="289" r="3.2"/><circle cx="509" cy="281" r="3.2"/><circle cx="527" cy="286" r="3.2"/><circle cx="547" cy="274" r="3.2"/>
+        <circle cx="444" cy="261" r="3.2"/><circle cx="460" cy="248" r="3.2"/><circle cx="473" cy="259" r="3.2"/><circle cx="490" cy="245" r="3.2"/>
+        <circle cx="507" cy="256" r="3.2"/><circle cx="532" cy="249" r="3.2"/><circle cx="451" cy="233" r="3.2"/><circle cx="470" cy="218" r="3.2"/>
+        <circle cx="488" cy="231" r="3.2"/><circle cx="516" cy="219" r="3.2"/><circle cx="457" cy="202" r="3.2"/><circle cx="481" cy="188" r="3.2"/>
+        <circle cx="500" cy="204" r="3.2"/><circle cx="467" cy="168" r="3.2"/><circle cx="493" cy="156" r="3.2"/><circle cx="513" cy="144" r="3.2"/>
+        <circle cx="439" cy="278" r="3.2"/><circle cx="447" cy="296" r="3.2"/><circle cx="461" cy="264" r="3.2"/><circle cx="444" cy="212" r="3.2"/>
+      </g>
+
+      <!-- Top 8 Annotated Gene Points -->
+      <circle cx="236.5" cy="108.6" r="4" fill="#007FFF"/>
+      <circle cx="236.5" cy="179.0" r="4" fill="#007FFF"/>
+      <circle cx="253.5" cy="230.3" r="4" fill="#007FFF"/>
+      <circle cx="236.5" cy="270.8" r="4" fill="#007FFF"/>
+      <circle cx="448.8" cy="123.5" r="4" fill="#FF3B00"/>
+      <circle cx="488.4" cy="196.1" r="4" fill="#FF3B00"/>
+      <circle cx="528.0" cy="245.2" r="4" fill="#FF3B00"/>
+      <circle cx="570.5" cy="273.0" r="4" fill="#FF3B00"/>
+    </g>
+
+    <!-- Threshold Dashed Lines -->
+    <g stroke="#000000" stroke-width="2" stroke-dasharray="8,5">
+      <!-- Horizontal threshold: -log10(0.05) = 1.301 -> y = 467.2 -->
+      <line x1="95" y1="467.2" x2="695" y2="467.2"/>
+      <!-- Vertical threshold: x = -1 -> 321.4 -->
+      <line x1="321.4" y1="68" x2="321.4" y2="500"/>
+      <!-- Vertical threshold: x = 1 -> 434.6 -->
+      <line x1="434.6" y1="68" x2="434.6" y2="500"/>
+    </g>
+
+    <!-- Panel A Plot Box -->
+    <rect x="95" y="68" width="600" height="432" fill="none" stroke="#000000" stroke-width="1.8"/>
+
+    <!-- Panel A X-Axis Ticks & Labels -->
+    <g stroke="#000000" stroke-width="1.5">
+      <line x1="95" y1="500" x2="95" y2="507"/>
+      <line x1="151.6" y1="500" x2="151.6" y2="507"/>
+      <line x1="208.2" y1="500" x2="208.2" y2="507"/>
+      <line x1="264.8" y1="500" x2="264.8" y2="507"/>
+      <line x1="321.4" y1="500" x2="321.4" y2="507"/>
+      <line x1="378.0" y1="500" x2="378.0" y2="507"/>
+      <line x1="434.6" y1="500" x2="434.6" y2="507"/>
+      <line x1="491.2" y1="500" x2="491.2" y2="507"/>
+      <line x1="547.8" y1="500" x2="547.8" y2="507"/>
+      <line x1="604.4" y1="500" x2="604.4" y2="507"/>
+      <line x1="661.0" y1="500" x2="661.0" y2="507"/>
+    </g>
+    <g font-size="19" text-anchor="middle" fill="#000000">
+      <text x="95" y="527">−5</text>
+      <text x="151.6" y="527">−4</text>
+      <text x="208.2" y="527">−3</text>
+      <text x="264.8" y="527">−2</text>
+      <text x="321.4" y="527">−1</text>
+      <text x="378.0" y="527">0</text>
+      <text x="434.6" y="527">1</text>
+      <text x="491.2" y="527">2</text>
+      <text x="547.8" y="527">3</text>
+      <text x="604.4" y="527">4</text>
+      <text x="661.0" y="527">5</text>
+    </g>
+    <text x="395" y="560" font-size="23" text-anchor="middle" fill="#000000">log2FoldChange</text>
+
+    <!-- Panel A Y-Axis Ticks & Labels -->
+    <g stroke="#000000" stroke-width="1.5">
+      <line x1="88" y1="495.0" x2="95" y2="495.0"/>
+      <line x1="88" y1="452.3" x2="95" y2="452.3"/>
+      <line x1="88" y1="409.6" x2="95" y2="409.6"/>
+      <line x1="88" y1="366.9" x2="95" y2="366.9"/>
+      <line x1="88" y1="324.2" x2="95" y2="324.2"/>
+      <line x1="88" y1="281.5" x2="95" y2="281.5"/>
+      <line x1="88" y1="238.8" x2="95" y2="238.8"/>
+      <line x1="88" y1="196.1" x2="95" y2="196.1"/>
+      <line x1="88" y1="153.4" x2="95" y2="153.4"/>
+      <line x1="88" y1="110.7" x2="95" y2="110.7"/>
+      <line x1="88" y1="68.0" x2="95" y2="68.0"/>
+    </g>
+    <g font-size="18" text-anchor="end" fill="#000000">
+      <text x="82" y="501">0.0</text>
+      <text x="82" y="458">2.0</text>
+      <text x="82" y="416">4.0</text>
+      <text x="82" y="373">6.0</text>
+      <text x="82" y="330">8.0</text>
+      <text x="82" y="288">10.0</text>
+      <text x="82" y="245">12.0</text>
+      <text x="82" y="202">14.0</text>
+      <text x="82" y="160">16.0</text>
+      <text x="82" y="117">18.0</text>
+      <text x="82" y="74">20.0</text>
+    </g>
+    <text x="27" y="284" font-size="23" text-anchor="middle" fill="#000000" transform="rotate(-90 27 284)">−log10(padj)</text>
+
+    <!-- Gene Annotations & Arrows -->
+    <g font-size="18" font-weight="700" fill="#000000">
+      <!-- Left (Down) -->
+      <text x="195" y="85" text-anchor="middle">CXCL10</text>
+      <line x1="205" y1="90" x2="231" y2="105" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="188" y="159" text-anchor="middle">STAT1</text>
+      <line x1="206" y1="163" x2="231" y2="176" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="210" y="213" text-anchor="middle">ISG15</text>
+      <line x1="227" y1="217" x2="248" y2="227" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="178" y="257" text-anchor="middle">IFI44L</text>
+      <line x1="204" y1="260" x2="230" y2="268" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <!-- Right (Up) -->
+      <text x="468" y="106" text-anchor="middle">IL6</text>
+      <line x1="464" y1="111" x2="453" y2="120" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="536" y="182" text-anchor="middle">CCL2</text>
+      <line x1="513" y1="185" x2="494" y2="194" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="572" y="233" text-anchor="middle">TNF</text>
+      <line x1="552" y1="235" x2="534" y2="243" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+
+      <text x="618" y="263" text-anchor="middle">IL1B</text>
+      <line x1="595" y1="264" x2="576" y2="271" stroke="#000000" stroke-width="1.8" marker-end="url(#arrowHead)"/>
+    </g>
+
+    <!-- Panel A Legend -->
+    <g id="panel-a-legend">
+      <rect x="506" y="75" width="182" height="75" rx="5" fill="#FFFFFF" fill-opacity="0.92" stroke="#CCCCCC" stroke-width="1.2"/>
+      <circle cx="527" cy="92" r="5" fill="#FF3B00"/>
+      <text x="550" y="97" font-size="16" text-anchor="start" fill="#000000">Up (n = 1,245)</text>
+      <circle cx="527" cy="115" r="5" fill="#007FFF"/>
+      <text x="550" y="120" font-size="16" text-anchor="start" fill="#000000">Down (n = 1,087)</text>
+      <circle cx="527" cy="138" r="5" fill="#CCCCCC"/>
+      <text x="550" y="143" font-size="16" text-anchor="start" fill="#000000">NS (n = 14,632)</text>
+    </g>
+  </g>
+
+  <!-- Panel B: Enrichment Bubble Plot -->
+  <g id="panel-b" font-family="Inter, Arial, Helvetica, sans-serif">
+    <text x="1212" y="36" font-size="35" font-weight="700" text-anchor="middle" fill="#000000">Panel B: Enrichment Bubble Plot</text>
+
+    <!-- Vertical Dashed Gridlines -->
+    <g stroke="#CCCCCC" stroke-width="1.2" stroke-dasharray="4,3">
+      <line x1="1092" y1="72" x2="1092" y2="462"/>
+      <line x1="1152" y1="72" x2="1152" y2="462"/>
+      <line x1="1212" y1="72" x2="1212" y2="462"/>
+      <line x1="1272" y1="72" x2="1272" y2="462"/>
+      <line x1="1332" y1="72" x2="1332" y2="462"/>
+    </g>
+
+    <!-- Plot Box -->
+    <rect x="1032" y="72" width="360" height="390" fill="none" stroke="#000000" stroke-width="1.8"/>
+
+    <!-- Y-Axis Pathway Ticks & Labels -->
+    <g stroke="#000000" stroke-width="1.5">
+      <line x1="1025" y1="98" x2="1032" y2="98"/>
+      <line x1="1025" y1="136" x2="1032" y2="136"/>
+      <line x1="1025" y1="173" x2="1032" y2="173"/>
+      <line x1="1025" y1="211" x2="1032" y2="211"/>
+      <line x1="1025" y1="248" x2="1032" y2="248"/>
+      <line x1="1025" y1="286" x2="1032" y2="286"/>
+      <line x1="1025" y1="323" x2="1032" y2="323"/>
+      <line x1="1025" y1="361" x2="1032" y2="361"/>
+      <line x1="1025" y1="398" x2="1032" y2="398"/>
+      <line x1="1025" y1="436" x2="1032" y2="436"/>
+    </g>
+    <g font-size="16.5" text-anchor="end" fill="#000000">
+      <text x="1021" y="103">Cytokine-cytokine receptor interaction</text>
+      <text x="1021" y="141">TNF signaling pathway</text>
+      <text x="1021" y="178">IL-17 signaling pathway</text>
+      <text x="1021" y="216">NF-kappa B signaling pathway</text>
+      <text x="1021" y="253">JAK-STAT signaling pathway</text>
+      <text x="1021" y="291">Chemokine signaling pathway</text>
+      <text x="1021" y="328">Hematopoietic cell lineage</text>
+      <text x="1021" y="366">Toll-like receptor signaling pathway</text>
+      <text x="1021" y="403">NOD-like receptor signaling pathway</text>
+      <text x="1021" y="441">Type I interferon signaling pathway</text>
+    </g>
+
+    <!-- X-Axis Ticks & Labels -->
+    <g stroke="#000000" stroke-width="1.5">
+      <line x1="1032" y1="462" x2="1032" y2="469"/>
+      <line x1="1092" y1="462" x2="1092" y2="469"/>
+      <line x1="1152" y1="462" x2="1152" y2="469"/>
+      <line x1="1212" y1="462" x2="1212" y2="469"/>
+      <line x1="1272" y1="462" x2="1272" y2="469"/>
+      <line x1="1332" y1="462" x2="1332" y2="469"/>
+      <line x1="1392" y1="462" x2="1392" y2="469"/>
+    </g>
+    <g font-size="18" text-anchor="middle" fill="#000000">
+      <text x="1032" y="489">0.00</text>
+      <text x="1092" y="489">0.05</text>
+      <text x="1152" y="489">0.10</text>
+      <text x="1212" y="489">0.15</text>
+      <text x="1272" y="489">0.20</text>
+      <text x="1332" y="489">0.25</text>
+      <text x="1392" y="489">0.30</text>
+    </g>
+    <text x="1212" y="516" font-size="21" text-anchor="middle" fill="#000000">GeneRatio</text>
+
+    <!-- Enrichment Bubbles -->
+    <g id="enrichment-bubbles">
+      <circle cx="1344" cy="98" r="14.5" fill="#FDE725"/>
+      <circle cx="1249" cy="136" r="12.8" fill="#5EC962"/>
+      <circle cx="1213" cy="173" r="11.4" fill="#35B779"/>
+      <circle cx="1196" cy="211" r="11.0" fill="#21918C"/>
+      <circle cx="1186" cy="248" r="10.6" fill="#287C8E"/>
+      <circle cx="1171" cy="286" r="10.2" fill="#31688E"/>
+      <circle cx="1159" cy="323" r="9.8" fill="#3B528B"/>
+      <circle cx="1147" cy="361" r="9.4" fill="#443983"/>
+      <circle cx="1136" cy="398" r="9.0" fill="#482173"/>
+      <circle cx="1104" cy="436" r="7.8" fill="#440154"/>
+    </g>
+
+    <!-- Colorbar -->
+    <g id="colorbar">
+      <text x="1468" y="62" font-size="19" text-anchor="middle" fill="#000000">−log10(FDR)</text>
+      <rect x="1409" y="76" width="24" height="384" fill="url(#viridisGrad)" stroke="#000000" stroke-width="1.5"/>
+      <g stroke="#000000" stroke-width="1.5">
+        <line x1="1433" y1="76.0" x2="1439" y2="76.0"/>
+        <line x1="1433" y1="152.8" x2="1439" y2="152.8"/>
+        <line x1="1433" y1="229.6" x2="1439" y2="229.6"/>
+        <line x1="1433" y1="306.4" x2="1439" y2="306.4"/>
+        <line x1="1433" y1="383.2" x2="1439" y2="383.2"/>
+        <line x1="1433" y1="460.0" x2="1439" y2="460.0"/>
+      </g>
+      <g font-size="18" text-anchor="start" fill="#000000">
+        <text x="1445" y="82">12.0</text>
+        <text x="1445" y="159">10.0</text>
+        <text x="1445" y="236">8.0</text>
+        <text x="1445" y="313">6.0</text>
+        <text x="1445" y="389">4.0</text>
+        <text x="1445" y="466">2.0</text>
+      </g>
+    </g>
+
+    <!-- Bubble Size Legend -->
+    <g id="bubble-size-legend">
+      <rect x="1009" y="528" width="396" height="66" rx="5" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+      <text x="1054" y="561" font-size="18" font-weight="700" text-anchor="middle" fill="#000000">Count</text>
+      <g fill="#909090" stroke="#555555" stroke-width="1">
+        <circle cx="1122" cy="550" r="5.5"/>
+        <circle cx="1180" cy="550" r="8.2"/>
+        <circle cx="1238" cy="550" r="10.8"/>
+        <circle cx="1298" cy="550" r="13.0"/>
+        <circle cx="1360" cy="550" r="15.2"/>
+      </g>
+      <g font-size="18" text-anchor="middle" fill="#000000">
+        <text x="1122" y="584">8</text>
+        <text x="1180" y="584">12</text>
+        <text x="1238" y="584">16</text>
+        <text x="1298" y="584">20</text>
+        <text x="1360" y="584">24</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Section: Python Script for Reproducibility -->
+  <g id="python-script-box" font-family="Inter, Arial, Helvetica, sans-serif">
+    <rect x="14" y="608" width="1508" height="404" rx="6" fill="#FFFFFF" stroke="#DFDFDF" stroke-width="1.2"/>
+    <path d="M 14 614 Q 14 608 20 608 L 1516 608 Q 1522 608 1522 614 L 1522 648 L 14 648 Z" fill="#F3F4F6"/>
+    <line x1="14" y1="648" x2="1522" y2="648" stroke="#E2E4E8" stroke-width="1"/>
+    <text x="30" y="636" font-size="24" font-weight="700" text-anchor="start" fill="#000000">Python script for reproducibility</text>
+
+    <!-- Code Columns (Monospace) -->
+    <g font-family="'DejaVu Sans Mono', 'Consolas', 'Courier New', monospace" font-size="10">
+      <!-- Column 1: Lines 1-24 -->
+      <g id="code-col-1">
+        <g fill="#888888" text-anchor="end">
+          <text x="37" y="669">1</text>
+          <text x="37" y="684">2</text>
+          <text x="37" y="699">3</text>
+          <text x="37" y="714">4</text>
+          <text x="37" y="744">6</text>
+          <text x="37" y="759">7</text>
+          <text x="37" y="774">8</text>
+          <text x="37" y="804">10</text>
+          <text x="37" y="819">11</text>
+          <text x="37" y="834">12</text>
+          <text x="37" y="849">13</text>
+          <text x="37" y="864">14</text>
+          <text x="37" y="879">15</text>
+          <text x="37" y="894">16</text>
+          <text x="37" y="909">17</text>
+          <text x="37" y="924">18</text>
+          <text x="37" y="948">20</text>
+          <text x="37" y="963">21</text>
+          <text x="37" y="986">23</text>
+          <text x="37" y="1001">24</text>
+        </g>
+        <g fill="#111111" text-anchor="start">
+          <text x="53" y="669"><tspan fill="#7928A1">import</tspan> pandas <tspan fill="#7928A1">as</tspan> pd</text>
+          <text x="53" y="684"><tspan fill="#7928A1">import</tspan> numpy <tspan fill="#7928A1">as</tspan> np</text>
+          <text x="53" y="699"><tspan fill="#7928A1">import</tspan> matplotlib.pyplot <tspan fill="#7928A1">as</tspan> plt</text>
+          <text x="53" y="714"><tspan fill="#7928A1">from</tspan> adjustText <tspan fill="#7928A1">import</tspan> adjust_text</text>
+
+          <text x="53" y="744" fill="#22863A"># Read data</text>
+          <text x="53" y="759">deg = pd.read_csv(<tspan fill="#A31515">'deg_results.csv'</tspan>)</text>
+          <text x="53" y="774">go = pd.read_csv(<tspan fill="#A31515">'go_enrichment.csv'</tspan>)</text>
+
+          <text x="53" y="804" fill="#22863A"># Determine significance for volcano plot</text>
+          <text x="53" y="819">deg[<tspan fill="#A31515">'neglog10_padj'</tspan>] = -np.log10(deg[<tspan fill="#A31515">'padj'</tspan>])</text>
+          <text x="53" y="834">deg[<tspan fill="#A31515">'sig'</tspan>] = np.where(</text>
+          <text x="53" y="849">  (deg[<tspan fill="#A31515">'log2FoldChange'</tspan>] &gt; 1) &amp; (deg[<tspan fill="#A31515">'padj'</tspan>] &lt; 0.05), <tspan fill="#A31515">'Up'</tspan>,</text>
+          <text x="53" y="864">  np.where((deg[<tspan fill="#A31515">'log2FoldChange'</tspan>] &lt; -1) &amp; (deg[<tspan fill="#A31515">'padj'</tspan>] &lt; 0.05),</text>
+          <text x="53" y="879">           <tspan fill="#A31515">'Down'</tspan>, <tspan fill="#A31515">'NS'</tspan>)</text>
+          <text x="53" y="894">)</text>
+          <text x="53" y="909">up_n   = (deg[<tspan fill="#A31515">'sig'</tspan>] == <tspan fill="#A31515">'Up'</tspan>).sum()</text>
+          <text x="53" y="924">down_n = (deg[<tspan fill="#A31515">'sig'</tspan>] == <tspan fill="#A31515">'Down'</tspan>).sum()</text>
+
+          <text x="53" y="948" fill="#22863A"># Get top 8 genes by -log10(padj)</text>
+          <text x="53" y="963">top8 = deg.nlargest(8, <tspan fill="#A31515">'neglog10_padj'</tspan>)[[<tspan fill="#A31515">'gene'</tspan>,<tspan fill="#A31515">'log2FoldChange'</tspan>,<tspan fill="#A31515">'neglog10_padj'</tspan>]]</text>
+
+          <text x="53" y="986" fill="#22863A"># Colors</text>
+          <text x="53" y="1001">colors = {<tspan fill="#A31515">'Up'</tspan>:<tspan fill="#A31515">'#FF4500'</tspan>, <tspan fill="#A31515">'Down'</tspan>:<tspan fill="#A31515">'#1E90FF'</tspan>, <tspan fill="#A31515">'NS'</tspan>:<tspan fill="#A31515">'#D3D3D3'</tspan>}</text>
+        </g>
+      </g>
+
+      <!-- Column 2: Lines 25-52 -->
+      <g id="code-col-2">
+        <g fill="#888888" text-anchor="end">
+          <text x="530" y="669">25</text>
+          <text x="530" y="683">26</text>
+          <text x="530" y="697">27</text>
+          <text x="530" y="718">29</text>
+          <text x="530" y="732">30</text>
+          <text x="530" y="746">31</text>
+          <text x="530" y="760">32</text>
+          <text x="530" y="774">33</text>
+          <text x="530" y="795">35</text>
+          <text x="530" y="809">36</text>
+          <text x="530" y="823">37</text>
+          <text x="530" y="837">38</text>
+          <text x="530" y="858">40</text>
+          <text x="530" y="872">41</text>
+          <text x="530" y="886">42</text>
+          <text x="530" y="900">43</text>
+          <text x="530" y="914">44</text>
+          <text x="530" y="928">45</text>
+          <text x="530" y="947">47</text>
+          <text x="530" y="961">48</text>
+          <text x="530" y="975">49</text>
+          <text x="530" y="988">50</text>
+          <text x="530" y="1001">52</text>
+        </g>
+        <g fill="#111111" text-anchor="start">
+          <text x="546" y="669" fill="#22863A"># Create figure with two panels</text>
+          <text x="546" y="683">fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(18, 8), dpi=300,</text>
+          <text x="546" y="697">                               gridspec_kw={<tspan fill="#A31515">'wspace'</tspan>: 0.35})</text>
+
+          <text x="546" y="718" fill="#22863A"># -------------- Panel A: Volcano Plot --------------</text>
+          <text x="546" y="732"><tspan fill="#7928A1">for</tspan> key <tspan fill="#7928A1">in</tspan> [<tspan fill="#A31515">'NS'</tspan>, <tspan fill="#A31515">'Down'</tspan>, <tspan fill="#A31515">'Up'</tspan>]:</text>
+          <text x="546" y="746">    d = deg[deg[<tspan fill="#A31515">'sig'</tspan>] == key]</text>
+          <text x="546" y="760">    ax1.scatter(d[<tspan fill="#A31515">'log2FoldChange'</tspan>], d[<tspan fill="#A31515">'neglog10_padj'</tspan>], s=18, c=colors[key],</text>
+          <text x="546" y="774">                alpha=0.8, edgecolors=<tspan fill="#A31515">'none'</tspan>, label=f<tspan fill="#A31515">'{key} (n = {len(d):,})'</tspan>)</text>
+
+          <text x="546" y="795" fill="#22863A"># Threshold lines</text>
+          <text x="546" y="809">ax1.axhline(-np.log10(0.05), linestyle=<tspan fill="#A31515">'--'</tspan>, color=<tspan fill="#A31515">'black'</tspan>, linewidth=1.2)</text>
+          <text x="546" y="823">ax1.axvline(-1, linestyle=<tspan fill="#A31515">'--'</tspan>, color=<tspan fill="#A31515">'black'</tspan>, linewidth=1.2)</text>
+          <text x="546" y="837">ax1.axvline(1,  linestyle=<tspan fill="#A31515">'--'</tspan>, color=<tspan fill="#A31515">'black'</tspan>, linewidth=1.2)</text>
+
+          <text x="546" y="858" fill="#22863A"># Annotate top 8 genes</text>
+          <text x="546" y="872">texts = []</text>
+          <text x="546" y="886"><tspan fill="#7928A1">for</tspan> _, r <tspan fill="#7928A1">in</tspan> top8.iterrows():</text>
+          <text x="546" y="900">    texts.append(ax1.text(r[<tspan fill="#A31515">'log2FoldChange'</tspan>], r[<tspan fill="#A31515">'neglog10_padj'</tspan>], r[<tspan fill="#A31515">'gene'</tspan>], size=11))</text>
+          <text x="546" y="914">adjust_text(texts, ax=ax1, arrowprops=dict(arrowstyle=<tspan fill="#A31515">'-&gt;'</tspan>, color=<tspan fill="#A31515">'black'</tspan>, lw=0.8),</text>
+          <text x="546" y="928">            expand_points=(1.2, 1.4), expand_text=(1.2, 1.4))</text>
+
+          <text x="546" y="947">ax1.set_title(<tspan fill="#A31515">'Panel A: Volcano Plot'</tspan>, fontsize=18, weight=<tspan fill="#A31515">'bold'</tspan>)</text>
+          <text x="546" y="961">ax1.set_xlabel(<tspan fill="#A31515">'log2FoldChange'</tspan>, fontsize=13)</text>
+          <text x="546" y="975">ax1.set_ylabel(<tspan fill="#A31515">'-log10(padj)'</tspan>, fontsize=13)</text>
+          <text x="546" y="988">ax1.set_xlim(-5, 5)</text>
+          <text x="546" y="1001">ax1.set_ylim(0, 20)</text>
+        </g>
+      </g>
+
+      <!-- Column 3: Lines 55-84 -->
+      <g id="code-col-3">
+        <g fill="#888888" text-anchor="end">
+          <text x="1046" y="669">55</text>
+          <text x="1046" y="683">56</text>
+          <text x="1046" y="697">57</text>
+          <text x="1046" y="711">58</text>
+          <text x="1046" y="732">60</text>
+          <text x="1046" y="746">61</text>
+          <text x="1046" y="760">62</text>
+          <text x="1046" y="774">63</text>
+          <text x="1046" y="788">64</text>
+          <text x="1046" y="802">65</text>
+          <text x="1046" y="823">67</text>
+          <text x="1046" y="837">68</text>
+          <text x="1046" y="851">69</text>
+          <text x="1046" y="872">71</text>
+          <text x="1046" y="886">72</text>
+          <text x="1046" y="900">73</text>
+          <text x="1046" y="914">74</text>
+          <text x="1046" y="928">75</text>
+          <text x="1046" y="942">76</text>
+          <text x="1046" y="956">77</text>
+          <text x="1046" y="972">79</text>
+          <text x="1046" y="986">80</text>
+          <text x="1046" y="1001">81</text>
+        </g>
+        <g fill="#111111" text-anchor="start">
+          <text x="1062" y="669" fill="#22863A"># ----------- Panel B: Enrichment Bubble Plot -----------</text>
+          <text x="1062" y="683" fill="#22863A"># Ensure required columns</text>
+          <text x="1062" y="697">go = go.copy()</text>
+          <text x="1062" y="711">go = go.sort_values(<tspan fill="#A31515">'GeneRatio'</tspan>, ascending=False)</text>
+
+          <text x="1062" y="732" fill="#22863A"># Bubble plot</text>
+          <text x="1062" y="746">sc = ax2.scatter(go[<tspan fill="#A31515">'GeneRatio'</tspan>], go[<tspan fill="#A31515">'Pathway'</tspan>], s=go[<tspan fill="#A31515">'Count'</tspan>] * 12,</text>
+          <text x="1062" y="760">                 c=go[<tspan fill="#A31515">'neglog10_FDR'</tspan>], cmap=<tspan fill="#A31515">'viridis'</tspan>, vmin=2, vmax=12, alpha=0.9)</text>
+          <text x="1062" y="774">ax2.set_title(<tspan fill="#A31515">'Panel B: Enrichment Bubble Plot'</tspan>, fontsize=18, weight=<tspan fill="#A31515">'bold'</tspan>)</text>
+          <text x="1062" y="788">ax2.set_xlabel(<tspan fill="#A31515">'GeneRatio'</tspan>, fontsize=13)</text>
+          <text x="1062" y="802">ax2.set_xlim(0.0, 0.3)</text>
+
+          <text x="1062" y="823" fill="#22863A"># Colorbar</text>
+          <text x="1062" y="837">cbar = fig.colorbar(sc, ax=ax2, pad=0.02)</text>
+          <text x="1062" y="851">cbar.set_label(<tspan fill="#A31515">'-log10(FDR)'</tspan>, fontsize=12)</text>
+
+          <text x="1062" y="872" fill="#22863A"># Bubble legend</text>
+          <text x="1062" y="886"><tspan fill="#7928A1">from</tspan> matplotlib.lines <tspan fill="#7928A1">import</tspan> Line2D</text>
+          <text x="1062" y="900">sizes = [8, 12, 16, 20, 24]</text>
+          <text x="1062" y="914">handles = [Line2D([0],[0], marker=<tspan fill="#A31515">'o'</tspan>, color=<tspan fill="#A31515">'w'</tspan>, label=str(s),</text>
+          <text x="1062" y="928">           markerfacecolor=<tspan fill="#A31515">'gray'</tspan>, markersize=np.sqrt(s*12)) <tspan fill="#7928A1">for</tspan> s <tspan fill="#7928A1">in</tspan> sizes]</text>
+          <text x="1062" y="942">ax2.legend(handles=handles, title=<tspan fill="#A31515">'Count'</tspan>, loc=<tspan fill="#A31515">'upper center'</tspan>,</text>
+          <text x="1062" y="956">           bbox_to_anchor=(0.5, -0.25), frameon=True, ncol=5)</text>
+
+          <text x="1062" y="972">plt.tight_layout()</text>
+          <text x="1062" y="986">plt.savefig(<tspan fill="#A31515">'DEG_and_Enrichment.pdf'</tspan>, dpi=300, bbox_inches=<tspan fill="#A31515">'tight'</tspan>)</text>
+          <text x="1062" y="1001" fill="#22863A"># Or: plt.savefig('DEG_and_Enrichment.svg', bbox_inches='tight')</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <marker id="arrowLg" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="20" refY="11" orient="auto" viewBox="0 0 22 22">
+      <path d="M 2 3 L 20 11 L 2 19 z" fill="#000000"/>
+    </marker>
+    <marker id="arrowSm" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="15" refY="8" orient="auto" viewBox="0 0 16 16">
+      <path d="M 1 2 L 15 8 L 1 14 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1536" height="1024" fill="#ffffff"/>
+
+  <!-- Main XRD plot frame -->
+  <g id="main-frame">
+    <rect x="75" y="20" width="1434" height="874" fill="none" stroke="#000000" stroke-width="3"/>
+  </g>
+
+  <!-- Main XRD curves -->
+  <g id="main-curves" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pristine (blue) -->
+    <path id="curve-pristine" stroke="#1a25d4" stroke-width="5" d="M 75 775          L 574 775          C 586 775 590 679 598 679          C 606 679 610 775 622 775          L 747 775          C 756 775 759 729 765 729          C 771 729 774 775 783 775          L 1034 775          C 1043 775 1046 731 1052 731          C 1058 731 1061 775 1070 775          L 1254 775          C 1263 775 1266 735 1272 735          C 1278 735 1281 775 1290 775          L 1509 775"/>
+
+    <!-- Doped-5% (green) -->
+    <path id="curve-doped5" stroke="#1c8c22" stroke-width="5" d="M 75 673          L 574 673          C 586 673 590 577 598 577          C 606 577 610 673 622 673          L 747 673          C 756 673 759 627 765 627          C 771 627 774 673 783 673          L 1034 673          C 1043 673 1046 628 1052 628          C 1058 628 1061 673 1070 673          L 1254 673          C 1263 673 1266 633 1272 633          C 1278 633 1281 673 1290 673          L 1509 673"/>
+
+    <!-- Doped-10% (red) -->
+    <path id="curve-doped10" stroke="#e5191c" stroke-width="5" d="M 75 578          L 574 578          C 586 578 590 478 598 478          C 606 478 610 578 622 578          L 747 578          C 756 578 759 534 765 534          C 771 534 774 578 783 578          L 1034 578          C 1043 578 1046 536 1052 536          C 1058 536 1061 578 1070 578          L 1254 578          C 1263 578 1266 540 1272 540          C 1278 540 1281 578 1290 578          L 1509 578"/>
+  </g>
+
+  <!-- Main axes ticks and labels -->
+  <g id="main-axes" font-family="Inter, Arial, Helvetica, sans-serif" fill="#000000">
+    <!-- X ticks -->
+    <g stroke="#000000" stroke-width="3">
+      <line x1="75" y1="894" x2="75" y2="906"/>
+      <line x1="295.6" y1="894" x2="295.6" y2="906"/>
+      <line x1="516.2" y1="894" x2="516.2" y2="906"/>
+      <line x1="736.8" y1="894" x2="736.8" y2="906"/>
+      <line x1="957.5" y1="894" x2="957.5" y2="906"/>
+      <line x1="1178.1" y1="894" x2="1178.1" y2="906"/>
+      <line x1="1398.7" y1="894" x2="1398.7" y2="906"/>
+    </g>
+    <!-- X tick labels -->
+    <g font-size="30" text-anchor="middle">
+      <text x="78" y="940">20</text>
+      <text x="295.6" y="940">30</text>
+      <text x="516.2" y="940">40</text>
+      <text x="736.8" y="940">50</text>
+      <text x="957.5" y="940">60</text>
+      <text x="1178.1" y="940">70</text>
+      <text x="1398.7" y="940">80</text>
+    </g>
+    <!-- X axis title -->
+    <g class="scivector-math" data-latex="2\theta\ (^\circ)" data-x="792" data-y="988" data-font-size="42" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-max-width="200" data-math-display="inline" data-fallback="2θ (°)" transform="translate(740.8944, 988) scale(0.042)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g><g data-mml-node="mi" transform="translate(500,0)"><path data-c="1D703" d="M35 200Q35 302 74 415T180 610T319 704Q320 704 327 704T339 705Q393 701 423 656Q462 596 462 495Q462 380 417 261T302 66T168 -10H161Q125 -10 99 10T60 63T41 130T35 200ZM383 566Q383 668 330 668Q294 668 260 623T204 521T170 421T157 371Q206 370 254 370L351 371Q352 372 359 404T375 484T383 566ZM113 132Q113 26 166 26Q181 26 198 36T239 74T287 161T335 307L340 324H145Q145 321 136 286T120 208T113 132Z"/></g><g data-mml-node="mtext" transform="translate(969,0)"><path data-c="A0" d=""/></g><g data-mml-node="msup" transform="translate(1219,0)"><g data-mml-node="mo"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="mo" transform="translate(422,363) scale(0.707)"><path data-c="2218" d="M55 251Q55 328 112 386T249 444T386 388T444 249Q444 171 388 113T250 55Q170 55 113 112T55 251ZM245 403Q188 403 142 361T96 250Q96 183 141 140T250 96Q284 96 313 109T354 135T375 160Q403 197 403 250Q403 313 360 358T245 403Z"/></g></g><g data-mml-node="mo" transform="translate(2044.6,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+    <!-- Y axis title -->
+    <text x="40" y="457" font-size="38" text-anchor="middle" transform="rotate(-90 40 457)">Intensity (a.u.)</text>
+  </g>
+
+  <!-- Miller index ticks and labels -->
+  <g id="hkl-labels" font-family="Inter, Arial, Helvetica, sans-serif">
+    <g stroke="#808080" stroke-width="5">
+      <line x1="598" y1="848" x2="598" y2="894"/>
+      <line x1="765" y1="848" x2="765" y2="894"/>
+      <line x1="1052" y1="848" x2="1052" y2="894"/>
+      <line x1="1272" y1="848" x2="1272" y2="894"/>
+    </g>
+    <g font-size="34" text-anchor="middle" fill="#000000">
+      <text x="598" y="838">(111)</text>
+      <text x="765" y="838">(200)</text>
+      <text x="1052" y="838">(220)</text>
+      <text x="1272" y="838">(311)</text>
+    </g>
+  </g>
+
+  <!-- Curve captions in main plot -->
+  <g id="main-captions" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" fill="#000000" text-anchor="end">
+    <text x="1492" y="548">Doped-10%</text>
+    <text x="1497" y="648">Doped-5%</text>
+    <text x="1470" y="748">Pristine</text>
+  </g>
+
+  <!-- Dashed zoom box and connector arrow -->
+  <g id="zoom-indicator">
+    <rect x="556" y="437" width="97" height="363" fill="none" stroke="#000000" stroke-width="2.6" stroke-dasharray="11 8"/>
+    <line x1="651" y1="443" x2="773" y2="331" stroke="#000000" stroke-width="3" marker-end="url(#arrowLg)"/>
+  </g>
+
+  <!-- Inset: zoomed (111) peak -->
+  <g id="inset">
+    <rect x="835" y="28" width="652" height="324" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+
+    <!-- Inset curves -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Doped-10% (red) -->
+      <path stroke="#e5191c" stroke-width="4.5" d="M 835 180            L 932 180            C 997 180 1002 112 1032 112            C 1062 112 1067 180 1132 180            L 1487 180"/>
+      <!-- Doped-5% (green) -->
+      <path stroke="#1c8c22" stroke-width="4.5" d="M 835 247            L 976 247            C 1041 247 1046 182 1076 182            C 1106 182 1111 247 1176 247            L 1487 247"/>
+      <!-- Pristine (blue) -->
+      <path stroke="#1a25d4" stroke-width="4.5" d="M 835 310            L 1018 310            C 1083 310 1088 245 1118 245            C 1148 245 1153 310 1218 310            L 1487 310"/>
+    </g>
+
+    <!-- Dashed peak position lines -->
+    <g fill="none" stroke-width="2.6" stroke-dasharray="6 5">
+      <line x1="1032" y1="112" x2="1032" y2="352" stroke="#e5191c"/>
+      <line x1="1076" y1="182" x2="1076" y2="352" stroke="#1c8c22"/>
+      <line x1="1118" y1="245" x2="1118" y2="352" stroke="#1a25d4"/>
+    </g>
+
+    <!-- Inset ticks -->
+    <g stroke="#000000" stroke-width="2.5">
+      <line x1="835" y1="352" x2="835" y2="360"/>
+      <line x1="943.7" y1="352" x2="943.7" y2="360"/>
+      <line x1="1052.3" y1="352" x2="1052.3" y2="360"/>
+      <line x1="1161" y1="352" x2="1161" y2="360"/>
+      <line x1="1269.7" y1="352" x2="1269.7" y2="360"/>
+      <line x1="1378.3" y1="352" x2="1378.3" y2="360"/>
+      <line x1="1487" y1="352" x2="1487" y2="360"/>
+    </g>
+
+    <!-- Inset tick labels and axis titles -->
+    <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#000000">
+      <g font-size="24" text-anchor="middle">
+        <text x="838" y="392">42.5</text>
+        <text x="943.7" y="392">43.0</text>
+        <text x="1052.3" y="392">43.5</text>
+        <text x="1161" y="392">44.0</text>
+        <text x="1269.7" y="392">44.5</text>
+        <text x="1378.3" y="392">45.0</text>
+        <text x="1484" y="392">45.5</text>
+      </g>
+      <g class="scivector-math" data-latex="2\theta\ (^\circ)" data-x="1105" data-y="428" data-font-size="30" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-max-width="150" data-math-display="inline" data-fallback="2θ (°)" transform="translate(1068.496, 428) scale(0.03)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g><g data-mml-node="mi" transform="translate(500,0)"><path data-c="1D703" d="M35 200Q35 302 74 415T180 610T319 704Q320 704 327 704T339 705Q393 701 423 656Q462 596 462 495Q462 380 417 261T302 66T168 -10H161Q125 -10 99 10T60 63T41 130T35 200ZM383 566Q383 668 330 668Q294 668 260 623T204 521T170 421T157 371Q206 370 254 370L351 371Q352 372 359 404T375 484T383 566ZM113 132Q113 26 166 26Q181 26 198 36T239 74T287 161T335 307L340 324H145Q145 321 136 286T120 208T113 132Z"/></g><g data-mml-node="mtext" transform="translate(969,0)"><path data-c="A0" d=""/></g><g data-mml-node="msup" transform="translate(1219,0)"><g data-mml-node="mo"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="mo" transform="translate(422,363) scale(0.707)"><path data-c="2218" d="M55 251Q55 328 112 386T249 444T386 388T444 249Q444 171 388 113T250 55Q170 55 113 112T55 251ZM245 403Q188 403 142 361T96 250Q96 183 141 140T250 96Q284 96 313 109T354 135T375 160Q403 197 403 250Q403 313 360 358T245 403Z"/></g></g><g data-mml-node="mo" transform="translate(2044.6,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+      <text x="806" y="190" font-size="28" text-anchor="middle" transform="rotate(-90 806 190)">Intensity (a.u.)</text>
+    </g>
+
+    <!-- Inset labels -->
+    <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#000000">
+      <text x="902" y="86" font-size="38" font-weight="bold" text-anchor="middle">(111)</text>
+
+      <g font-size="30" font-weight="bold" text-anchor="end">
+        <text x="1470" y="163">Doped-10%</text>
+        <text x="1470" y="231">Doped-5%</text>
+        <text x="1470" y="303">Pristine</text>
+      </g>
+
+      <text x="1318" y="74" font-size="30" text-anchor="middle">Peak shift</text>
+      <text x="1306" y="110" font-size="30" text-anchor="middle">(to lower 2θ)</text>
+    </g>
+
+    <!-- Peak shift arrow -->
+    <line x1="1205" y1="82" x2="1056" y2="82" stroke="#000000" stroke-width="3" marker-end="url(#arrowSm)"/>
+  </g>
+</svg>

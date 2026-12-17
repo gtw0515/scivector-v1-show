@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="membraneGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d9d9df"/>
+      <stop offset="50%" stop-color="#f4f4f7"/>
+      <stop offset="100%" stop-color="#d9d9df"/>
+    </linearGradient>
+    <linearGradient id="nucleusGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f3efff"/>
+      <stop offset="100%" stop-color="#d9d0f4"/>
+    </linearGradient>
+    <marker id="arrowBlack" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 z" fill="#e11"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1f4f9a"/>
+    </marker>
+    <style>
+      .label { font-family: Inter, Arial, Helvetica, sans-serif; fill: #111; font-weight: 700; }
+      .small { font-size: 16px; }
+      .med { font-size: 20px; }
+      .big { font-size: 26px; }
+      .tiny { font-size: 14px; }
+      .boxText { font-family: Inter, Arial, Helvetica, sans-serif; fill: #111; font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
+      .whiteText { fill: #fff; }
+      .thin { stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1536" height="1024" fill="#ffffff"/>
+
+  <!-- Left labels -->
+  <g id="compartments">
+    <rect x="8" y="8" rx="12" ry="12" width="270" height="30" fill="#e9eaee" stroke="#c9c9cf"/>
+    <text x="143" y="29" class="label med" text-anchor="middle">Extracellular Space</text>
+
+    <rect x="8" y="154" rx="12" ry="12" width="140" height="46" fill="#e9eaee" stroke="#c9c9cf"/>
+    <text x="78" y="173" class="label med" text-anchor="middle">Plasma</text>
+    <text x="78" y="193" class="label med" text-anchor="middle">Membrane</text>
+
+    <rect x="8" y="290" rx="12" ry="12" width="130" height="30" fill="#e9eaee" stroke="#c9c9cf"/>
+    <text x="73" y="311" class="label med" text-anchor="middle">Cytoplasm</text>
+
+    <rect x="8" y="640" rx="12" ry="12" width="110" height="30" fill="#e9eaee" stroke="#c9c9cf"/>
+    <text x="63" y="661" class="label med" text-anchor="middle">Nucleus</text>
+  </g>
+
+  <!-- Membrane -->
+  <g id="membrane">
+    <rect x="0" y="140" width="1536" height="60" fill="url(#membraneGrad)" opacity="0.55"/>
+    <rect x="0" y="140" width="1536" height="60" fill="none"/>
+    <g fill="#cfd0d6" stroke="#666" stroke-width="1.5">
+      <!-- top row -->
+      <g>
+        <circle cx="0" cy="144" r="6"/><circle cx="12" cy="144" r="6"/><circle cx="24" cy="144" r="6"/><circle cx="36" cy="144" r="6"/><circle cx="48" cy="144" r="6"/><circle cx="60" cy="144" r="6"/><circle cx="72" cy="144" r="6"/><circle cx="84" cy="144" r="6"/><circle cx="96" cy="144" r="6"/><circle cx="108" cy="144" r="6"/><circle cx="120" cy="144" r="6"/><circle cx="132" cy="144" r="6"/><circle cx="144" cy="144" r="6"/><circle cx="156" cy="144" r="6"/><circle cx="168" cy="144" r="6"/><circle cx="180" cy="144" r="6"/><circle cx="192" cy="144" r="6"/><circle cx="204" cy="144" r="6"/><circle cx="216" cy="144" r="6"/><circle cx="228" cy="144" r="6"/><circle cx="240" cy="144" r="6"/><circle cx="252" cy="144" r="6"/><circle cx="264" cy="144" r="6"/><circle cx="276" cy="144" r="6"/><circle cx="288" cy="144" r="6"/><circle cx="300" cy="144" r="6"/><circle cx="312" cy="144" r="6"/><circle cx="324" cy="144" r="6"/><circle cx="336" cy="144" r="6"/><circle cx="348" cy="144" r="6"/><circle cx="360" cy="144" r="6"/><circle cx="372" cy="144" r="6"/><circle cx="384" cy="144" r="6"/><circle cx="396" cy="144" r="6"/><circle cx="408" cy="144" r="6"/><circle cx="420" cy="144" r="6"/><circle cx="432" cy="144" r="6"/><circle cx="444" cy="144" r="6"/><circle cx="456" cy="144" r="6"/><circle cx="468" cy="144" r="6"/><circle cx="480" cy="144" r="6"/><circle cx="492" cy="144" r="6"/><circle cx="504" cy="144" r="6"/><circle cx="516" cy="144" r="6"/><circle cx="528" cy="144" r="6"/><circle cx="540" cy="144" r="6"/><circle cx="552" cy="144" r="6"/><circle cx="564" cy="144" r="6"/><circle cx="576" cy="144" r="6"/><circle cx="588" cy="144" r="6"/><circle cx="600" cy="144" r="6"/><circle cx="612" cy="144" r="6"/><circle cx="624" cy="144" r="6"/><circle cx="636" cy="144" r="6"/><circle cx="648" cy="144" r="6"/><circle cx="660" cy="144" r="6"/><circle cx="672" cy="144" r="6"/><circle cx="684" cy="144" r="6"/><circle cx="696" cy="144" r="6"/><circle cx="708" cy="144" r="6"/><circle cx="720" cy="144" r="6"/><circle cx="732" cy="144" r="6"/><circle cx="744" cy="144" r="6"/><circle cx="756" cy="144" r="6"/><circle cx="768" cy="144" r="6"/><circle cx="780" cy="144" r="6"/><circle cx="792" cy="144" r="6"/><circle cx="804" cy="144" r="6"/><circle cx="816" cy="144" r="6"/><circle cx="828" cy="144" r="6"/><circle cx="840" cy="144" r="6"/><circle cx="852" cy="144" r="6"/><circle cx="864" cy="144" r="6"/><circle cx="876" cy="144" r="6"/><circle cx="888" cy="144" r="6"/><circle cx="900" cy="144" r="6"/><circle cx="912" cy="144" r="6"/><circle cx="924" cy="144" r="6"/><circle cx="936" cy="144" r="6"/><circle cx="948" cy="144" r="6"/><circle cx="960" cy="144" r="6"/><circle cx="972" cy="144" r="6"/><circle cx="984" cy="144" r="6"/><circle cx="996" cy="144" r="6"/><circle cx="1008" cy="144" r="6"/><circle cx="1020" cy="144" r="6"/><circle cx="1032" cy="144" r="6"/><circle cx="1044" cy="144" r="6"/><circle cx="1056" cy="144" r="6"/><circle cx="1068" cy="144" r="6"/><circle cx="1080" cy="144" r="6"/><circle cx="1092" cy="144" r="6"/><circle cx="1104" cy="144" r="6"/><circle cx="1116" cy="144" r="6"/><circle cx="1128" cy="144" r="6"/><circle cx="1140" cy="144" r="6"/><circle cx="1152" cy="144" r="6"/><circle cx="1164" cy="144" r="6"/><circle cx="1176" cy="144" r="6"/><circle cx="1188" cy="144" r="6"/><circle cx="1200" cy="144" r="6"/><circle cx="1212" cy="144" r="6"/><circle cx="1224" cy="144" r="6"/><circle cx="1236" cy="144" r="6"/><circle cx="1248" cy="144" r="6"/><circle cx="1260" cy="144" r="6"/><circle cx="1272" cy="144" r="6"/><circle cx="1284" cy="144" r="6"/><circle cx="1296" cy="144" r="6"/><circle cx="1308" cy="144" r="6"/><circle cx="1320" cy="144" r="6"/><circle cx="1332" cy="144" r="6"/><circle cx="1344" cy="144" r="6"/><circle cx="1356" cy="144" r="6"/><circle cx="1368" cy="144" r="6"/><circle cx="1380" cy="144" r="6"/><circle cx="1392" cy="144" r="6"/><circle cx="1404" cy="144" r="6"/><circle cx="1416" cy="144" r="6"/><circle cx="1428" cy="144" r="6"/><circle cx="1440" cy="144" r="6"/><circle cx="1452" cy="144" r="6"/><circle cx="1464" cy="144" r="6"/><circle cx="1476" cy="144" r="6"/><circle cx="1488" cy="144" r="6"/><circle cx="1500" cy="144" r="6"/><circle cx="1512" cy="144" r="6"/><circle cx="1524" cy="144" r="6"/>
+      </g>
+      <g>
+        <circle cx="0" cy="196" r="6"/><circle cx="12" cy="196" r="6"/><circle cx="24" cy="196" r="6"/><circle cx="36" cy="196" r="6"/><circle cx="48" cy="196" r="6"/><circle cx="60" cy="196" r="6"/><circle cx="72" cy="196" r="6"/><circle cx="84" cy="196" r="6"/><circle cx="96" cy="196" r="6"/><circle cx="108" cy="196" r="6"/><circle cx="120" cy="196" r="6"/><circle cx="132" cy="196" r="6"/><circle cx="144" cy="196" r="6"/><circle cx="156" cy="196" r="6"/><circle cx="168" cy="196" r="6"/><circle cx="180" cy="196" r="6"/><circle cx="192" cy="196" r="6"/><circle cx="204" cy="196" r="6"/><circle cx="216" cy="196" r="6"/><circle cx="228" cy="196" r="6"/><circle cx="240" cy="196" r="6"/><circle cx="252" cy="196" r="6"/><circle cx="264" cy="196" r="6"/><circle cx="276" cy="196" r="6"/><circle cx="288" cy="196" r="6"/><circle cx="300" cy="196" r="6"/><circle cx="312" cy="196" r="6"/><circle cx="324" cy="196" r="6"/><circle cx="336" cy="196" r="6"/><circle cx="348" cy="196" r="6"/><circle cx="360" cy="196" r="6"/><circle cx="372" cy="196" r="6"/><circle cx="384" cy="196" r="6"/><circle cx="396" cy="196" r="6"/><circle cx="408" cy="196" r="6"/><circle cx="420" cy="196" r="6"/><circle cx="432" cy="196" r="6"/><circle cx="444" cy="196" r="6"/><circle cx="456" cy="196" r="6"/><circle cx="468" cy="196" r="6"/><circle cx="480" cy="196" r="6"/><circle cx="492" cy="196" r="6"/><circle cx="504" cy="196" r="6"/><circle cx="516" cy="196" r="6"/><circle cx="528" cy="196" r="6"/><circle cx="540" cy="196" r="6"/><circle cx="552" cy="196" r="6"/><circle cx="564" cy="196" r="6"/><circle cx="576" cy="196" r="6"/><circle cx="588" cy="196" r="6"/><circle cx="600" cy="196" r="6"/><circle cx="612" cy="196" r="6"/><circle cx="624" cy="196" r="6"/><circle cx="636" cy="196" r="6"/><circle cx="648" cy="196" r="6"/><circle cx="660" cy="196" r="6"/><circle cx="672" cy="196" r="6"/><circle cx="684" cy="196" r="6"/><circle cx="696" cy="196" r="6"/><circle cx="708" cy="196" r="6"/><circle cx="720" cy="196" r="6"/><circle cx="732" cy="196" r="6"/><circle cx="744" cy="196" r="6"/><circle cx="756" cy="196" r="6"/><circle cx="768" cy="196" r="6"/><circle cx="780" cy="196" r="6"/><circle cx="792" cy="196" r="6"/><circle cx="804" cy="196" r="6"/><circle cx="816" cy="196" r="6"/><circle cx="828" cy="196" r="6"/><circle cx="840" cy="196" r="6"/><circle cx="852" cy="196" r="6"/><circle cx="864" cy="196" r="6"/><circle cx="876" cy="196" r="6"/><circle cx="888" cy="196" r="6"/><circle cx="900" cy="196" r="6"/><circle cx="912" cy="196" r="6"/><circle cx="924" cy="196" r="6"/><circle cx="936" cy="196" r="6"/><circle cx="948" cy="196" r="6"/><circle cx="960" cy="196" r="6"/><circle cx="972" cy="196" r="6"/><circle cx="984" cy="196" r="6"/><circle cx="996" cy="196" r="6"/><circle cx="1008" cy="196" r="6"/><circle cx="1020" cy="196" r="6"/><circle cx="1032" cy="196" r="6"/><circle cx="1044" cy="196" r="6"/><circle cx="1056" cy="196" r="6"/><circle cx="1068" cy="196" r="6"/><circle cx="1080" cy="196" r="6"/><circle cx="1092" cy="196" r="6"/><circle cx="1104" cy="196" r="6"/><circle cx="1116" cy="196" r="6"/><circle cx="1128" cy="196" r="6"/><circle cx="1140" cy="196" r="6"/><circle cx="1152" cy="196" r="6"/><circle cx="1164" cy="196" r="6"/><circle cx="1176" cy="196" r="6"/><circle cx="1188" cy="196" r="6"/><circle cx="1200" cy="196" r="6"/><circle cx="1212" cy="196" r="6"/><circle cx="1224" cy="196" r="6"/><circle cx="1236" cy="196" r="6"/><circle cx="1248" cy="196" r="6"/><circle cx="1260" cy="196" r="6"/><circle cx="1272" cy="196" r="6"/><circle cx="1284" cy="196" r="6"/><circle cx="1296" cy="196" r="6"/><circle cx="1308" cy="196" r="6"/><circle cx="1320" cy="196" r="6"/><circle cx="1332" cy="196" r="6"/><circle cx="1344" cy="196" r="6"/><circle cx="1356" cy="196" r="6"/><circle cx="1368" cy="196" r="6"/><circle cx="1380" cy="196" r="6"/><circle cx="1392" cy="196" r="6"/><circle cx="1404" cy="196" r="6"/><circle cx="1416" cy="196" r="6"/><circle cx="1428" cy="196" r="6"/><circle cx="1440" cy="196" r="6"/><circle cx="1452" cy="196" r="6"/><circle cx="1464" cy="196" r="6"/><circle cx="1476" cy="196" r="6"/><circle cx="1488" cy="196" r="6"/><circle cx="1500" cy="196" r="6"/><circle cx="1512" cy="196" r="6"/><circle cx="1524" cy="196" r="6"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- EGF and receptor -->
+  <g id="egf-egfr">
+    <circle cx="140" cy="92" r="22" fill="#1f78ff" stroke="#0b3d91" stroke-width="2"/>
+    <text x="140" y="98" class="label med whiteText" text-anchor="middle">EGF</text>
+
+    <path d="M170 92 C205 92, 220 95, 245 108" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="220" y="66" class="label small" text-anchor="middle">Binds /</text>
+    <text x="220" y="86" class="label small" text-anchor="middle">Activates</text>
+
+    <path d="M330 92              C330 78, 350 78, 350 92              C350 110, 338 112, 338 126              L338 200              C338 214, 322 214, 322 200              L322 126              C322 112, 310 110, 310 92              C310 78, 330 78, 330 92 Z" fill="#bfe0ff" stroke="#0b3d91" stroke-width="3"/>
+    <text x="330" y="66" class="label med" text-anchor="middle">EGFR</text>
+
+    <path d="M370 122 C430 122, 470 122, 560 122" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="465" y="104" class="label small" text-anchor="middle">Dimerization &amp;</text>
+    <text x="465" y="124" class="label small" text-anchor="middle">Autophosphorylation</text>
+
+    <g id="egfr-dimer">
+      <path d="M590 92                C590 78, 610 78, 610 92                C610 110, 598 112, 598 126                L598 200                C598 214, 582 214, 582 200                L582 126                C582 112, 570 110, 570 92                C570 78, 590 78, 590 92 Z" fill="#bfe0ff" stroke="#0b3d91" stroke-width="3"/>
+      <path d="M640 92                C640 78, 660 78, 660 92                C660 110, 648 112, 648 126                L648 200                C648 214, 632 214, 632 200                L632 126                C632 112, 620 110, 620 92                C620 78, 640 78, 640 92 Z" fill="#bfe0ff" stroke="#0b3d91" stroke-width="3"/>
+      <circle cx="590" cy="82" r="16" fill="#1f78ff" stroke="#0b3d91" stroke-width="2"/>
+      <circle cx="640" cy="82" r="16" fill="#1f78ff" stroke="#0b3d91" stroke-width="2"/>
+      <text x="615" y="34" class="label med" text-anchor="middle">p-EGFR</text>
+      <text x="615" y="58" class="label med" text-anchor="middle">(EGFR dimer)</text>
+      <circle cx="582" cy="206" r="14" fill="#ffeb1f" stroke="#111" stroke-width="2"/>
+      <circle cx="632" cy="206" r="14" fill="#ffeb1f" stroke="#111" stroke-width="2"/>
+      <text x="582" y="212" class="label med" text-anchor="middle">P</text>
+      <text x="632" y="212" class="label med" text-anchor="middle">P</text>
+    </g>
+  </g>
+
+  <!-- PI3K pathway -->
+  <g id="pi3k-pathway">
+    <path d="M680 230 C720 230, 740 230, 770 230" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="725" y="220" class="label small" text-anchor="middle">Activates</text>
+
+    <rect x="790" y="212" width="78" height="38" rx="8" ry="8" fill="#1f78ff" stroke="#0b3d91" stroke-width="2"/>
+    <text x="829" y="237" class="boxText whiteText big">PI3K</text>
+
+    <path d="M868 220 C930 220, 980 220, 1080 220" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1000" y="170" class="label small" text-anchor="middle">Catalyzes</text>
+    <text x="1000" y="190" class="label small" text-anchor="middle">PIP2 → PIP3</text>
+
+    <ellipse cx="1120" cy="214" rx="28" ry="18" fill="#e8edf5" stroke="#111" stroke-width="2"/>
+    <text x="1120" y="220" class="label med" text-anchor="middle">PIP2</text>
+
+    <path d="M1148 214 C1180 214, 1200 214, 1240 214" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <ellipse cx="1260" cy="214" rx="28" ry="18" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="1260" y="220" class="label med" text-anchor="middle">PIP3</text>
+
+    <path d="M1268 232 C1280 250, 1288 270, 1290 286" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1330" y="258" class="label small" text-anchor="middle">Recruits</text>
+
+    <path d="M1240 246 C1200 270, 1160 270, 1120 286" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1180" y="258" class="label small" text-anchor="middle">Recruits</text>
+
+    <ellipse cx="1020" cy="308" rx="42" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="1020" y="314" class="label med" text-anchor="middle">PDK1</text>
+
+    <ellipse cx="1298" cy="308" rx="42" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="1298" y="314" class="label med" text-anchor="middle">AKT</text>
+
+    <path d="M1020 332 L1020 380" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <ellipse cx="1020" cy="392" rx="14" ry="14" fill="#ffeb1f" stroke="#111" stroke-width="2"/>
+    <text x="1020" y="398" class="label med" text-anchor="middle">P</text>
+
+    <path d="M1060 308 C1100 308, 1140 308, 1248 308" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1160" y="300" class="label small" text-anchor="middle">Phosphorylates</text>
+
+    <ellipse cx="1000" cy="418" rx="48" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="1000" y="424" class="label med" text-anchor="middle">p-AKT</text>
+
+    <path d="M1000 442 L1000 478" fill="none" stroke="#e11" stroke-width="4" marker-end="url(#arrowRed)"/>
+    <text x="1040" y="462" class="label small" text-anchor="middle">Inhibits</text>
+
+    <ellipse cx="980" cy="510" rx="70" ry="24" fill="#d9d9df" stroke="#111" stroke-width="2"/>
+    <text x="980" y="516" class="label med" text-anchor="middle">TSC1/TSC2</text>
+
+    <path d="M980 534 L980 580" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1020" y="566" class="label small" text-anchor="middle">Inhibits</text>
+
+    <ellipse cx="980" cy="608" rx="70" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="980" y="614" class="label med" text-anchor="middle">mTORC1</text>
+
+    <path d="M980 632 L980 680" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1020" y="666" class="label small" text-anchor="middle">Promotes</text>
+
+    <rect x="850" y="690" width="280" height="60" rx="16" ry="16" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="990" y="716" class="label med" text-anchor="middle">Cell Growth /</text>
+    <text x="990" y="740" class="label med" text-anchor="middle">Protein Synthesis</text>
+
+    <path d="M850 230 C820 230, 820 260, 820 300" fill="none" stroke="#e11" stroke-width="4"/>
+    <path d="M820 300 L820 258" fill="none" stroke="#e11" stroke-width="4" marker-end="url(#arrowRed)"/>
+    <text x="820" y="282" class="label small" text-anchor="middle">Inhibits</text>
+
+    <g id="drug-x">
+      <polygon points="760,308 820,308 840,330 820,355 760,355 740,330" fill="#ff2a23" stroke="#b30000" stroke-width="2"/>
+      <text x="790" y="338" class="boxText whiteText big">Drug-X</text>
+    </g>
+  </g>
+
+  <!-- FOXO -->
+  <g id="foxo">
+    <ellipse cx="680" cy="418" rx="48" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="680" y="424" class="label med" text-anchor="middle">FOXO</text>
+
+    <path d="M728 418 L900 418" fill="none" stroke="#e11" stroke-width="4" marker-end="url(#arrowRed)"/>
+    <text x="820" y="402" class="label small" text-anchor="middle">Inhibits</text>
+    <text x="820" y="422" class="label small" text-anchor="middle">nuclear entry</text>
+  </g>
+
+  <!-- STAT3 and nucleus -->
+  <g id="stat3-nucleus">
+    <ellipse cx="340" cy="418" rx="48" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="340" y="424" class="label med" text-anchor="middle">STAT3</text>
+
+    <path d="M340 442 L340 560" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="8,7" marker-end="url(#arrowBlack)"/>
+    <text x="400" y="500" class="label small" text-anchor="middle">Translocates</text>
+
+    <path d="M0 640 C120 560, 240 540, 340 560 C440 580, 540 560, 640 620 C720 670, 760 720, 780 760" fill="none" stroke="#7f6fb3" stroke-width="3"/>
+    <path d="M0 640 C120 560, 240 540, 340 560 C440 580, 540 560, 640 620 C720 670, 760 720, 780 760" fill="none" stroke="url(#nucleusGrad)" stroke-width="0"/>
+    <path d="M0 640 C120 560, 240 540, 340 560 C440 580, 540 560, 640 620 C720 670, 760 720, 780 760" fill="none" stroke="#7f6fb3" stroke-width="3"/>
+
+    <path d="M0 640 C120 560, 240 540, 340 560 C440 580, 540 560, 640 620 C720 670, 760 720, 780 760 L780 1024 L0 1024 Z" fill="url(#nucleusGrad)" opacity="0.55"/>
+    <path d="M0 640 C120 560, 240 540, 340 560 C440 580, 540 560, 640 620 C720 670, 760 720, 780 760" fill="none" stroke="#7f6fb3" stroke-width="3"/>
+
+    <ellipse cx="340" cy="616" rx="48" ry="24" fill="#9fd8ff" stroke="#111" stroke-width="2"/>
+    <text x="340" y="622" class="label med" text-anchor="middle">STAT3</text>
+
+    <path d="M340 640 L340 676" fill="none" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="470" y="660" class="label small" text-anchor="middle">Activates transcription</text>
+
+    <g id="gene-boxes">
+      <rect x="170" y="718" width="92" height="30" rx="8" ry="8" fill="#bfe0ff" stroke="#111" stroke-width="2"/>
+      <text x="216" y="739" class="label med" text-anchor="middle">MYC</text>
+      <rect x="340" y="718" width="92" height="30" rx="8" ry="8" fill="#bfe0ff" stroke="#111" stroke-width="2"/>
+      <text x="386" y="739" class="label med" text-anchor="middle">CCND1</text>
+      <rect x="510" y="718" width="92" height="30" rx="8" ry="8" fill="#bfe0ff" stroke="#111" stroke-width="2"/>
+      <text x="556" y="739" class="label med" text-anchor="middle">BCL2</text>
+
+      <path d="M216 718 L216 700 L386 700 L386 718" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 700 L386 682" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 700 L216 682" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 700 L556 700 L556 718" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 700 L556 682" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 700 L216 682" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 682 L216 676" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 682 L386 676" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 682 L556 676" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L386 676 L556 676" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M216 676 L216 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M386 676 L386 700" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M556 676 L556 700" fill="none" stroke="#111" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Legend -->
+  <g id="legend">
+    <rect x="1160" y="414" width="360" height="346" rx="12" ry="12" fill="#fff" stroke="#333" stroke-width="2"/>
+    <rect x="1160" y="414" width="360" height="34" rx="12" ry="12" fill="#1f4f9a"/>
+    <text x="1180" y="437" class="label med whiteText" text-anchor="start">Legend</text>
+
+    <line x1="1180" y1="462" x2="1230" y2="462" stroke="#111" stroke-width="3" marker-end="url(#arrowBlack)"/>
+    <text x="1260" y="467" class="label tiny" text-anchor="start">= Activation / Promotion</text>
+
+    <line x1="1180" y1="492" x2="1230" y2="492" stroke="#e11" stroke-width="4" marker-end="url(#arrowRed)"/>
+    <text x="1260" y="497" class="label tiny" text-anchor="start">= Inhibition</text>
+
+    <circle cx="1205" cy="526" r="12" fill="#ffeb1f" stroke="#111" stroke-width="2"/>
+    <text x="1205" y="532" class="label med" text-anchor="middle">P</text>
+    <text x="1260" y="531" class="label tiny" text-anchor="start">= Phosphorylation</text>
+    <text x="1260" y="548" class="label tiny" text-anchor="start">(e.g., p-EGFR, p-AKT)</text>
+
+    <line x1="1180" y1="570" x2="1230" y2="570" stroke="#111" stroke-width="3" stroke-dasharray="8,7" marker-end="url(#arrowBlack)"/>
+    <text x="1260" y="575" class="label tiny" text-anchor="start">= Nuclear translocation</text>
+    <text x="1260" y="592" class="label tiny" text-anchor="start">(e.g., STAT3)</text>
+
+    <line x1="1168" y1="612" x2="1508" y2="612" stroke="#999" stroke-width="1.5"/>
+
+    <text x="1180" y="636" class="label tiny" text-anchor="start">Color coding (components):</text>
+
+    <rect x="1180" y="650" width="44" height="24" rx="8" ry="8" fill="#6fb6ff" stroke="#111" stroke-width="1.5"/>
+    <text x="1260" y="668" class="label tiny" text-anchor="start">= Proteins / signaling components</text>
+    <text x="1260" y="685" class="label tiny" text-anchor="start">(e.g., EGFR, PI3K, PDK1, AKT,</text>
+    <text x="1260" y="702" class="label tiny" text-anchor="start">mTORC1, STAT3, FOXO)</text>
+
+    <polygon points="1180,724 1210,724 1220,736 1210,748 1180,748 1170,736" fill="#ff5a4f" stroke="#111" stroke-width="1.5"/>
+    <text x="1260" y="742" class="label tiny" text-anchor="start">= Inhibitor / drug</text>
+    <text x="1260" y="759" class="label tiny" text-anchor="start">(e.g., Drug-X)</text>
+
+    <circle cx="1205" cy="786" r="12" fill="#ffeb1f" stroke="#111" stroke-width="2"/>
+    <text x="1205" y="792" class="label med" text-anchor="middle">P</text>
+    <text x="1260" y="791" class="label tiny" text-anchor="start">= Phosphorylation site</text>
+
+    <rect x="1180" y="808" width="44" height="24" rx="8" ry="8" fill="#d9d9df" stroke="#111" stroke-width="1.5"/>
+    <text x="1260" y="826" class="label tiny" text-anchor="start">= Regulatory complex</text>
+    <text x="1260" y="843" class="label tiny" text-anchor="start">(e.g., TSC1/TSC2)</text>
+  </g>
+</svg>

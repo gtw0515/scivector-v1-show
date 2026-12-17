@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="mirrorGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7d7d7"/>
+      <stop offset="1" stop-color="#a8a8a8"/>
+    </linearGradient>
+    <linearGradient id="objectiveGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8a8a8"/>
+      <stop offset="0.45" stop-color="#e2e2e2"/>
+      <stop offset="1" stop-color="#969696"/>
+    </linearGradient>
+    <linearGradient id="lensGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d7d7d7"/>
+      <stop offset="0.5" stop-color="#f1f1f1"/>
+      <stop offset="1" stop-color="#bfbfbf"/>
+    </linearGradient>
+    <marker id="greenArrow" markerWidth="13" markerHeight="13" refX="10" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#2b9f00"/>
+    </marker>
+    <marker id="redArrow" markerWidth="13" markerHeight="13" refX="10" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#e00000"/>
+    </marker>
+    <style>
+      .label { font-family: Inter, Arial, Helvetica, sans-serif; fill: #000; text-anchor: middle; font-weight: 700; }
+      .angle { font-family: Inter, Arial, Helvetica, sans-serif; fill: #000; text-anchor: middle; font-weight: 700; }
+      .beam { fill: none; stroke-linecap: butt; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1536" height="1024" fill="#fff"/>
+
+  <g id="title">
+    <text x="768" y="71" class="label" font-size="50">Confocal Fluorescence &amp; Polarization Detection Setup</text>
+  </g>
+
+  <g id="optical-paths">
+    <path class="beam" d="M274 242 H381" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+    <path class="beam" d="M406 242 H504" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+    <path class="beam" d="M593 242 V423" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+    <path class="beam" d="M593 482 V678" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+    <path class="beam" d="M570 788 L579 911" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+
+    <path class="beam" d="M603 486 H758" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M872 486 H975" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M1050 486 H1160" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M1150 486 H1331" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M604 486 V575" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M603 679 V830" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <path class="beam" d="M1099 486 V697" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+  </g>
+
+  <g id="laser">
+    <rect x="27" y="185" width="247" height="119" fill="#d3d3d3" stroke="#000" stroke-width="3.5"/>
+    <text x="151" y="238" class="label" font-size="34">532 nm Laser</text>
+    <text x="151" y="276" class="label" font-size="34">(H-pol)</text>
+  </g>
+
+  <g id="hwp">
+    <rect x="383" y="183" width="23" height="118" rx="11.5" fill="#d2d2d2" stroke="#000" stroke-width="3.5"/>
+    <text x="395" y="335" class="label" font-size="35">HWP</text>
+  </g>
+
+  <g id="polarization-labels">
+    <g class="scivector-math" data-latex="H" data-x="322" data-y="219" data-font-size="36" data-text-anchor="start" data-dominant-baseline="alphabetic" data-fill="#008000" data-math-display="inline" data-fallback="H" transform="translate(322, 219) scale(0.036)"><g stroke="#008000" fill="#008000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+    <g class="scivector-math" data-latex="H" data-x="480" data-y="219" data-font-size="36" data-text-anchor="start" data-dominant-baseline="alphabetic" data-fill="#008000" data-math-display="inline" data-fallback="H" transform="translate(480, 219) scale(0.036)"><g stroke="#008000" fill="#008000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+    <g class="scivector-math" data-latex="H" data-x="1240" data-y="456" data-font-size="39" data-text-anchor="start" data-dominant-baseline="alphabetic" data-fill="#e00000" data-math-display="inline" data-fallback="H" transform="translate(1240, 456) scale(0.039)"><g stroke="#e00000" fill="#e00000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+    <g class="scivector-math" data-latex="V" data-x="1137" data-y="618" data-font-size="39" data-text-anchor="start" data-dominant-baseline="alphabetic" data-fill="#e00000" data-math-display="inline" data-fallback="V" transform="translate(1137, 618) scale(0.039)"><g stroke="#e00000" fill="#e00000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D449" d="M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z"/></g></g></g></g>
+  </g>
+
+  <g id="mirror-m1">
+    <polygon points="539,190 553,177 648,270 635,285" fill="url(#mirrorGradient)" stroke="#000" stroke-width="3.5"/>
+    <text x="645" y="195" class="label" font-size="36">M1</text>
+    <path d="M644 267 L665 226" fill="none" stroke="#000" stroke-width="2.5"/>
+    <path d="M644 267 H708" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M644 267 A47 47 0 0 1 665 226" fill="none" stroke="#000" stroke-width="2"/>
+    <text x="686" y="240" class="angle" font-size="29">45°</text>
+  </g>
+
+  <g id="dichroic-mirror">
+    <polygon points="528,534 637,423 651,437 543,548" fill="#b8dff2" stroke="#000" stroke-width="3.5"/>
+    <text x="389" y="464" class="label" font-size="35">DM</text>
+    <text x="384" y="502" class="label" font-size="29">(532 nm reflect,</text>
+    <text x="382" y="535" class="label" font-size="29">680 nm transmit)</text>
+    <line x1="506" y1="482" x2="566" y2="501" stroke="#000" stroke-width="2.5"/>
+    <path d="M607 511 V550 H681" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M607 511 A39 39 0 0 1 643 542" fill="none" stroke="#000" stroke-width="2"/>
+    <text x="658" y="529" class="angle" font-size="29">45°</text>
+  </g>
+
+  <g id="bandpass-filter">
+    <rect x="837" y="428" width="35" height="116" fill="url(#lensGradient)" stroke="#000" stroke-width="3.5"/>
+    <text x="855" y="351" class="label" font-size="35">BPF</text>
+    <text x="856" y="389" class="label" font-size="30">(680±10 nm)</text>
+  </g>
+
+  <g id="polarizing-beam-splitter">
+    <rect x="1047" y="436" width="102" height="102" fill="url(#mirrorGradient)" stroke="#000" stroke-width="3.5"/>
+    <line x1="1047" y1="538" x2="1149" y2="436" stroke="#000" stroke-width="2.5"/>
+    <line x1="1109" y1="394" x2="1096" y2="435" stroke="#000" stroke-width="2.5"/>
+    <text x="1108" y="344" class="label" font-size="35">PBS</text>
+    <text x="1108" y="381" class="label" font-size="30">(45°)</text>
+    <path d="M1150 511 V546 H1223" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="7 6"/>
+    <path d="M1150 511 A35 35 0 0 1 1186 539" fill="none" stroke="#000" stroke-width="2"/>
+    <text x="1206" y="528" class="angle" font-size="29">45°</text>
+  </g>
+
+  <g id="objective">
+    <path d="M519 694 C548 676 640 676 667 694 L667 787 C665 807 615 830 593 830 C568 830 522 807 519 787 Z" fill="url(#objectiveGradient)" stroke="#000" stroke-width="3.5"/>
+    <ellipse cx="593" cy="693" rx="74" ry="20" fill="#c8c8c8" stroke="#000" stroke-width="3.5"/>
+    <path d="M519 787 C520 808 563 831 593 831 C622 831 665 809 667 787" fill="#b9dff2" stroke="#000" stroke-width="3.5"/>
+    <text x="377" y="729" class="label" font-size="35">Objective</text>
+    <text x="377" y="767" class="label" font-size="31">(NA = 0.85)</text>
+    <line x1="469" y1="738" x2="520" y2="752" stroke="#000" stroke-width="2.5"/>
+  </g>
+
+  <g id="sample-cell">
+    <rect x="469" y="915" width="246" height="73" fill="#d3d3d3" stroke="#000" stroke-width="3.5"/>
+    <text x="592" y="961" class="label" font-size="35">Sample Cell</text>
+  </g>
+
+  <g id="detectors">
+    <rect x="1335" y="442" width="164" height="89" fill="#d3d3d3" stroke="#000" stroke-width="3.5"/>
+    <text x="1417" y="496" class="label" font-size="38">SPD1</text>
+    <rect x="1025" y="697" width="164" height="89" fill="#d3d3d3" stroke="#000" stroke-width="3.5"/>
+    <text x="1107" y="751" class="label" font-size="38">SPD2</text>
+  </g>
+
+  <g id="legend">
+    <rect x="918" y="854" width="597" height="137" rx="14" fill="#fff" stroke="#777" stroke-width="3"/>
+    <path d="M945 892 H1061" class="beam" stroke="#2b9f00" stroke-width="7" marker-end="url(#greenArrow)"/>
+    <text x="1247" y="900" class="label" font-size="33" text-anchor="start">532 nm Pump Beam</text>
+    <path d="M945 949 H1061" class="beam" stroke="#e00000" stroke-width="7" marker-end="url(#redArrow)"/>
+    <text x="1247" y="957" class="label" font-size="33" text-anchor="start">680 nm Fluorescence Signal</text>
+  </g>
+</svg>

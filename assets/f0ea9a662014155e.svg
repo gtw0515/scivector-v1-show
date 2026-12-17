@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" font-family="Inter, Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="ligand-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62a3f8"/>
+      <stop offset="1" stop-color="#1b5ed2"/>
+    </linearGradient>
+  </defs>
+
+  <rect id="background" x="0" y="0" width="1536" height="1024" fill="#ffffff"/>
+
+  <!-- Plasma membrane lipid bilayer -->
+  <g id="plasma-membrane">
+    <g id="membrane-tails" fill="none" stroke="#a3a7b0" stroke-width="1.4" stroke-linecap="round">
+      <path id="tails-upper-leaflet" d="M3.5 199q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27 m8.9-27q-2 14-.5 27m5.5-27q2 14 .5 27"/>
+      <path id="tails-lower-leaflet" d="M3.5 252q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23 m8.9 23q-2-14-.5-23m5.5 23q2-14 .5-23"/>
+    </g>
+    <g id="heads-upper-leaflet" fill="#bfc2c9" stroke="#6d717c" stroke-width="1.2">
+      <circle cx="6" cy="193" r="6.5"/><circle cx="20.4" cy="193" r="6.5"/><circle cx="34.8" cy="193" r="6.5"/><circle cx="49.2" cy="193" r="6.5"/><circle cx="63.6" cy="193" r="6.5"/>
+      <circle cx="78" cy="193" r="6.5"/><circle cx="92.4" cy="193" r="6.5"/><circle cx="106.8" cy="193" r="6.5"/><circle cx="121.2" cy="193" r="6.5"/><circle cx="135.6" cy="193" r="6.5"/>
+      <circle cx="150" cy="193" r="6.5"/><circle cx="164.4" cy="193" r="6.5"/><circle cx="178.8" cy="193" r="6.5"/><circle cx="193.2" cy="193" r="6.5"/><circle cx="207.6" cy="193" r="6.5"/>
+      <circle cx="222" cy="193" r="6.5"/><circle cx="236.4" cy="193" r="6.5"/><circle cx="250.8" cy="193" r="6.5"/><circle cx="265.2" cy="193" r="6.5"/><circle cx="279.6" cy="193" r="6.5"/>
+      <circle cx="294" cy="193" r="6.5"/><circle cx="308.4" cy="193" r="6.5"/><circle cx="322.8" cy="193" r="6.5"/><circle cx="337.2" cy="193" r="6.5"/><circle cx="351.6" cy="193" r="6.5"/>
+      <circle cx="366" cy="193" r="6.5"/><circle cx="380.4" cy="193" r="6.5"/><circle cx="394.8" cy="193" r="6.5"/><circle cx="409.2" cy="193" r="6.5"/><circle cx="423.6" cy="193" r="6.5"/>
+      <circle cx="438" cy="193" r="6.5"/><circle cx="452.4" cy="193" r="6.5"/><circle cx="466.8" cy="193" r="6.5"/><circle cx="481.2" cy="193" r="6.5"/><circle cx="495.6" cy="193" r="6.5"/>
+      <circle cx="510" cy="193" r="6.5"/><circle cx="524.4" cy="193" r="6.5"/><circle cx="538.8" cy="193" r="6.5"/><circle cx="553.2" cy="193" r="6.5"/><circle cx="567.6" cy="193" r="6.5"/>
+      <circle cx="582" cy="193" r="6.5"/><circle cx="596.4" cy="193" r="6.5"/><circle cx="610.8" cy="193" r="6.5"/><circle cx="625.2" cy="193" r="6.5"/><circle cx="639.6" cy="193" r="6.5"/>
+      <circle cx="654" cy="193" r="6.5"/><circle cx="668.4" cy="193" r="6.5"/><circle cx="682.8" cy="193" r="6.5"/><circle cx="697.2" cy="193" r="6.5"/><circle cx="711.6" cy="193" r="6.5"/>
+      <circle cx="726" cy="193" r="6.5"/><circle cx="740.4" cy="193" r="6.5"/><circle cx="754.8" cy="193" r="6.5"/><circle cx="769.2" cy="193" r="6.5"/><circle cx="783.6" cy="193" r="6.5"/>
+      <circle cx="798" cy="193" r="6.5"/><circle cx="812.4" cy="193" r="6.5"/><circle cx="826.8" cy="193" r="6.5"/><circle cx="841.2" cy="193" r="6.5"/><circle cx="855.6" cy="193" r="6.5"/>
+      <circle cx="870" cy="193" r="6.5"/><circle cx="884.4" cy="193" r="6.5"/><circle cx="898.8" cy="193" r="6.5"/><circle cx="913.2" cy="193" r="6.5"/><circle cx="927.6" cy="193" r="6.5"/>
+      <circle cx="942" cy="193" r="6.5"/><circle cx="956.4" cy="193" r="6.5"/><circle cx="970.8" cy="193" r="6.5"/><circle cx="985.2" cy="193" r="6.5"/><circle cx="999.6" cy="193" r="6.5"/>
+      <circle cx="1014" cy="193" r="6.5"/><circle cx="1028.4" cy="193" r="6.5"/><circle cx="1042.8" cy="193" r="6.5"/><circle cx="1057.2" cy="193" r="6.5"/><circle cx="1071.6" cy="193" r="6.5"/>
+      <circle cx="1086" cy="193" r="6.5"/><circle cx="1100.4" cy="193" r="6.5"/><circle cx="1114.8" cy="193" r="6.5"/><circle cx="1129.2" cy="193" r="6.5"/><circle cx="1143.6" cy="193" r="6.5"/>
+      <circle cx="1158" cy="193" r="6.5"/><circle cx="1172.4" cy="193" r="6.5"/><circle cx="1186.8" cy="193" r="6.5"/><circle cx="1201.2" cy="193" r="6.5"/><circle cx="1215.6" cy="193" r="6.5"/>
+      <circle cx="1230" cy="193" r="6.5"/><circle cx="1244.4" cy="193" r="6.5"/><circle cx="1258.8" cy="193" r="6.5"/><circle cx="1273.2" cy="193" r="6.5"/><circle cx="1287.6" cy="193" r="6.5"/>
+      <circle cx="1302" cy="193" r="6.5"/><circle cx="1316.4" cy="193" r="6.5"/><circle cx="1330.8" cy="193" r="6.5"/><circle cx="1345.2" cy="193" r="6.5"/><circle cx="1359.6" cy="193" r="6.5"/>
+      <circle cx="1374" cy="193" r="6.5"/><circle cx="1388.4" cy="193" r="6.5"/><circle cx="1402.8" cy="193" r="6.5"/><circle cx="1417.2" cy="193" r="6.5"/><circle cx="1431.6" cy="193" r="6.5"/>
+      <circle cx="1446" cy="193" r="6.5"/><circle cx="1460.4" cy="193" r="6.5"/><circle cx="1474.8" cy="193" r="6.5"/><circle cx="1489.2" cy="193" r="6.5"/><circle cx="1503.6" cy="193" r="6.5"/>
+      <circle cx="1518" cy="193" r="6.5"/><circle cx="1532.4" cy="193" r="6.5"/>
+    </g>
+    <g id="heads-lower-leaflet" fill="#bfc2c9" stroke="#6d717c" stroke-width="1.2">
+      <circle cx="6" cy="258" r="6.5"/><circle cx="20.4" cy="258" r="6.5"/><circle cx="34.8" cy="258" r="6.5"/><circle cx="49.2" cy="258" r="6.5"/><circle cx="63.6" cy="258" r="6.5"/>
+      <circle cx="78" cy="258" r="6.5"/><circle cx="92.4" cy="258" r="6.5"/><circle cx="106.8" cy="258" r="6.5"/><circle cx="121.2" cy="258" r="6.5"/><circle cx="135.6" cy="258" r="6.5"/>
+      <circle cx="150" cy="258" r="6.5"/><circle cx="164.4" cy="258" r="6.5"/><circle cx="178.8" cy="258" r="6.5"/><circle cx="193.2" cy="258" r="6.5"/><circle cx="207.6" cy="258" r="6.5"/>
+      <circle cx="222" cy="258" r="6.5"/><circle cx="236.4" cy="258" r="6.5"/><circle cx="250.8" cy="258" r="6.5"/><circle cx="265.2" cy="258" r="6.5"/><circle cx="279.6" cy="258" r="6.5"/>
+      <circle cx="294" cy="258" r="6.5"/><circle cx="308.4" cy="258" r="6.5"/><circle cx="322.8" cy="258" r="6.5"/><circle cx="337.2" cy="258" r="6.5"/><circle cx="351.6" cy="258" r="6.5"/>
+      <circle cx="366" cy="258" r="6.5"/><circle cx="380.4" cy="258" r="6.5"/><circle cx="394.8" cy="258" r="6.5"/><circle cx="409.2" cy="258" r="6.5"/><circle cx="423.6" cy="258" r="6.5"/>
+      <circle cx="438" cy="258" r="6.5"/><circle cx="452.4" cy="258" r="6.5"/><circle cx="466.8" cy="258" r="6.5"/><circle cx="481.2" cy="258" r="6.5"/><circle cx="495.6" cy="258" r="6.5"/>
+      <circle cx="510" cy="258" r="6.5"/><circle cx="524.4" cy="258" r="6.5"/><circle cx="538.8" cy="258" r="6.5"/><circle cx="553.2" cy="258" r="6.5"/><circle cx="567.6" cy="258" r="6.5"/>
+      <circle cx="582" cy="258" r="6.5"/><circle cx="596.4" cy="258" r="6.5"/><circle cx="610.8" cy="258" r="6.5"/><circle cx="625.2" cy="258" r="6.5"/><circle cx="639.6" cy="258" r="6.5"/>
+      <circle cx="654" cy="258" r="6.5"/><circle cx="668.4" cy="258" r="6.5"/><circle cx="682.8" cy="258" r="6.5"/><circle cx="697.2" cy="258" r="6.5"/><circle cx="711.6" cy="258" r="6.5"/>
+      <circle cx="726" cy="258" r="6.5"/><circle cx="740.4" cy="258" r="6.5"/><circle cx="754.8" cy="258" r="6.5"/><circle cx="769.2" cy="258" r="6.5"/><circle cx="783.6" cy="258" r="6.5"/>
+      <circle cx="798" cy="258" r="6.5"/><circle cx="812.4" cy="258" r="6.5"/><circle cx="826.8" cy="258" r="6.5"/><circle cx="841.2" cy="258" r="6.5"/><circle cx="855.6" cy="258" r="6.5"/>
+      <circle cx="870" cy="258" r="6.5"/><circle cx="884.4" cy="258" r="6.5"/><circle cx="898.8" cy="258" r="6.5"/><circle cx="913.2" cy="258" r="6.5"/><circle cx="927.6" cy="258" r="6.5"/>
+      <circle cx="942" cy="258" r="6.5"/><circle cx="956.4" cy="258" r="6.5"/><circle cx="970.8" cy="258" r="6.5"/><circle cx="985.2" cy="258" r="6.5"/><circle cx="999.6" cy="258" r="6.5"/>
+      <circle cx="1014" cy="258" r="6.5"/><circle cx="1028.4" cy="258" r="6.5"/><circle cx="1042.8" cy="258" r="6.5"/><circle cx="1057.2" cy="258" r="6.5"/><circle cx="1071.6" cy="258" r="6.5"/>
+      <circle cx="1086" cy="258" r="6.5"/><circle cx="1100.4" cy="258" r="6.5"/><circle cx="1114.8" cy="258" r="6.5"/><circle cx="1129.2" cy="258" r="6.5"/><circle cx="1143.6" cy="258" r="6.5"/>
+      <circle cx="1158" cy="258" r="6.5"/><circle cx="1172.4" cy="258" r="6.5"/><circle cx="1186.8" cy="258" r="6.5"/><circle cx="1201.2" cy="258" r="6.5"/><circle cx="1215.6" cy="258" r="6.5"/>
+      <circle cx="1230" cy="258" r="6.5"/><circle cx="1244.4" cy="258" r="6.5"/><circle cx="1258.8" cy="258" r="6.5"/><circle cx="1273.2" cy="258" r="6.5"/><circle cx="1287.6" cy="258" r="6.5"/>
+      <circle cx="1302" cy="258" r="6.5"/><circle cx="1316.4" cy="258" r="6.5"/><circle cx="1330.8" cy="258" r="6.5"/><circle cx="1345.2" cy="258" r="6.5"/><circle cx="1359.6" cy="258" r="6.5"/>
+      <circle cx="1374" cy="258" r="6.5"/><circle cx="1388.4" cy="258" r="6.5"/><circle cx="1402.8" cy="258" r="6.5"/><circle cx="1417.2" cy="258" r="6.5"/><circle cx="1431.6" cy="258" r="6.5"/>
+      <circle cx="1446" cy="258" r="6.5"/><circle cx="1460.4" cy="258" r="6.5"/><circle cx="1474.8" cy="258" r="6.5"/><circle cx="1489.2" cy="258" r="6.5"/><circle cx="1503.6" cy="258" r="6.5"/>
+      <circle cx="1518" cy="258" r="6.5"/><circle cx="1532.4" cy="258" r="6.5"/>
+    </g>
+  </g>
+
+  <!-- Compartment labels -->
+  <g id="compartment-labels" font-weight="700" fill="#111111" text-anchor="middle">
+    <g id="label-extracellular-space">
+      <rect x="7" y="9" width="238" height="43" rx="11" fill="#e9e9ee"/>
+      <text x="126" y="38" font-size="22">Extracellular Space</text>
+    </g>
+    <g id="label-plasma-membrane">
+      <rect x="7" y="204" width="163" height="61" rx="11" fill="#e9e9ee"/>
+      <text x="88.5" y="229" font-size="23">Plasma</text>
+      <text x="88.5" y="254" font-size="23">Membrane</text>
+    </g>
+    <g id="label-cytoplasm">
+      <rect x="9" y="386" width="165" height="40" rx="11" fill="#e9e9ee"/>
+      <text x="91.5" y="414" font-size="23">Cytoplasm</text>
+    </g>
+  </g>
+
+  <!-- Nucleus -->
+  <g id="nucleus">
+    <ellipse id="nuclear-envelope-outer" cx="340" cy="1200" rx="517" ry="471" fill="#d9d3f0" stroke="#8a7bc2" stroke-width="4"/>
+    <ellipse id="nucleoplasm" cx="340" cy="1200" rx="503" ry="457" fill="#ece8f8" stroke="#8a7bc2" stroke-width="4"/>
+    <g id="nuclear-pores" fill="#cbc2ea" stroke="#6e5ba6" stroke-width="1.6">
+      <g id="pore-stat3" transform="translate(340 737)">
+        <rect x="-19" y="-17" width="12" height="34" rx="6"/>
+        <rect x="7" y="-17" width="12" height="34" rx="6"/>
+      </g>
+      <g id="pore-left-1" transform="translate(190 756.5) rotate(-15.6)">
+        <rect x="-11" y="-16" width="9" height="32" rx="4.5"/>
+        <rect x="2" y="-16" width="9" height="32" rx="4.5"/>
+      </g>
+      <g id="pore-left-2" transform="translate(67 808.1) rotate(-30)">
+        <rect x="-11" y="-16" width="9" height="32" rx="4.5"/>
+        <rect x="2" y="-16" width="9" height="32" rx="4.5"/>
+      </g>
+      <g id="pore-right-1" transform="translate(497 758.6) rotate(16.4)">
+        <rect x="-11" y="-16" width="9" height="32" rx="4.5"/>
+        <rect x="2" y="-16" width="9" height="32" rx="4.5"/>
+      </g>
+      <g id="pore-right-2" transform="translate(627 816.4) rotate(31.8)">
+        <rect x="-11" y="-16" width="9" height="32" rx="4.5"/>
+        <rect x="2" y="-16" width="9" height="32" rx="4.5"/>
+      </g>
+      <g id="pore-right-3" transform="translate(752 926.5) rotate(51.3)">
+        <rect x="-11" y="-16" width="9" height="32" rx="4.5"/>
+        <rect x="2" y="-16" width="9" height="32" rx="4.5"/>
+      </g>
+    </g>
+    <g id="label-nucleus" font-weight="700" fill="#111111" text-anchor="middle">
+      <rect x="24" y="850" width="151" height="43" rx="11" fill="#dcd9e6"/>
+      <text x="99.5" y="880" font-size="24">Nucleus</text>
+    </g>
+  </g>
+
+  <!-- EGF and EGFR -->
+  <g id="egf-egfr-pathway">
+    <g id="egf-ligand">
+      <circle cx="141" cy="122" r="29" fill="url(#ligand-gradient)" stroke="#0b3a8c" stroke-width="2.5"/>
+      <text x="141" y="129" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">EGF</text>
+    </g>
+    <g id="egfr-monomer">
+      <path d="M315 160L315 152C303 148 293 136 295 113A4 4 0 0 1 303 113C303 132 311 140 323 140C335 140 343 132 343 113A4 4 0 0 1 351 113C353 136 343 148 331 152L331 275A8 8 0 0 1 315 275Z" fill="#8db8ea" stroke="#2a5ca8" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <g id="egfr-dimer">
+      <circle id="dimer-ligand-1" cx="587" cy="109" r="18" fill="url(#ligand-gradient)" stroke="#0b3a8c" stroke-width="2.5"/>
+      <circle id="dimer-ligand-2" cx="647" cy="109" r="18" fill="url(#ligand-gradient)" stroke="#0b3a8c" stroke-width="2.5"/>
+      <path id="dimer-subunit-1" d="M579 160L579 152C567 148 557 136 559 113A4 4 0 0 1 567 113C567 132 575 140 587 140C599 140 607 132 607 113A4 4 0 0 1 615 113C617 136 607 148 595 152L595 300A8 8 0 0 1 579 300Z" fill="#8db8ea" stroke="#2a5ca8" stroke-width="2.5" stroke-linejoin="round"/>
+      <path id="dimer-subunit-2" d="M639 160L639 152C627 148 617 136 619 113A4 4 0 0 1 627 113C627 132 635 140 647 140C659 140 667 132 667 113A4 4 0 0 1 675 113C677 136 667 148 655 152L655 300A8 8 0 0 1 639 300Z" fill="#8db8ea" stroke="#2a5ca8" stroke-width="2.5" stroke-linejoin="round"/>
+      <g id="egfr-phospho-sites" font-size="21" font-weight="700" fill="#000000" text-anchor="middle">
+        <circle cx="587" cy="273" r="17" fill="#ffe81a" stroke="#111111" stroke-width="2"/>
+        <text x="587" y="280.5">P</text>
+        <circle cx="647" cy="273" r="17" fill="#ffe81a" stroke="#111111" stroke-width="2"/>
+        <text x="647" y="280.5">P</text>
+      </g>
+    </g>
+    <g id="egf-egfr-arrows" fill="#000000" stroke="#000000" stroke-width="2.6" stroke-linecap="round">
+      <g id="arrow-egf-to-egfr">
+        <path d="M178 122Q228 119 274 141" fill="none"/>
+        <polygon points="285,146 269.5,145.9 275.1,134.1" stroke="none"/>
+      </g>
+      <g id="arrow-dimerization">
+        <line x1="371" y1="162" x2="540" y2="162"/>
+        <polygon points="553,162 539,155.5 539,168.5" stroke="none"/>
+      </g>
+    </g>
+    <g id="egf-egfr-labels" font-weight="700" fill="#000000" text-anchor="middle">
+      <text x="232" y="85" font-size="20">Binds /</text>
+      <text x="232" y="107" font-size="20">Activates</text>
+      <text x="328" y="91" font-size="23">EGFR</text>
+      <text x="452" y="121" font-size="19">Dimerization &amp;</text>
+      <text x="452" y="145" font-size="19">Autophosphorylation</text>
+      <text x="620" y="48" font-size="25">p-EGFR</text>
+      <text x="620" y="75" font-size="22">(EGFR dimer)</text>
+    </g>
+  </g>
+
+  <!-- PI3K and PIP signalling -->
+  <g id="pi3k-pathway">
+    <rect id="catalysis-label-clearing" x="930" y="203" width="132" height="46" fill="#ffffff"/>
+    <g id="pip-lipid-anchors" stroke="#111111" stroke-width="2" fill="#ffffff">
+      <line x1="1092" y1="238" x2="1092" y2="263"/><circle cx="1092" cy="235" r="3.5"/>
+      <line x1="1110" y1="238" x2="1110" y2="263"/><circle cx="1110" cy="235" r="3.5"/>
+      <line x1="1127" y1="238" x2="1127" y2="263"/><circle cx="1127" cy="235" r="3.5"/>
+      <line x1="1246" y1="238" x2="1246" y2="263"/><circle cx="1246" cy="235" r="3.5"/>
+      <line x1="1263" y1="238" x2="1263" y2="263"/><circle cx="1263" cy="235" r="3.5"/>
+      <line x1="1281" y1="238" x2="1281" y2="263"/><circle cx="1281" cy="235" r="3.5"/>
+    </g>
+    <g id="pi3k-node">
+      <rect x="802" y="279" width="102" height="54" rx="10" fill="#2f7fd8" stroke="#0c2a5e" stroke-width="3"/>
+      <text x="853" y="317" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle">PI3K</text>
+    </g>
+    <g id="pip2-node">
+      <ellipse cx="1110" cy="285" rx="33" ry="25" fill="#e6e6ea" stroke="#111111" stroke-width="2"/>
+      <g class="scivector-math" data-latex="\mathrm{PIP2}" data-x="1110" data-y="293" data-font-size="21" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="PIP2" transform="translate(1086.6585, 293) scale(0.021)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g></g></g></g></g>
+    </g>
+    <g id="pip3-node">
+      <ellipse cx="1262" cy="285" rx="39" ry="25" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <g class="scivector-math" data-latex="\mathrm{PIP3}" data-x="1262" data-y="293" data-font-size="22" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="PIP3" transform="translate(1237.547, 293) scale(0.022)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/></g></g></g></g></g>
+    </g>
+    <g id="drug-x-node">
+      <polygon points="722,443 743,412 866,412 887,443 866,473 743,473" fill="#f2303a" stroke="#8c0f17" stroke-width="2.5" stroke-linejoin="round"/>
+      <text x="804.5" y="454" font-size="29" font-weight="700" fill="#ffffff" text-anchor="middle">Drug-X</text>
+    </g>
+    <g id="pi3k-arrows" fill="#000000" stroke="#000000" stroke-width="2.6" stroke-linecap="round">
+      <g id="arrow-egfr-to-pi3k">
+        <line x1="660" y1="309" x2="783" y2="309"/>
+        <polygon points="796,309 782,302.5 782,315.5" stroke="none"/>
+      </g>
+      <g id="arrow-pi3k-to-pip2">
+        <line x1="910" y1="292" x2="1060" y2="292"/>
+        <polygon points="1073,292 1059,285.5 1059,298.5" stroke="none"/>
+      </g>
+      <g id="arrow-pip2-to-pip3">
+        <line x1="1152" y1="288" x2="1204" y2="288"/>
+        <polygon points="1217,288 1203,281.5 1203,294.5" stroke="none"/>
+      </g>
+      <g id="arrow-pip3-to-pdk1">
+        <path d="M1240 311C1195 335 1095 322 1025 367" fill="none"/>
+        <polygon points="1014,374 1022.4,361.1 1029.3,372.1" stroke="none"/>
+      </g>
+      <g id="arrow-pip3-to-akt">
+        <path d="M1311 313Q1322 340 1315 361" fill="none"/>
+        <polygon points="1311,374 1309.1,358.7 1321.5,362.7" stroke="none"/>
+      </g>
+    </g>
+    <g id="pi3k-inhibition" fill="none" stroke="#e8111f" stroke-width="5">
+      <path id="inhibit-drugx-to-pi3k" d="M839 412V346M824 346H854"/>
+    </g>
+    <g id="pi3k-labels" font-weight="700" fill="#000000" text-anchor="middle">
+      <text x="737" y="296" font-size="20">Activates</text>
+      <text x="996" y="219" font-size="19">Catalyzes</text>
+      <g class="scivector-math" data-latex="\mathrm{PIP2}\rightarrow\mathrm{PIP3}" data-x="996" data-y="242" data-font-size="19" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="PIP2 → PIP3" transform="translate(938.9848, 242) scale(0.019)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g></g><g data-mml-node="mo" transform="translate(2500.8,0)"><path data-c="2192" d="M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(3778.6,0)"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/></g></g></g></g></g>
+      <text x="779" y="378" font-size="20">Inhibits</text>
+    </g>
+  </g>
+
+  <!-- AKT, TSC and mTORC1 signalling -->
+  <g id="akt-mtor-pathway">
+    <g id="pdk1-node">
+      <ellipse cx="1014" cy="409" rx="53" ry="29" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <text x="1014" y="418" font-size="23" font-weight="700" fill="#000000" text-anchor="middle">PDK1</text>
+    </g>
+    <g id="akt-node">
+      <ellipse cx="1286" cy="409" rx="53" ry="29" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <text x="1286" y="419" font-size="28" font-weight="700" fill="#000000" text-anchor="middle">AKT</text>
+    </g>
+    <g id="p-akt-node">
+      <ellipse cx="999" cy="557" rx="63" ry="34" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <text x="999" y="567" font-size="28" font-weight="700" fill="#000000" text-anchor="middle">p-AKT</text>
+      <circle cx="1052" cy="524" r="17" fill="#ffe81a" stroke="#111111" stroke-width="2"/>
+      <text x="1052" y="531.5" font-size="21" font-weight="700" fill="#000000" text-anchor="middle">P</text>
+    </g>
+    <g id="foxo-node">
+      <ellipse cx="678" cy="555" rx="63" ry="33" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <text x="678" y="565" font-size="26" font-weight="700" fill="#000000" text-anchor="middle">FOXO</text>
+    </g>
+    <g id="tsc-node">
+      <rect x="890" y="651" width="193" height="54" rx="27" fill="#dcdce1" stroke="#111111" stroke-width="2"/>
+      <text x="986.5" y="687" font-size="25" font-weight="700" fill="#000000" text-anchor="middle">TSC1/TSC2</text>
+    </g>
+    <g id="mtorc1-node">
+      <rect x="895" y="781" width="183" height="54" rx="27" fill="#8fc8f1" stroke="#111111" stroke-width="2"/>
+      <text x="986.5" y="818" font-size="26" font-weight="700" fill="#000000" text-anchor="middle">mTORC1</text>
+    </g>
+    <g id="cell-growth-node">
+      <rect x="839" y="920" width="293" height="83" rx="20" fill="#8fc8f1" stroke="#111111" stroke-width="2.5"/>
+      <text x="985.5" y="956" font-size="28" font-weight="700" fill="#000000" text-anchor="middle">Cell Growth /</text>
+      <text x="985.5" y="988" font-size="28" font-weight="700" fill="#000000" text-anchor="middle">Protein Synthesis</text>
+    </g>
+    <g id="akt-mtor-arrows" fill="#000000" stroke="#000000" stroke-width="2.6" stroke-linecap="round">
+      <g id="arrow-pdk1-to-akt">
+        <line x1="1073" y1="411" x2="1213" y2="411"/>
+        <polygon points="1226,411 1212,404.5 1212,417.5" stroke="none"/>
+      </g>
+      <g id="arrow-pdk1-to-p-akt">
+        <line x1="1013" y1="451" x2="1013" y2="501"/>
+        <polygon points="1013,514 1006.5,500 1019.5,500" stroke="none"/>
+      </g>
+      <g id="arrow-tsc-to-mtorc1">
+        <line x1="981" y1="716" x2="981" y2="752"/>
+        <polygon points="981,765 974.5,751 987.5,751" stroke="none"/>
+      </g>
+      <g id="arrow-mtorc1-to-growth">
+        <line x1="981" y1="848" x2="981" y2="890"/>
+        <polygon points="981,903 974.5,889 987.5,889" stroke="none"/>
+      </g>
+    </g>
+    <g id="akt-mtor-inhibition" fill="none" stroke="#e8111f" stroke-width="5">
+      <path id="inhibit-p-akt-to-foxo" d="M936 557H758M758 543V571"/>
+      <path id="inhibit-p-akt-to-tsc" d="M1008 594V637M993 637H1023"/>
+    </g>
+    <g id="akt-mtor-labels" font-weight="700" fill="#000000" text-anchor="middle">
+      <text x="1006" y="344" font-size="19">Recruits</text>
+      <text x="1364" y="342" font-size="19">Recruits</text>
+      <text x="1150" y="396" font-size="19">Phosphorylates</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+<defs>
+<linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8e8e8"/><stop offset="0.5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#d8d8d8"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6ecfa"/><stop offset="0.5" stop-color="#5a9fd0"/><stop offset="1" stop-color="#cfe6f6"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a8a8a"/><stop offset="0.4" stop-color="#e0e0e0"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient>
+<linearGradient id="gp" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e8e8e8"/><stop offset="1" stop-color="#b8b8b8"/></linearGradient>
+</defs>
+<rect width="1536" height="1024" fill="#fdfdfd"/>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-weight="bold" fill="#111" text-anchor="middle">
+<text x="776" y="71" font-size="49">Confocal Fluorescence &amp; Polarization Detection Setup</text>
+</g>
+<g id="beams" fill="none" stroke-width="7">
+<g stroke="#1faa1f">
+<line x1="274" y1="243" x2="360" y2="243"/><line x1="408" y1="243" x2="520" y2="243"/>
+<line x1="593" y1="243" x2="593" y2="380"/><line x1="593" y1="380" x2="593" y2="445"/>
+<line x1="578" y1="445" x2="578" y2="665"/>
+<line x1="570" y1="825" x2="580" y2="900"/>
+<line x1="593" y1="243" x2="593" y2="445"/>
+</g>
+<g stroke="#d4141c">
+<line x1="603" y1="486" x2="780" y2="486"/><line x1="780" y1="486" x2="1000" y2="486"/><line x1="1000" y1="486" x2="1048" y2="486"/>
+<line x1="1152" y1="486" x2="1290" y2="486"/><line x1="1290" y1="486" x2="1336" y2="486"/>
+<line x1="603" y1="486" x2="603" y2="680"/><line x1="603" y1="840" x2="603" y2="914"/>
+<line x1="1102" y1="540" x2="1102" y2="696"/>
+</g>
+</g>
+<g id="arrowheads">
+<polygon points="360,243 338,232 338,254" fill="#1faa1f"/>
+<polygon points="522,243 500,232 500,254" fill="#1faa1f"/>
+<polygon points="593,382 582,360 604,360" fill="#1faa1f"/>
+<polygon points="578,676 567,654 589,654" fill="#1faa1f"/>
+<polygon points="578,914 567,892 589,892" fill="#1faa1f"/>
+<polygon points="603,576 592,598 614,598" fill="#d4141c"/>
+<polygon points="606,832 595,858 617,858" fill="#d4141c"/>
+<polygon points="780,486 758,475 758,497" fill="#d4141c"/>
+<polygon points="1000,486 978,475 978,497" fill="#d4141c"/>
+<polygon points="1294,486 1272,475 1272,497" fill="#d4141c"/>
+<polygon points="1102,654 1091,630 1113,630" fill="#d4141c" transform="translate(0,0)"/>
+</g>
+<g id="components" stroke="#222" stroke-width="3">
+<rect x="27" y="186" width="247" height="117" fill="#dcdcdc"/>
+<rect x="385" y="182" width="21" height="118" rx="9" fill="#d0d0d0"/>
+<polygon points="541,194 553,181 651,277 639,289" fill="url(#gm)"/>
+<polygon points="528,533 640,423 654,437 541,547" fill="url(#gb)"/>
+<rect x="838" y="429" width="34" height="115" fill="url(#gp)"/>
+<rect x="1048" y="437" width="102" height="101" fill="url(#gp)"/>
+<line x1="1048" y1="538" x2="1150" y2="437"/>
+<rect x="1336" y="442" width="164" height="87" fill="#dcdcdc"/>
+<rect x="1026" y="697" width="164" height="88" fill="#dcdcdc"/>
+<rect x="471" y="916" width="243" height="72" fill="#dcdcdc"/>
+<path d="M521 694 Q521 680 594 679 Q667 680 667 694 L667 790 Q667 828 594 828 Q521 828 521 790 Z" fill="url(#go)"/>
+<path d="M525 795 Q594 770 663 795 Q650 826 594 828 Q540 826 525 795 Z" fill="#b8b8b8"/>
+<ellipse cx="593" cy="812" rx="58" ry="16" fill="url(#gb)" stroke="none"/>
+</g>
+<g id="annotations" fill="none" stroke="#222" stroke-width="2">
+<line x1="640" y1="266" x2="710" y2="266" stroke-dasharray="7,5"/>
+<path d="M644 262 Q668 262 672 244"/>
+<line x1="663" y1="228" x2="643" y2="258"/>
+<line x1="606" y1="551" x2="682" y2="551" stroke-dasharray="7,5"/>
+<path d="M616 517 Q624 540 640 545"/>
+<line x1="1150" y1="546" x2="1226" y2="546" stroke-dasharray="7,5"/>
+<path d="M1160 516 Q1168 538 1186 544"/>
+<line x1="1112" y1="396" x2="1098" y2="436"/>
+<line x1="505" y1="481" x2="566" y2="497"/>
+<line x1="470" y1="741" x2="520" y2="754"/>
+</g>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-weight="bold" fill="#111" text-anchor="middle" font-size="33">
+<text x="153" y="237">532 nm Laser</text>
+<text x="153" y="276">(H-pol)</text>
+<text x="396" y="333" font-size="30">HWP</text>
+<text x="645" y="196" font-size="30">M1</text>
+<text x="690" y="239" font-size="26" font-weight="normal">45°</text>
+<text x="390" y="464">DM</text>
+<text x="383" y="500" font-weight="normal" font-size="31">(532 nm reflect,</text>
+<text x="383" y="535" font-weight="normal" font-size="31">680 nm transmit)</text>
+<text x="664" y="527" font-size="26" font-weight="normal">45°</text>
+<text x="866" y="351">BPF</text>
+<text x="868" y="389" font-weight="normal" font-size="31">(680±10 nm)</text>
+<text x="1111" y="344">PBS</text>
+<text x="1112" y="383" font-weight="normal">(45°)</text>
+<text x="1211" y="527" font-size="26" font-weight="normal">45°</text>
+<text x="1421" y="497" font-size="36">SPD1</text>
+<text x="1108" y="752" font-size="36">SPD2</text>
+<text x="377" y="729">Objective</text>
+<text x="377" y="767" font-weight="normal">(NA = 0.85)</text>
+<text x="593" y="960">Sample Cell</text>
+</g>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-weight="bold" font-style="italic" text-anchor="middle" font-size="36">
+<g class="scivector-math" data-latex="H" data-x="324" data-y="220" data-font-size="36" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#1faa1f" data-math-display="inline" data-fallback="H" transform="translate(308.016, 220) scale(0.036)"><g stroke="#1faa1f" fill="#1faa1f" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+<g class="scivector-math" data-latex="H" data-x="482" data-y="220" data-font-size="36" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#1faa1f" data-math-display="inline" data-fallback="H" transform="translate(466.016, 220) scale(0.036)"><g stroke="#1faa1f" fill="#1faa1f" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+<g class="scivector-math" data-latex="H" data-x="1244" data-y="456" data-font-size="36" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#d4141c" data-math-display="inline" data-fallback="H" transform="translate(1228.016, 456) scale(0.036)"><g stroke="#d4141c" fill="#d4141c" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D43B" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 219 683Q260 681 355 681Q389 681 418 681T463 682T483 682Q499 682 499 672Q499 670 497 658Q492 641 487 638H485Q483 638 480 638T473 638T464 637T455 637Q416 636 405 634T387 623Q384 619 355 500Q348 474 340 442T328 395L324 380Q324 378 469 378H614L615 381Q615 384 646 504Q674 619 674 627T617 637Q594 637 587 639T580 648Q580 650 582 660Q586 677 588 679T604 682Q609 682 646 681T740 680Q802 680 835 681T871 682Q888 682 888 672Q888 645 876 638H874Q872 638 869 638T862 638T853 637T844 637Q805 636 794 634T776 623Q773 618 704 340T634 58Q634 51 638 51Q646 48 692 46H723Q729 38 729 37T726 19Q722 6 716 0H701Q664 2 567 2Q533 2 504 2T458 2T437 1Q420 1 420 10Q420 15 423 24Q428 43 433 45Q437 46 448 46H454Q481 46 514 49Q520 50 522 50T528 55T534 64T540 82T547 110T558 153Q565 181 569 198Q602 330 602 331T457 332H312L279 197Q245 63 245 58Q245 51 253 49T303 46H334Q340 38 340 37T337 19Q333 6 327 0H312Q275 2 178 2Q144 2 115 2T69 2T48 1Q31 1 31 10Q31 12 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"/></g></g></g></g>
+<g class="scivector-math" data-latex="V" data-x="1142" data-y="617" data-font-size="36" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#d4141c" data-math-display="inline" data-fallback="V" transform="translate(1128.158, 617) scale(0.036)"><g stroke="#d4141c" fill="#d4141c" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D449" d="M52 648Q52 670 65 683H76Q118 680 181 680Q299 680 320 683H330Q336 677 336 674T334 656Q329 641 325 637H304Q282 635 274 635Q245 630 242 620Q242 618 271 369T301 118L374 235Q447 352 520 471T595 594Q599 601 599 609Q599 633 555 637Q537 637 537 648Q537 649 539 661Q542 675 545 679T558 683Q560 683 570 683T604 682T668 681Q737 681 755 683H762Q769 676 769 672Q769 655 760 640Q757 637 743 637Q730 636 719 635T698 630T682 623T670 615T660 608T652 599T645 592L452 282Q272 -9 266 -16Q263 -18 259 -21L241 -22H234Q216 -22 216 -15Q213 -9 177 305Q139 623 138 626Q133 637 76 637H59Q52 642 52 648Z"/></g></g></g></g>
+</g>
+<g id="legend">
+<rect x="920" y="855" width="598" height="135" rx="18" fill="#fff" stroke="#666" stroke-width="3"/>
+<line x1="946" y1="892" x2="1048" y2="892" stroke="#1faa1f" stroke-width="6"/>
+<polygon points="1068,892 1040,879 1040,905" fill="#1faa1f"/>
+<line x1="946" y1="950" x2="1048" y2="950" stroke="#d4141c" stroke-width="6"/>
+<polygon points="1068,950 1040,937 1040,963" fill="#d4141c"/>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-size="32" fill="#111">
+<text x="1090" y="901">532 nm Pump Beam</text>
+<text x="1090" y="958">680 nm Fluorescence Signal</text>
+</g>
+</g>
+</svg>

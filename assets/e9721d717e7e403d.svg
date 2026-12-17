@@ -1,0 +1,553 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="viridis-grad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#440154"/>
+      <stop offset="16%" stop-color="#482878"/>
+      <stop offset="32%" stop-color="#3E4A89"/>
+      <stop offset="48%" stop-color="#31688E"/>
+      <stop offset="64%" stop-color="#21918C"/>
+      <stop offset="78%" stop-color="#35B779"/>
+      <stop offset="92%" stop-color="#90D743"/>
+      <stop offset="100%" stop-color="#FDE725"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1536" height="1024" fill="#ffffff"/>
+
+  <!-- PANEL A: VOLCANO PLOT -->
+  <g id="panel-a">
+    <text x="382" y="34" font-family="Inter, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#000000" text-anchor="middle">Panel A: Volcano Plot</text>
+
+    <!-- Plot Background and Frame -->
+    <rect x="74" y="65" width="618" height="427" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+
+    <!-- Scatter Cloud: NS (Gray) -->
+    <g id="scatter-ns" fill="#D3D3D3" opacity="0.85">
+      <!-- Base strip below threshold -->
+      <circle cx="95" cy="482" r="2.7"/><circle cx="112" cy="486" r="2.7"/><circle cx="128" cy="480" r="2.7"/><circle cx="145" cy="485" r="2.7"/>
+      <circle cx="162" cy="474" r="2.7"/><circle cx="178" cy="488" r="2.7"/><circle cx="195" cy="477" r="2.7"/><circle cx="212" cy="484" r="2.7"/>
+      <circle cx="228" cy="471" r="2.7"/><circle cx="245" cy="489" r="2.7"/><circle cx="262" cy="475" r="2.7"/><circle cx="278" cy="483" r="2.7"/>
+      <circle cx="295" cy="479" r="2.7"/><circle cx="312" cy="487" r="2.7"/><circle cx="322" cy="473" r="2.7"/><circle cx="334" cy="482" r="2.7"/>
+      <circle cx="346" cy="476" r="2.7"/><circle cx="358" cy="488" r="2.7"/><circle cx="366" cy="470" r="2.7"/><circle cx="375" cy="485" r="2.7"/>
+      <circle cx="386" cy="478" r="2.7"/><circle cx="396" cy="481" r="2.7"/><circle cx="408" cy="472" r="2.7"/><circle cx="418" cy="486" r="2.7"/>
+      <circle cx="432" cy="483" r="2.7"/><circle cx="446" cy="489" r="2.7"/><circle cx="460" cy="475" r="2.7"/><circle cx="476" cy="481" r="2.7"/>
+      <circle cx="492" cy="485" r="2.7"/><circle cx="508" cy="477" r="2.7"/><circle cx="525" cy="488" r="2.7"/><circle cx="542" cy="479" r="2.7"/>
+      <circle cx="558" cy="484" r="2.7"/><circle cx="575" cy="472" r="2.7"/><circle cx="592" cy="486" r="2.7"/><circle cx="608" cy="478" r="2.7"/>
+      <circle cx="625" cy="485" r="2.7"/><circle cx="642" cy="480" r="2.7"/><circle cx="658" cy="487" r="2.7"/><circle cx="672" cy="475" r="2.7"/>
+      <!-- Dense center mound between -1 and +1 -->
+      <circle cx="312" cy="462" r="2.7"/><circle cx="318" cy="455" r="2.7"/><circle cx="324" cy="460" r="2.7"/><circle cx="328" cy="448" r="2.7"/>
+      <circle cx="332" cy="457" r="2.7"/><circle cx="336" cy="442" r="2.7"/><circle cx="340" cy="451" r="2.7"/><circle cx="344" cy="464" r="2.7"/>
+      <circle cx="348" cy="436" r="2.7"/><circle cx="352" cy="446" r="2.7"/><circle cx="355" cy="459" r="2.7"/><circle cx="358" cy="428" r="2.7"/>
+      <circle cx="361" cy="440" r="2.7"/><circle cx="364" cy="452" r="2.7"/><circle cx="366" cy="418" r="2.7"/><circle cx="368" cy="433" r="2.7"/>
+      <circle cx="371" cy="445" r="2.7"/><circle cx="374" cy="458" r="2.7"/><circle cx="377" cy="422" r="2.7"/><circle cx="380" cy="438" r="2.7"/>
+      <circle cx="383" cy="450" r="2.7"/><circle cx="386" cy="463" r="2.7"/><circle cx="390" cy="431" r="2.7"/><circle cx="394" cy="444" r="2.7"/>
+      <circle cx="398" cy="456" r="2.7"/><circle cx="402" cy="424" r="2.7"/><circle cx="406" cy="439" r="2.7"/><circle cx="410" cy="452" r="2.7"/>
+      <circle cx="415" cy="461" r="2.7"/><circle cx="330" cy="441" r="2.7"/><circle cx="338" cy="435" r="2.7"/><circle cx="346" cy="426" r="2.7"/>
+      <circle cx="354" cy="417" r="2.7"/><circle cx="362" cy="408" r="2.7"/><circle cx="370" cy="412" r="2.7"/><circle cx="378" cy="420" r="2.7"/>
+      <circle cx="388" cy="415" r="2.7"/><circle cx="396" cy="428" r="2.7"/><circle cx="404" cy="435" r="2.7"/><circle cx="334" cy="467" r="2.7"/>
+      <circle cx="348" cy="468" r="2.7"/><circle cx="362" cy="465" r="2.7"/><circle cx="376" cy="467" r="2.7"/><circle cx="390" cy="466" r="2.7"/>
+      <circle cx="404" cy="468" r="2.7"/><circle cx="418" cy="465" r="2.7"/><circle cx="326" cy="470" r="2.7"/><circle cx="342" cy="471" r="2.7"/>
+      <circle cx="358" cy="472" r="2.7"/><circle cx="374" cy="471" r="2.7"/><circle cx="392" cy="473" r="2.7"/><circle cx="410" cy="471" r="2.7"/>
+    </g>
+
+    <!-- Scatter Cloud: Down (Blue) -->
+    <g id="scatter-down" fill="#1E90FF" opacity="0.85">
+      <!-- Dense core near threshold -->
+      <circle cx="98" cy="372" r="2.8"/><circle cx="104" cy="395" r="2.8"/><circle cx="110" cy="382" r="2.8"/><circle cx="116" cy="412" r="2.8"/>
+      <circle cx="122" cy="368" r="2.8"/><circle cx="128" cy="390" r="2.8"/><circle cx="134" cy="405" r="2.8"/><circle cx="140" cy="376" r="2.8"/>
+      <circle cx="145" cy="422" r="2.8"/><circle cx="150" cy="388" r="2.8"/><circle cx="156" cy="410" r="2.8"/><circle cx="162" cy="358" r="2.8"/>
+      <circle cx="168" cy="395" r="2.8"/><circle cx="174" cy="415" r="2.8"/><circle cx="180" cy="372" r="2.8"/><circle cx="186" cy="402" r="2.8"/>
+      <circle cx="192" cy="385" r="2.8"/><circle cx="198" cy="420" r="2.8"/><circle cx="204" cy="365" r="2.8"/><circle cx="210" cy="392" r="2.8"/>
+      <circle cx="216" cy="408" r="2.8"/><circle cx="222" cy="378" r="2.8"/><circle cx="228" cy="425" r="2.8"/><circle cx="234" cy="360" r="2.8"/>
+      <circle cx="240" cy="398" r="2.8"/><circle cx="246" cy="416" r="2.8"/><circle cx="252" cy="375" r="2.8"/><circle cx="258" cy="435" r="2.8"/>
+      <circle cx="264" cy="390" r="2.8"/><circle cx="270" cy="412" r="2.8"/><circle cx="276" cy="368" r="2.8"/><circle cx="282" cy="402" r="2.8"/>
+      <circle cx="288" cy="428" r="2.8"/><circle cx="294" cy="382" r="2.8"/><circle cx="300" cy="418" r="2.8"/><circle cx="305" cy="395" r="2.8"/>
+      <!-- Mid-height cluster -->
+      <circle cx="120" cy="340" r="2.7"/><circle cx="132" cy="325" r="2.7"/><circle cx="144" cy="348" r="2.7"/><circle cx="155" cy="332" r="2.7"/>
+      <circle cx="166" cy="355" r="2.7"/><circle cx="176" cy="318" r="2.7"/><circle cx="188" cy="342" r="2.7"/><circle cx="196" cy="365" r="2.7"/>
+      <circle cx="206" cy="328" r="2.7"/><circle cx="215" cy="350" r="2.7"/><circle cx="224" cy="336" r="2.7"/><circle cx="232" cy="360" r="2.7"/>
+      <circle cx="242" cy="315" r="2.7"/><circle cx="250" cy="345" r="2.7"/><circle cx="258" cy="370" r="2.7"/><circle cx="266" cy="328" r="2.7"/>
+      <circle cx="274" cy="352" r="2.7"/><circle cx="282" cy="338" r="2.7"/><circle cx="290" cy="364" r="2.7"/><circle cx="298" cy="322" r="2.7"/>
+      <circle cx="304" cy="348" r="2.7"/><circle cx="142" cy="305" r="2.7"/><circle cx="158" cy="312" r="2.7"/><circle cx="172" cy="295" r="2.7"/>
+      <circle cx="184" cy="308" r="2.7"/><circle cx="202" cy="302" r="2.7"/><circle cx="218" cy="318" r="2.7"/><circle cx="236" cy="292" r="2.7"/>
+      <circle cx="248" cy="304" r="2.7"/><circle cx="262" cy="312" r="2.7"/><circle cx="278" cy="296" r="2.7"/><circle cx="292" cy="308" r="2.7"/>
+      <!-- Upper tail -->
+      <circle cx="165" cy="275" r="2.6"/><circle cx="178" cy="262" r="2.6"/><circle cx="192" cy="280" r="2.6"/><circle cx="208" cy="252" r="2.6"/>
+      <circle cx="222" cy="268" r="2.6"/><circle cx="235" cy="285" r="2.6"/><circle cx="252" cy="248" r="2.6"/><circle cx="268" cy="264" r="2.6"/>
+      <circle cx="282" cy="278" r="2.6"/><circle cx="175" cy="242" r="2.6"/><circle cx="198" cy="235" r="2.6"/><circle cx="212" cy="222" r="2.6"/>
+      <circle cx="228" cy="246" r="2.6"/><circle cx="255" cy="218" r="2.6"/><circle cx="272" cy="238" r="2.6"/><circle cx="185" cy="212" r="2.6"/>
+      <circle cx="204" cy="198" r="2.6"/><circle cx="232" cy="205" r="2.6"/><circle cx="248" cy="192" r="2.6"/><circle cx="215" cy="178" r="2.6"/>
+      <circle cx="262" cy="182" r="2.6"/><circle cx="195" cy="168" r="2.6"/><circle cx="238" cy="162" r="2.6"/><circle cx="225" cy="145" r="2.6"/>
+      <!-- Isolated far-left blue points -->
+      <circle cx="75" cy="385" r="2.8"/><circle cx="82" cy="405" r="2.8"/><circle cx="88" cy="425" r="2.8"/><circle cx="102" cy="345" r="2.6"/>
+      <circle cx="115" cy="302" r="2.6"/><circle cx="138" cy="288" r="2.6"/>
+    </g>
+
+    <!-- Scatter Cloud: Up (Red) -->
+    <g id="scatter-up" fill="#FF4500" opacity="0.85">
+      <!-- Dense core near threshold -->
+      <circle cx="428" cy="390" r="2.8"/><circle cx="434" cy="415" r="2.8"/><circle cx="440" cy="372" r="2.8"/><circle cx="446" cy="402" r="2.8"/>
+      <circle cx="452" cy="425" r="2.8"/><circle cx="458" cy="382" r="2.8"/><circle cx="464" cy="408" r="2.8"/><circle cx="470" cy="365" r="2.8"/>
+      <circle cx="476" cy="395" r="2.8"/><circle cx="482" cy="420" r="2.8"/><circle cx="488" cy="378" r="2.8"/><circle cx="494" cy="412" r="2.8"/>
+      <circle cx="500" cy="358" r="2.8"/><circle cx="506" cy="388" r="2.8"/><circle cx="512" cy="416" r="2.8"/><circle cx="518" cy="370" r="2.8"/>
+      <circle cx="524" cy="402" r="2.8"/><circle cx="530" cy="428" r="2.8"/><circle cx="536" cy="385" r="2.8"/><circle cx="542" cy="410" r="2.8"/>
+      <circle cx="548" cy="362" r="2.8"/><circle cx="554" cy="392" r="2.8"/><circle cx="560" cy="422" r="2.8"/><circle cx="566" cy="375" r="2.8"/>
+      <circle cx="572" cy="405" r="2.8"/><circle cx="578" cy="368" r="2.8"/><circle cx="584" cy="398" r="2.8"/><circle cx="590" cy="430" r="2.8"/>
+      <circle cx="596" cy="382" r="2.8"/><circle cx="602" cy="415" r="2.8"/><circle cx="608" cy="372" r="2.8"/><circle cx="614" cy="405" r="2.8"/>
+      <circle cx="620" cy="388" r="2.8"/><circle cx="626" cy="418" r="2.8"/><circle cx="634" cy="395" r="2.8"/><circle cx="648" cy="378" r="2.8"/>
+      <!-- Mid-height cluster -->
+      <circle cx="436" cy="342" r="2.7"/><circle cx="448" cy="325" r="2.7"/><circle cx="460" cy="350" r="2.7"/><circle cx="472" cy="332" r="2.7"/>
+      <circle cx="484" cy="355" r="2.7"/><circle cx="496" cy="318" r="2.7"/><circle cx="508" cy="345" r="2.7"/><circle cx="520" cy="328" r="2.7"/>
+      <circle cx="532" cy="352" r="2.7"/><circle cx="544" cy="315" r="2.7"/><circle cx="556" cy="340" r="2.7"/><circle cx="568" cy="365" r="2.7"/>
+      <circle cx="580" cy="326" r="2.7"/><circle cx="592" cy="348" r="2.7"/><circle cx="604" cy="334" r="2.7"/><circle cx="616" cy="360" r="2.7"/>
+      <circle cx="628" cy="322" r="2.7"/><circle cx="640" cy="350" r="2.7"/><circle cx="654" cy="338" r="2.7"/><circle cx="442" cy="305" r="2.7"/>
+      <circle cx="466" cy="298" r="2.7"/><circle cx="488" cy="312" r="2.7"/><circle cx="510" cy="295" r="2.7"/><circle cx="534" cy="308" r="2.7"/>
+      <circle cx="558" cy="292" r="2.7"/><circle cx="582" cy="304" r="2.7"/><circle cx="606" cy="298" r="2.7"/><circle cx="630" cy="306" r="2.7"/>
+      <!-- Upper tail -->
+      <circle cx="462" cy="275" r="2.6"/><circle cx="484" cy="262" r="2.6"/><circle cx="506" cy="280" r="2.6"/><circle cx="528" cy="252" r="2.6"/>
+      <circle cx="550" cy="268" r="2.6"/><circle cx="572" cy="285" r="2.6"/><circle cx="594" cy="258" r="2.6"/><circle cx="618" cy="274" r="2.6"/>
+      <circle cx="474" cy="242" r="2.6"/><circle cx="498" cy="235" r="2.6"/><circle cx="522" cy="222" r="2.6"/><circle cx="548" cy="246" r="2.6"/>
+      <circle cx="574" cy="218" r="2.6"/><circle cx="598" cy="238" r="2.6"/><circle cx="492" cy="212" r="2.6"/><circle cx="516" cy="198" r="2.6"/>
+      <circle cx="542" cy="205" r="2.6"/><circle cx="568" cy="192" r="2.6"/><circle cx="588" cy="215" r="2.6"/><circle cx="508" cy="178" r="2.6"/>
+      <circle cx="462" cy="195" r="2.6"/><circle cx="534" cy="168" r="2.6"/><circle cx="556" cy="175" r="2.6"/>
+      <!-- Far-right isolated red points -->
+      <circle cx="656" cy="395" r="2.8"/><circle cx="676" cy="388" r="2.8"/><circle cx="645" cy="422" r="2.8"/><circle cx="635" cy="345" r="2.6"/>
+      <circle cx="618" cy="325" r="2.6"/><circle cx="605" cy="315" r="2.6"/>
+    </g>
+
+    <!-- Highlighted Top 8 Gene Points -->
+    <g id="top-genes-points">
+      <!-- Down / Blue top genes -->
+      <circle cx="217.6" cy="105.6" r="4.2" fill="#1E90FF" stroke="#0b5ed7" stroke-width="0.8"/>
+      <circle cx="220.5" cy="176.0" r="4.2" fill="#1E90FF" stroke="#0b5ed7" stroke-width="0.8"/>
+      <circle cx="242.7" cy="231.5" r="4.2" fill="#1E90FF" stroke="#0b5ed7" stroke-width="0.8"/>
+      <circle cx="239.2" cy="270.0" r="4.2" fill="#1E90FF" stroke="#0b5ed7" stroke-width="0.8"/>
+      <!-- Up / Red top genes -->
+      <circle cx="444.2" cy="122.6" r="4.2" fill="#FF4500" stroke="#b22222" stroke-width="0.8"/>
+      <circle cx="479.2" cy="188.8" r="4.2" fill="#FF4500" stroke="#b22222" stroke-width="0.8"/>
+      <circle cx="499.7" cy="242.2" r="4.2" fill="#FF4500" stroke="#b22222" stroke-width="0.8"/>
+      <circle cx="535.9" cy="272.1" r="4.2" fill="#FF4500" stroke="#b22222" stroke-width="0.8"/>
+    </g>
+
+    <!-- Threshold Dashed Lines -->
+    <g id="threshold-lines" stroke="#000000" stroke-width="1.6" stroke-dasharray="7,5">
+      <line x1="308.1" y1="65" x2="308.1" y2="492"/>
+      <line x1="424.9" y1="65" x2="424.9" y2="492"/>
+      <line x1="74" y1="464.2" x2="692" y2="464.2"/>
+    </g>
+
+    <!-- Gene Annotations and Arrows -->
+    <g id="gene-annotations" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#000000">
+      <!-- CXCL10 -->
+      <line x1="206" y1="90" x2="216" y2="103" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="184" y="86" text-anchor="middle">CXCL10</text>
+      <!-- STAT1 -->
+      <line x1="190" y1="166" x2="216" y2="174" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="168" y="164" text-anchor="middle">STAT1</text>
+      <!-- ISG15 -->
+      <line x1="214" y1="217" x2="239" y2="229" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="195" y="215" text-anchor="middle">ISG15</text>
+      <!-- IFI44L -->
+      <line x1="204" y1="264" x2="235" y2="269" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="174" y="262" text-anchor="middle">IFI44L</text>
+      <!-- IL6 -->
+      <line x1="430" y1="115" x2="441" y2="121" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="428" y="113" text-anchor="middle">IL6</text>
+      <!-- CCL2 -->
+      <line x1="504" y1="182" x2="482" y2="188" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="518" y="181" text-anchor="middle">CCL2</text>
+      <!-- TNF -->
+      <line x1="552" y1="235" x2="504" y2="241" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="568" y="234" text-anchor="middle">TNF</text>
+      <!-- IL1B -->
+      <line x1="604" y1="267" x2="541" y2="271" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+      <text x="622" y="266" text-anchor="middle">IL1B</text>
+    </g>
+
+    <!-- Legend Box -->
+    <g id="panel-a-legend">
+      <rect x="505" y="69" width="183" height="77" rx="2" fill="#ffffff" stroke="#cccccc" stroke-width="1.3"/>
+      <circle cx="520" cy="85" r="5" fill="#FF4500"/>
+      <text x="532" y="90" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.2" fill="#333333">Up (n = 1,245)</text>
+      <circle cx="520" cy="107" r="5" fill="#1E90FF"/>
+      <text x="532" y="112" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.2" fill="#333333">Down (n = 1,087)</text>
+      <circle cx="520" cy="129" r="5" fill="#D3D3D3"/>
+      <text x="532" y="134" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.2" fill="#333333">NS (n = 14,632)</text>
+    </g>
+
+    <!-- Y-Axis Ticks and Labels -->
+    <g id="panel-a-y-axis" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15.5" fill="#000000">
+      <line x1="74" y1="492.0" x2="69" y2="492.0" stroke="#000" stroke-width="1.5"/><text x="64" y="497.5" text-anchor="end">0.0</text>
+      <line x1="74" y1="449.3" x2="69" y2="449.3" stroke="#000" stroke-width="1.5"/><text x="64" y="454.8" text-anchor="end">2.0</text>
+      <line x1="74" y1="406.6" x2="69" y2="406.6" stroke="#000" stroke-width="1.5"/><text x="64" y="412.1" text-anchor="end">4.0</text>
+      <line x1="74" y1="363.9" x2="69" y2="363.9" stroke="#000" stroke-width="1.5"/><text x="64" y="369.4" text-anchor="end">6.0</text>
+      <line x1="74" y1="321.2" x2="69" y2="321.2" stroke="#000" stroke-width="1.5"/><text x="64" y="326.7" text-anchor="end">8.0</text>
+      <line x1="74" y1="278.5" x2="69" y2="278.5" stroke="#000" stroke-width="1.5"/><text x="64" y="284.0" text-anchor="end">10.0</text>
+      <line x1="74" y1="235.8" x2="69" y2="235.8" stroke="#000" stroke-width="1.5"/><text x="64" y="241.3" text-anchor="end">12.0</text>
+      <line x1="74" y1="193.1" x2="69" y2="193.1" stroke="#000" stroke-width="1.5"/><text x="64" y="198.6" text-anchor="end">14.0</text>
+      <line x1="74" y1="150.4" x2="69" y2="150.4" stroke="#000" stroke-width="1.5"/><text x="64" y="155.9" text-anchor="end">16.0</text>
+      <line x1="74" y1="107.7" x2="69" y2="107.7" stroke="#000" stroke-width="1.5"/><text x="64" y="113.2" text-anchor="end">18.0</text>
+      <line x1="74" y1="65.0" x2="69" y2="65.0" stroke="#000" stroke-width="1.5"/><text x="64" y="70.5" text-anchor="end">20.0</text>
+    </g>
+
+    <!-- X-Axis Ticks and Labels -->
+    <g id="panel-a-x-axis" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15.5" fill="#000000">
+      <line x1="74.5" y1="492" x2="74.5" y2="497" stroke="#000" stroke-width="1.5"/><text x="74.5" y="517" text-anchor="middle">−5</text>
+      <line x1="132.9" y1="492" x2="132.9" y2="497" stroke="#000" stroke-width="1.5"/><text x="132.9" y="517" text-anchor="middle">−4</text>
+      <line x1="191.3" y1="492" x2="191.3" y2="497" stroke="#000" stroke-width="1.5"/><text x="191.3" y="517" text-anchor="middle">−3</text>
+      <line x1="249.7" y1="492" x2="249.7" y2="497" stroke="#000" stroke-width="1.5"/><text x="249.7" y="517" text-anchor="middle">−2</text>
+      <line x1="308.1" y1="492" x2="308.1" y2="497" stroke="#000" stroke-width="1.5"/><text x="308.1" y="517" text-anchor="middle">−1</text>
+      <line x1="366.5" y1="492" x2="366.5" y2="497" stroke="#000" stroke-width="1.5"/><text x="366.5" y="517" text-anchor="middle">0</text>
+      <line x1="424.9" y1="492" x2="424.9" y2="497" stroke="#000" stroke-width="1.5"/><text x="424.9" y="517" text-anchor="middle">1</text>
+      <line x1="483.3" y1="492" x2="483.3" y2="497" stroke="#000" stroke-width="1.5"/><text x="483.3" y="517" text-anchor="middle">2</text>
+      <line x1="541.7" y1="492" x2="541.7" y2="497" stroke="#000" stroke-width="1.5"/><text x="541.7" y="517" text-anchor="middle">3</text>
+      <line x1="600.1" y1="492" x2="600.1" y2="497" stroke="#000" stroke-width="1.5"/><text x="600.1" y="517" text-anchor="middle">4</text>
+      <line x1="658.5" y1="492" x2="658.5" y2="497" stroke="#000" stroke-width="1.5"/><text x="658.5" y="517" text-anchor="middle">5</text>
+    </g>
+
+    <!-- Axis Titles -->
+    <g class="scivector-math" data-latex="-\log_{10}(\mathrm{padj})" data-x="34" data-y="279" data-font-size="19" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-orig-transform="rotate(-90 34 279)" data-fallback="-log10(padj)" transform="rotate(-90 34 279) translate(-20.2336, 279) scale(0.019)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mo"><path data-c="2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/></g><g data-mml-node="msub" transform="translate(944.7,0)"><g data-mml-node="mi"><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(278,0)"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(778,0)"/></g><g data-mml-node="TeXAtom" transform="translate(1311,-241.4) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><path data-c="31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/><path data-c="30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z" transform="translate(500,0)"/></g></g></g><g data-mml-node="mo" transform="translate(3012.8,0)"><path data-c="2061" d=""/></g><g data-mml-node="mo" transform="translate(3012.8,0)"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(3401.8,0)"><g data-mml-node="mi"><path data-c="70" d="M36 -148H50Q89 -148 97 -134V-126Q97 -119 97 -107T97 -77T98 -38T98 6T98 55T98 106Q98 140 98 177T98 243T98 296T97 335T97 351Q94 370 83 376T38 385H20V408Q20 431 22 431L32 432Q42 433 61 434T98 436Q115 437 135 438T165 441T176 442H179V416L180 390L188 397Q247 441 326 441Q407 441 464 377T522 216Q522 115 457 52T310 -11Q242 -11 190 33L182 40V-45V-101Q182 -128 184 -134T195 -145Q216 -148 244 -148H260V-194H252L228 -193Q205 -192 178 -192T140 -191Q37 -191 28 -194H20V-148H36ZM424 218Q424 292 390 347T305 402Q234 402 182 337V98Q222 26 294 26Q345 26 384 80T424 218Z"/><path data-c="61" d="M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z" transform="translate(556,0)"/><path data-c="64" d="M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z" transform="translate(1056,0)"/><path data-c="6A" d="M98 609Q98 637 116 653T160 669Q183 667 200 652T217 609Q217 579 200 564T158 549Q133 549 116 564T98 609ZM28 -163Q58 -168 64 -168Q124 -168 135 -77Q137 -65 137 141T136 353Q132 371 120 377T72 385H52V408Q52 431 54 431L58 432Q62 432 70 432T87 433T108 434T133 436Q151 437 171 438T202 441T214 442H218V184Q217 -36 217 -59T211 -98Q195 -145 153 -175T58 -205Q9 -205 -23 -179T-55 -117Q-55 -94 -40 -79T-2 -64T36 -79T52 -118Q52 -143 28 -163Z" transform="translate(1612,0)"/></g></g><g data-mml-node="mo" transform="translate(5319.8,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+    <g class="scivector-math" data-latex="\log_2\mathrm{FoldChange}" data-x="383" data-y="544" data-font-size="19" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="log2FoldChange" transform="translate(315.1111, 544) scale(0.019)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msub"><g data-mml-node="mi"><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(278,0)"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(778,0)"/></g><g data-mml-node="mn" transform="translate(1311,-241.4) scale(0.707)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g></g><g data-mml-node="mo" transform="translate(1714.6,0)"><path data-c="2061" d=""/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(1881.2,0)"><g data-mml-node="mi"><path data-c="46" d="M128 619Q121 626 117 628T101 631T58 634H25V680H582V676Q584 670 596 560T610 444V440H570V444Q563 493 561 501Q555 538 543 563T516 601T477 622T431 631T374 633H334H286Q252 633 244 631T233 621Q232 619 232 490V363H284Q287 363 303 363T327 364T349 367T372 373T389 385Q407 403 410 459V480H450V200H410V221Q407 276 389 296Q381 303 371 307T348 313T327 316T303 317T284 317H232V189L233 61Q240 54 245 52T270 48T333 46H360V0H348Q324 3 182 3Q51 3 36 0H25V46H58Q100 47 109 49T128 61V619Z"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(653,0)"/><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z" transform="translate(1153,0)"/><path data-c="64" d="M376 495Q376 511 376 535T377 568Q377 613 367 624T316 637H298V660Q298 683 300 683L310 684Q320 685 339 686T376 688Q393 689 413 690T443 693T454 694H457V390Q457 84 458 81Q461 61 472 55T517 46H535V0Q533 0 459 -5T380 -11H373V44L365 37Q307 -11 235 -11Q158 -11 96 50T34 215Q34 315 97 378T244 442Q319 442 376 393V495ZM373 342Q328 405 260 405Q211 405 173 369Q146 341 139 305T131 211Q131 155 138 120T173 59Q203 26 251 26Q322 26 373 103V342Z" transform="translate(1431,0)"/><path data-c="43" d="M56 342Q56 428 89 500T174 615T283 681T391 705Q394 705 400 705T408 704Q499 704 569 636L582 624L612 663Q639 700 643 704Q644 704 647 704T653 705H657Q660 705 666 699V419L660 413H626Q620 419 619 430Q610 512 571 572T476 651Q457 658 426 658Q322 658 252 588Q173 509 173 342Q173 221 211 151Q232 111 263 84T328 45T384 29T428 24Q517 24 571 93T626 244Q626 251 632 257H660L666 251V236Q661 133 590 56T403 -21Q262 -21 159 83T56 342Z" transform="translate(1987,0)"/><path data-c="68" d="M41 46H55Q94 46 102 60V68Q102 77 102 91T102 124T102 167T103 217T103 272T103 329Q103 366 103 407T103 482T102 542T102 586T102 603Q99 622 88 628T43 637H25V660Q25 683 27 683L37 684Q47 685 66 686T103 688Q120 689 140 690T170 693T181 694H184V367Q244 442 328 442Q451 442 463 329Q464 322 464 190V104Q464 66 466 59T477 49Q498 46 526 46H542V0H534L510 1Q487 2 460 2T422 3Q319 3 310 0H302V46H318Q379 46 379 62Q380 64 380 200Q379 335 378 343Q372 371 358 385T334 402T308 404Q263 404 229 370Q202 343 195 315T187 232V168V108Q187 78 188 68T191 55T200 49Q221 46 249 46H265V0H257L234 1Q210 2 183 2T145 3Q42 3 33 0H25V46H41Z" transform="translate(2709,0)"/><path data-c="61" d="M137 305T115 305T78 320T63 359Q63 394 97 421T218 448Q291 448 336 416T396 340Q401 326 401 309T402 194V124Q402 76 407 58T428 40Q443 40 448 56T453 109V145H493V106Q492 66 490 59Q481 29 455 12T400 -6T353 12T329 54V58L327 55Q325 52 322 49T314 40T302 29T287 17T269 6T247 -2T221 -8T190 -11Q130 -11 82 20T34 107Q34 128 41 147T68 188T116 225T194 253T304 268H318V290Q318 324 312 340Q290 411 215 411Q197 411 181 410T156 406T148 403Q170 388 170 359Q170 334 154 320ZM126 106Q126 75 150 51T209 26Q247 26 276 49T315 109Q317 116 318 175Q318 233 317 233Q309 233 296 232T251 223T193 203T147 166T126 106Z" transform="translate(3265,0)"/><path data-c="6E" d="M41 46H55Q94 46 102 60V68Q102 77 102 91T102 122T103 161T103 203Q103 234 103 269T102 328V351Q99 370 88 376T43 385H25V408Q25 431 27 431L37 432Q47 433 65 434T102 436Q119 437 138 438T167 441T178 442H181V402Q181 364 182 364T187 369T199 384T218 402T247 421T285 437Q305 442 336 442Q450 438 463 329Q464 322 464 190V104Q464 66 466 59T477 49Q498 46 526 46H542V0H534L510 1Q487 2 460 2T422 3Q319 3 310 0H302V46H318Q379 46 379 62Q380 64 380 200Q379 335 378 343Q372 371 358 385T334 402T308 404Q263 404 229 370Q202 343 195 315T187 232V168V108Q187 78 188 68T191 55T200 49Q221 46 249 46H265V0H257L234 1Q210 2 183 2T145 3Q42 3 33 0H25V46H41Z" transform="translate(3765,0)"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(4321,0)"/><path data-c="65" d="M28 218Q28 273 48 318T98 391T163 433T229 448Q282 448 320 430T378 380T406 316T415 245Q415 238 408 231H126V216Q126 68 226 36Q246 30 270 30Q312 30 342 62Q359 79 369 104L379 128Q382 131 395 131H398Q415 131 415 121Q415 117 412 108Q393 53 349 21T250 -11Q155 -11 92 58T28 218ZM333 275Q322 403 238 411H236Q228 411 220 410T195 402T166 381T143 340T127 274V267H333V275Z" transform="translate(4821,0)"/></g></g></g></g></g>
+  </g>
+
+  <!-- PANEL B: ENRICHMENT BUBBLE PLOT -->
+  <g id="panel-b">
+    <text x="1185" y="34" font-family="Inter, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#000000" text-anchor="middle">Panel B: Enrichment Bubble Plot</text>
+
+    <!-- Plot Area -->
+    <rect x="1030" y="65" width="340" height="400" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+
+    <!-- Vertical Grid Lines -->
+    <g stroke="#cccccc" stroke-width="1" stroke-dasharray="3,3">
+      <line x1="1086" y1="65" x2="1086" y2="465"/>
+      <line x1="1142" y1="65" x2="1142" y2="465"/>
+      <line x1="1198" y1="65" x2="1198" y2="465"/>
+      <line x1="1254" y1="65" x2="1254" y2="465"/>
+      <line x1="1310" y1="65" x2="1310" y2="465"/>
+      <line x1="1366" y1="65" x2="1366" y2="465"/>
+    </g>
+
+    <!-- Y-Axis Ticks and Pathway Labels -->
+    <g id="panel-b-y-axis" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.5" fill="#111111" text-anchor="end">
+      <line x1="1025" y1="98" x2="1030" y2="98" stroke="#000" stroke-width="1.5"/><text x="1020" y="103">Cytokine-cytokine receptor interaction</text>
+      <line x1="1025" y1="135" x2="1030" y2="135" stroke="#000" stroke-width="1.5"/><text x="1020" y="140">TNF signaling pathway</text>
+      <line x1="1025" y1="172" x2="1030" y2="172" stroke="#000" stroke-width="1.5"/><text x="1020" y="177">IL-17 signaling pathway</text>
+      <line x1="1025" y1="209" x2="1030" y2="209" stroke="#000" stroke-width="1.5"/><text x="1020" y="214">NF-kappa B signaling pathway</text>
+      <line x1="1025" y1="246" x2="1030" y2="246" stroke="#000" stroke-width="1.5"/><text x="1020" y="251">JAK-STAT signaling pathway</text>
+      <line x1="1025" y1="283" x2="1030" y2="283" stroke="#000" stroke-width="1.5"/><text x="1020" y="288">Chemokine signaling pathway</text>
+      <line x1="1025" y1="320" x2="1030" y2="320" stroke="#000" stroke-width="1.5"/><text x="1020" y="325">Hematopoietic cell lineage</text>
+      <line x1="1025" y1="357" x2="1030" y2="357" stroke="#000" stroke-width="1.5"/><text x="1020" y="362">Toll-like receptor signaling pathway</text>
+      <line x1="1025" y1="394" x2="1030" y2="394" stroke="#000" stroke-width="1.5"/><text x="1020" y="399">NOD-like receptor signaling pathway</text>
+      <line x1="1025" y1="431" x2="1030" y2="431" stroke="#000" stroke-width="1.5"/><text x="1020" y="436">Type I interferon signaling pathway</text>
+    </g>
+
+    <!-- X-Axis Ticks and Labels -->
+    <g id="panel-b-x-axis" font-family="Inter, Arial, Helvetica, sans-serif" font-size="15.5" fill="#000000" text-anchor="middle">
+      <line x1="1030" y1="465" x2="1030" y2="470" stroke="#000" stroke-width="1.5"/><text x="1030" y="489">0.00</text>
+      <line x1="1086" y1="465" x2="1086" y2="470" stroke="#000" stroke-width="1.5"/><text x="1086" y="489">0.05</text>
+      <line x1="1142" y1="465" x2="1142" y2="470" stroke="#000" stroke-width="1.5"/><text x="1142" y="489">0.10</text>
+      <line x1="1198" y1="465" x2="1198" y2="470" stroke="#000" stroke-width="1.5"/><text x="1198" y="489">0.15</text>
+      <line x1="1254" y1="465" x2="1254" y2="470" stroke="#000" stroke-width="1.5"/><text x="1254" y="489">0.20</text>
+      <line x1="1310" y1="465" x2="1310" y2="470" stroke="#000" stroke-width="1.5"/><text x="1310" y="489">0.25</text>
+      <line x1="1366" y1="465" x2="1366" y2="470" stroke="#000" stroke-width="1.5"/><text x="1366" y="489">0.30</text>
+    </g>
+
+    <text x="1200" y="508" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16.5" fill="#000000" text-anchor="middle">GeneRatio</text>
+
+    <!-- Enrichment Bubbles -->
+    <g id="enrichment-bubbles" opacity="0.95">
+      <circle cx="1316" cy="98" r="13.8" fill="#FDE725"/>
+      <circle cx="1235" cy="135" r="12.6" fill="#5EC962"/>
+      <circle cx="1198" cy="172" r="11.8" fill="#35B779"/>
+      <circle cx="1170" cy="209" r="11.2" fill="#21918C"/>
+      <circle cx="1161" cy="246" r="10.8" fill="#287C8E"/>
+      <circle cx="1144" cy="283" r="10.2" fill="#32648E"/>
+      <circle cx="1136" cy="320" r="9.6" fill="#3E4A89"/>
+      <circle cx="1125" cy="357" r="9.1" fill="#482878"/>
+      <circle cx="1114" cy="394" r="8.6" fill="#481567"/>
+      <circle cx="1097" cy="431" r="7.2" fill="#440154"/>
+    </g>
+
+    <!-- Colorbar -->
+    <g id="colorbar">
+      <rect x="1410" y="65" width="25" height="400" fill="url(#viridis-grad)" stroke="#000000" stroke-width="1.2"/>
+      <g class="scivector-math" data-latex="-\log_{10}(\mathrm{FDR})" data-x="1422" data-y="48" data-font-size="14.5" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#000000" data-math-display="inline" data-fallback="-log10(FDR)" transform="translate(1378.9074, 48) scale(0.0145)"><g stroke="#000000" fill="#000000" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mo"><path data-c="2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/></g><g data-mml-node="msub" transform="translate(944.7,0)"><g data-mml-node="mi"><path data-c="6C" d="M42 46H56Q95 46 103 60V68Q103 77 103 91T103 124T104 167T104 217T104 272T104 329Q104 366 104 407T104 482T104 542T103 586T103 603Q100 622 89 628T44 637H26V660Q26 683 28 683L38 684Q48 685 67 686T104 688Q121 689 141 690T171 693T182 694H185V379Q185 62 186 60Q190 52 198 49Q219 46 247 46H263V0H255L232 1Q209 2 183 2T145 3T107 3T57 1L34 0H26V46H42Z"/><path data-c="6F" d="M28 214Q28 309 93 378T250 448Q340 448 405 380T471 215Q471 120 407 55T250 -10Q153 -10 91 57T28 214ZM250 30Q372 30 372 193V225V250Q372 272 371 288T364 326T348 362T317 390T268 410Q263 411 252 411Q222 411 195 399Q152 377 139 338T126 246V226Q126 130 145 91Q177 30 250 30Z" transform="translate(278,0)"/><path data-c="67" d="M329 409Q373 453 429 453Q459 453 472 434T485 396Q485 382 476 371T449 360Q416 360 412 390Q410 404 415 411Q415 412 416 414V415Q388 412 363 393Q355 388 355 386Q355 385 359 381T368 369T379 351T388 325T392 292Q392 230 343 187T222 143Q172 143 123 171Q112 153 112 133Q112 98 138 81Q147 75 155 75T227 73Q311 72 335 67Q396 58 431 26Q470 -13 470 -72Q470 -139 392 -175Q332 -206 250 -206Q167 -206 107 -175Q29 -140 29 -75Q29 -39 50 -15T92 18L103 24Q67 55 67 108Q67 155 96 193Q52 237 52 292Q52 355 102 398T223 442Q274 442 318 416L329 409ZM299 343Q294 371 273 387T221 404Q192 404 171 388T145 343Q142 326 142 292Q142 248 149 227T179 192Q196 182 222 182Q244 182 260 189T283 207T294 227T299 242Q302 258 302 292T299 343ZM403 -75Q403 -50 389 -34T348 -11T299 -2T245 0H218Q151 0 138 -6Q118 -15 107 -34T95 -74Q95 -84 101 -97T122 -127T170 -155T250 -167Q319 -167 361 -139T403 -75Z" transform="translate(778,0)"/></g><g data-mml-node="TeXAtom" transform="translate(1311,-241.4) scale(0.707)" data-mjx-texclass="ORD"><g data-mml-node="mn"><path data-c="31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/><path data-c="30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z" transform="translate(500,0)"/></g></g></g><g data-mml-node="mo" transform="translate(3012.8,0)"><path data-c="2061" d=""/></g><g data-mml-node="mo" transform="translate(3012.8,0)"><path data-c="28" d="M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(3401.8,0)"><g data-mml-node="mi"><path data-c="46" d="M128 619Q121 626 117 628T101 631T58 634H25V680H582V676Q584 670 596 560T610 444V440H570V444Q563 493 561 501Q555 538 543 563T516 601T477 622T431 631T374 633H334H286Q252 633 244 631T233 621Q232 619 232 490V363H284Q287 363 303 363T327 364T349 367T372 373T389 385Q407 403 410 459V480H450V200H410V221Q407 276 389 296Q381 303 371 307T348 313T327 316T303 317T284 317H232V189L233 61Q240 54 245 52T270 48T333 46H360V0H348Q324 3 182 3Q51 3 36 0H25V46H58Q100 47 109 49T128 61V619Z"/><path data-c="44" d="M130 622Q123 629 119 631T103 634T60 637H27V683H228Q399 682 419 682T461 676Q504 667 546 641T626 573T685 470T708 336Q708 210 634 116T442 3Q429 1 228 0H27V46H60Q102 47 111 49T130 61V622ZM593 338Q593 439 571 501T493 602Q439 637 355 637H322H294Q238 637 234 628Q231 624 231 344Q231 62 232 59Q233 49 248 48T339 46H350Q456 46 515 95Q561 133 577 191T593 338Z" transform="translate(653,0)"/><path data-c="52" d="M130 622Q123 629 119 631T103 634T60 637H27V683H202H236H300Q376 683 417 677T500 648Q595 600 609 517Q610 512 610 501Q610 468 594 439T556 392T511 361T472 343L456 338Q459 335 467 332Q497 316 516 298T545 254T559 211T568 155T578 94Q588 46 602 31T640 16H645Q660 16 674 32T692 87Q692 98 696 101T712 105T728 103T732 90Q732 59 716 27T672 -16Q656 -22 630 -22Q481 -16 458 90Q456 101 456 163T449 246Q430 304 373 320L363 322L297 323H231V192L232 61Q238 51 249 49T301 46H334V0H323Q302 3 181 3Q59 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM491 499V509Q491 527 490 539T481 570T462 601T424 623T362 636Q360 636 340 636T304 637H283Q238 637 234 628Q231 624 231 492V360H289Q390 360 434 378T489 456Q491 467 491 499Z" transform="translate(1417,0)"/></g></g><g data-mml-node="mo" transform="translate(5554.8,0)"><path data-c="29" d="M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z"/></g></g></g></g>
+      <g font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000">
+        <line x1="1435" y1="80" x2="1440" y2="80" stroke="#000" stroke-width="1.5"/><text x="1445" y="85">12.0</text>
+        <line x1="1435" y1="154" x2="1440" y2="154" stroke="#000" stroke-width="1.5"/><text x="1445" y="159">10.0</text>
+        <line x1="1435" y1="228" x2="1440" y2="228" stroke="#000" stroke-width="1.5"/><text x="1445" y="233">8.0</text>
+        <line x1="1435" y1="302" x2="1440" y2="302" stroke="#000" stroke-width="1.5"/><text x="1445" y="307">6.0</text>
+        <line x1="1435" y1="376" x2="1440" y2="376" stroke="#000" stroke-width="1.5"/><text x="1445" y="381">4.0</text>
+        <line x1="1435" y1="450" x2="1440" y2="450" stroke="#000" stroke-width="1.5"/><text x="1445" y="455">2.0</text>
+      </g>
+    </g>
+
+    <!-- Count Legend -->
+    <g id="count-legend">
+      <rect x="1010" y="522" width="378" height="72" rx="3" fill="#ffffff" stroke="#cccccc" stroke-width="1.3"/>
+      <text x="1046" y="557" font-family="Inter, Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#222222" text-anchor="middle">Count</text>
+      <circle cx="1120" cy="550" r="4.2" fill="#888888" stroke="#444444" stroke-width="1.1"/>
+      <circle cx="1177" cy="550" r="6.5" fill="#888888" stroke="#444444" stroke-width="1.1"/>
+      <circle cx="1234" cy="550" r="8.8" fill="#888888" stroke="#444444" stroke-width="1.1"/>
+      <circle cx="1291" cy="550" r="11.2" fill="#888888" stroke="#444444" stroke-width="1.1"/>
+      <circle cx="1350" cy="550" r="13.5" fill="#888888" stroke="#444444" stroke-width="1.1"/>
+      <g font-family="Inter, Arial, Helvetica, sans-serif" font-size="14.5" fill="#000000" text-anchor="middle">
+        <text x="1120" y="581">8</text>
+        <text x="1177" y="581">12</text>
+        <text x="1234" y="581">16</text>
+        <text x="1291" y="581">20</text>
+        <text x="1350" y="581">24</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- PYTHON SCRIPT FOR REPRODUCIBILITY -->
+  <g id="python-script-panel">
+    <rect x="8" y="612" width="1520" height="406" rx="8" fill="#F2F2F2"/>
+    <text x="24" y="639" font-family="Inter, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#000000">Python script for reproducibility</text>
+
+    <!-- Column 1: Lines 1 to 24 -->
+    <g font-family="Courier New, Consolas, monospace" font-size="8.6" fill="#333333">
+      <text x="38" y="665" fill="#888888" text-anchor="end">1</text>
+      <text x="48" y="665"><tspan fill="#8e24aa">import</tspan> pandas <tspan fill="#8e24aa">as</tspan> pd</text>
+
+      <text x="38" y="677" fill="#888888" text-anchor="end">2</text>
+      <text x="48" y="677"><tspan fill="#8e24aa">import</tspan> numpy <tspan fill="#8e24aa">as</tspan> np</text>
+
+      <text x="38" y="689" fill="#888888" text-anchor="end">3</text>
+      <text x="48" y="689"><tspan fill="#8e24aa">import</tspan> matplotlib.pyplot <tspan fill="#8e24aa">as</tspan> plt</text>
+
+      <text x="38" y="701" fill="#888888" text-anchor="end">4</text>
+      <text x="48" y="701"><tspan fill="#8e24aa">from</tspan> adjustText <tspan fill="#8e24aa">import</tspan> adjust_text</text>
+
+      <text x="38" y="713" fill="#888888" text-anchor="end">5</text>
+
+      <text x="38" y="725" fill="#888888" text-anchor="end">6</text>
+      <text x="48" y="725" fill="#2e7d32"># Read data</text>
+
+      <text x="38" y="737" fill="#888888" text-anchor="end">7</text>
+      <text x="48" y="737">deg = pd.read_csv(<tspan fill="#a0522d">'deg_results.csv'</tspan>)</text>
+
+      <text x="38" y="749" fill="#888888" text-anchor="end">8</text>
+      <text x="48" y="749">go = pd.read_csv(<tspan fill="#a0522d">'go_enrichment.csv'</tspan>)</text>
+
+      <text x="38" y="761" fill="#888888" text-anchor="end">9</text>
+
+      <text x="38" y="773" fill="#888888" text-anchor="end">10</text>
+      <text x="48" y="773" fill="#2e7d32"># Determine significance for volcano plot</text>
+
+      <text x="38" y="785" fill="#888888" text-anchor="end">11</text>
+      <text x="48" y="785">deg[<tspan fill="#a0522d">'neglog10_padj'</tspan>] = -np.log10(deg[<tspan fill="#a0522d">'padj'</tspan>])</text>
+
+      <text x="38" y="797" fill="#888888" text-anchor="end">12</text>
+      <text x="48" y="797">deg[<tspan fill="#a0522d">'sig'</tspan>] = np.where(</text>
+
+      <text x="38" y="809" fill="#888888" text-anchor="end">13</text>
+      <text x="48" y="809">    (deg[<tspan fill="#a0522d">'log2FoldChange'</tspan>] &gt; <tspan fill="#1565c0">1</tspan>) &amp; (deg[<tspan fill="#a0522d">'padj'</tspan>] &lt; <tspan fill="#1565c0">0.05</tspan>), <tspan fill="#a0522d">'Up'</tspan>,</text>
+
+      <text x="38" y="821" fill="#888888" text-anchor="end">14</text>
+      <text x="48" y="821">    np.where((deg[<tspan fill="#a0522d">'log2FoldChange'</tspan>] &lt; -<tspan fill="#1565c0">1</tspan>) &amp; (deg[<tspan fill="#a0522d">'padj'</tspan>] &lt; <tspan fill="#1565c0">0.05</tspan>),</text>
+
+      <text x="38" y="833" fill="#888888" text-anchor="end">15</text>
+      <text x="48" y="833">             <tspan fill="#a0522d">'Down'</tspan>, <tspan fill="#a0522d">'NS'</tspan>)</text>
+
+      <text x="38" y="845" fill="#888888" text-anchor="end">16</text>
+      <text x="48" y="845">)</text>
+
+      <text x="38" y="857" fill="#888888" text-anchor="end">17</text>
+      <text x="48" y="857">up_n = (deg[<tspan fill="#a0522d">'sig'</tspan>] == <tspan fill="#a0522d">'Up'</tspan>).sum()</text>
+
+      <text x="38" y="869" fill="#888888" text-anchor="end">18</text>
+      <text x="48" y="869">down_n = (deg[<tspan fill="#a0522d">'sig'</tspan>] == <tspan fill="#a0522d">'Down'</tspan>).sum()</text>
+
+      <text x="38" y="881" fill="#888888" text-anchor="end">19</text>
+      <text x="48" y="881">ns_n = (deg[<tspan fill="#a0522d">'sig'</tspan>] == <tspan fill="#a0522d">'NS'</tspan>).sum()</text>
+
+      <text x="38" y="893" fill="#888888" text-anchor="end">20</text>
+
+      <text x="38" y="905" fill="#888888" text-anchor="end">21</text>
+      <text x="48" y="905" fill="#2e7d32"># Get top 8 genes by -log10(padj)</text>
+
+      <text x="38" y="917" fill="#888888" text-anchor="end">22</text>
+      <text x="48" y="917">top8 = deg.nlargest(<tspan fill="#1565c0">8</tspan>, <tspan fill="#a0522d">'neglog10_padj'</tspan>)[[<tspan fill="#a0522d">'gene'</tspan>,<tspan fill="#a0522d">'log2FoldChange'</tspan>,<tspan fill="#a0522d">'neglog10_padj'</tspan>]]</text>
+
+      <text x="38" y="929" fill="#888888" text-anchor="end">23</text>
+      <text x="48" y="929" fill="#2e7d32"># Colors</text>
+
+      <text x="38" y="941" fill="#888888" text-anchor="end">24</text>
+      <text x="48" y="941">colors = {<tspan fill="#a0522d">'Up'</tspan>:<tspan fill="#a0522d">'#FF4500'</tspan>, <tspan fill="#a0522d">'Down'</tspan>:<tspan fill="#a0522d">'#1E90FF'</tspan>, <tspan fill="#a0522d">'NS'</tspan>:<tspan fill="#a0522d">'#D3D3D3'</tspan>}</text>
+    </g>
+
+    <!-- Column 2: Lines 25 to 52 -->
+    <g font-family="Courier New, Consolas, monospace" font-size="8.6" fill="#333333">
+      <text x="544" y="665" fill="#888888" text-anchor="end">25</text>
+      <text x="554" y="665"> </text>
+
+      <text x="544" y="677" fill="#888888" text-anchor="end">26</text>
+      <text x="554" y="677" fill="#2e7d32"># Create figure with two panels</text>
+
+      <text x="544" y="689" fill="#888888" text-anchor="end">27</text>
+      <text x="554" y="689">fig, (ax1, ax2) = plt.subplots(<tspan fill="#1565c0">1</tspan>, <tspan fill="#1565c0">2</tspan>, figsize=(<tspan fill="#1565c0">18</tspan>, <tspan fill="#1565c0">8</tspan>), dpi=<tspan fill="#1565c0">300</tspan>,</text>
+
+      <text x="544" y="701" fill="#888888" text-anchor="end">28</text>
+      <text x="554" y="701">                               gridspec_kw={<tspan fill="#a0522d">'wspace'</tspan>: <tspan fill="#1565c0">0.35</tspan>})</text>
+
+      <text x="544" y="713" fill="#888888" text-anchor="end">29</text>
+      <text x="554" y="713" fill="#2e7d32"># ---------- Panel A: Volcano Plot ----------</text>
+
+      <text x="544" y="725" fill="#888888" text-anchor="end">30</text>
+      <text x="554" y="725"><tspan fill="#8e24aa">for</tspan> key <tspan fill="#8e24aa">in</tspan> [<tspan fill="#a0522d">'NS'</tspan>, <tspan fill="#a0522d">'Down'</tspan>, <tspan fill="#a0522d">'Up'</tspan>]:</text>
+
+      <text x="544" y="737" fill="#888888" text-anchor="end">31</text>
+      <text x="554" y="737">    d = deg[deg[<tspan fill="#a0522d">'sig'</tspan>] == key]</text>
+
+      <text x="544" y="749" fill="#888888" text-anchor="end">32</text>
+      <text x="554" y="749">    ax1.scatter(d[<tspan fill="#a0522d">'log2FoldChange'</tspan>], d[<tspan fill="#a0522d">'neglog10_padj'</tspan>], s=<tspan fill="#1565c0">18</tspan>, c=colors[key],</text>
+
+      <text x="544" y="761" fill="#888888" text-anchor="end">33</text>
+      <text x="554" y="761">                alpha=<tspan fill="#1565c0">0.8</tspan>, edgecolors=<tspan fill="#a0522d">'none'</tspan>, label=<tspan fill="#a0522d">f'{key} (n = {len(d):,})'</tspan>)</text>
+
+      <text x="544" y="773" fill="#888888" text-anchor="end">34</text>
+
+      <text x="544" y="785" fill="#888888" text-anchor="end">35</text>
+      <text x="554" y="785" fill="#2e7d32"># Threshold lines</text>
+
+      <text x="544" y="797" fill="#888888" text-anchor="end">36</text>
+      <text x="554" y="797">ax1.axhline(-np.log10(<tspan fill="#1565c0">0.05</tspan>), linestyle=<tspan fill="#a0522d">'--'</tspan>, color=<tspan fill="#a0522d">'black'</tspan>, linewidth=<tspan fill="#1565c0">1.2</tspan>)</text>
+
+      <text x="544" y="809" fill="#888888" text-anchor="end">37</text>
+      <text x="554" y="809">ax1.axvline(-<tspan fill="#1565c0">1</tspan>, linestyle=<tspan fill="#a0522d">'--'</tspan>, color=<tspan fill="#a0522d">'black'</tspan>, linewidth=<tspan fill="#1565c0">1.2</tspan>)</text>
+
+      <text x="544" y="821" fill="#888888" text-anchor="end">38</text>
+      <text x="554" y="821">ax1.axvline(<tspan fill="#1565c0">1</tspan>, linestyle=<tspan fill="#a0522d">'--'</tspan>, color=<tspan fill="#a0522d">'black'</tspan>, linewidth=<tspan fill="#1565c0">1.2</tspan>)</text>
+
+      <text x="544" y="833" fill="#888888" text-anchor="end">39</text>
+
+      <text x="544" y="845" fill="#888888" text-anchor="end">40</text>
+      <text x="554" y="845" fill="#2e7d32"># Annotate top 8 genes</text>
+
+      <text x="544" y="857" fill="#888888" text-anchor="end">41</text>
+      <text x="554" y="857">texts = []</text>
+
+      <text x="544" y="869" fill="#888888" text-anchor="end">42</text>
+      <text x="554" y="869"><tspan fill="#8e24aa">for</tspan> _, r <tspan fill="#8e24aa">in</tspan> top8.iterrows():</text>
+
+      <text x="544" y="881" fill="#888888" text-anchor="end">43</text>
+      <text x="554" y="881">    texts.append(ax1.text(r[<tspan fill="#a0522d">'log2FoldChange'</tspan>], r[<tspan fill="#a0522d">'neglog10_padj'</tspan>], r[<tspan fill="#a0522d">'gene'</tspan>],</text>
+
+      <text x="544" y="893" fill="#888888" text-anchor="end">44</text>
+      <text x="554" y="893">                          fontsize=<tspan fill="#1565c0">10</tspan>, weight=<tspan fill="#a0522d">'bold'</tspan>))</text>
+
+      <text x="544" y="905" fill="#888888" text-anchor="end">45</text>
+      <text x="554" y="905">adjust_text(texts, ax=ax1, arrowprops=<tspan fill="#8e24aa">dict</tspan>(arrowstyle=<tspan fill="#a0522d">'-&gt;'</tspan>, color=<tspan fill="#a0522d">'black'</tspan>, lw=<tspan fill="#1565c0">0.8</tspan>),</text>
+
+      <text x="544" y="917" fill="#888888" text-anchor="end">46</text>
+      <text x="554" y="917">             expand_points=(<tspan fill="#1565c0">1.2</tspan>, <tspan fill="#1565c0">1.4</tspan>), expand_text=(<tspan fill="#1565c0">1.2</tspan>, <tspan fill="#1565c0">1.4</tspan>))</text>
+
+      <text x="544" y="929" fill="#888888" text-anchor="end">47</text>
+
+      <text x="544" y="941" fill="#888888" text-anchor="end">48</text>
+      <text x="554" y="941">ax1.set_title(<tspan fill="#a0522d">'Panel A: Volcano Plot'</tspan>, fontsize=<tspan fill="#1565c0">18</tspan>, weight=<tspan fill="#a0522d">'bold'</tspan>)</text>
+
+      <text x="544" y="953" fill="#888888" text-anchor="end">49</text>
+      <text x="554" y="953">ax1.set_xlabel(<tspan fill="#a0522d">'log2FoldChange'</tspan>, fontsize=<tspan fill="#1565c0">13</tspan>)</text>
+
+      <text x="544" y="965" fill="#888888" text-anchor="end">50</text>
+      <text x="554" y="965">ax1.set_ylabel(<tspan fill="#a0522d">'-log10(padj)'</tspan>, fontsize=<tspan fill="#1565c0">13</tspan>)</text>
+
+      <text x="544" y="977" fill="#888888" text-anchor="end">51</text>
+      <text x="554" y="977">ax1.set_xlim(-<tspan fill="#1565c0">5</tspan>, <tspan fill="#1565c0">5</tspan>)</text>
+
+      <text x="544" y="989" fill="#888888" text-anchor="end">52</text>
+      <text x="554" y="989">ax1.set_ylim(<tspan fill="#1565c0">0</tspan>, <tspan fill="#1565c0">20</tspan>)</text>
+    </g>
+
+    <!-- Column 3: Lines 55 to 84 -->
+    <g font-family="Courier New, Consolas, monospace" font-size="8.6" fill="#333333">
+      <text x="1075" y="665" fill="#888888" text-anchor="end">55</text>
+      <text x="1085" y="665" fill="#2e7d32"># ---------- Panel B: Enrichment Bubble Plot ----------</text>
+
+      <text x="1075" y="677" fill="#888888" text-anchor="end">56</text>
+      <text x="1085" y="677" fill="#2e7d32"># Ensure required columns</text>
+
+      <text x="1075" y="689" fill="#888888" text-anchor="end">57</text>
+      <text x="1085" y="689">go = go.copy()</text>
+
+      <text x="1075" y="701" fill="#888888" text-anchor="end">58</text>
+      <text x="1085" y="701">go = go.sort_values(<tspan fill="#a0522d">'GeneRatio'</tspan>, ascending=<tspan fill="#8e24aa">False</tspan>)</text>
+
+      <text x="1075" y="713" fill="#888888" text-anchor="end">59</text>
+
+      <text x="1075" y="725" fill="#888888" text-anchor="end">60</text>
+      <text x="1085" y="725" fill="#2e7d32"># Bubble plot</text>
+
+      <text x="1075" y="737" fill="#888888" text-anchor="end">61</text>
+      <text x="1085" y="737">sc = ax2.scatter(go[<tspan fill="#a0522d">'GeneRatio'</tspan>], go[<tspan fill="#a0522d">'Pathway'</tspan>], s=go[<tspan fill="#a0522d">'Count'</tspan>] * <tspan fill="#1565c0">12</tspan>,</text>
+
+      <text x="1075" y="749" fill="#888888" text-anchor="end">62</text>
+      <text x="1085" y="749">                 c=go[<tspan fill="#a0522d">'neglog10_FDR'</tspan>], cmap=<tspan fill="#a0522d">'viridis'</tspan>, vmin=<tspan fill="#1565c0">2</tspan>, vmax=<tspan fill="#1565c0">12</tspan>, alpha=<tspan fill="#1565c0">0.9</tspan>)</text>
+
+      <text x="1075" y="761" fill="#888888" text-anchor="end">63</text>
+      <text x="1085" y="761">ax2.set_title(<tspan fill="#a0522d">'Panel B: Enrichment Bubble Plot'</tspan>, fontsize=<tspan fill="#1565c0">18</tspan>, weight=<tspan fill="#a0522d">'bold'</tspan>)</text>
+
+      <text x="1075" y="773" fill="#888888" text-anchor="end">64</text>
+      <text x="1085" y="773">ax2.set_xlabel(<tspan fill="#a0522d">'GeneRatio'</tspan>, fontsize=<tspan fill="#1565c0">13</tspan>)</text>
+
+      <text x="1075" y="785" fill="#888888" text-anchor="end">65</text>
+      <text x="1085" y="785">ax2.set_xlim(<tspan fill="#1565c0">0.02</tspan>, <tspan fill="#1565c0">0.3</tspan>), fontsize=<tspan fill="#1565c0">12</tspan>)</text>
+
+      <text x="1075" y="797" fill="#888888" text-anchor="end">66</text>
+
+      <text x="1075" y="809" fill="#888888" text-anchor="end">67</text>
+      <text x="1085" y="809" fill="#2e7d32"># Colorbar</text>
+
+      <text x="1075" y="821" fill="#888888" text-anchor="end">68</text>
+      <text x="1085" y="821">cbar = fig.colorbar(sc, ax=ax2, pad=<tspan fill="#1565c0">0.02</tspan>)</text>
+
+      <text x="1075" y="833" fill="#888888" text-anchor="end">69</text>
+      <text x="1085" y="833">cbar.set_label(<tspan fill="#a0522d">'-log10(FDR)'</tspan>, fontsize=<tspan fill="#1565c0">12</tspan>)</text>
+
+      <text x="1075" y="845" fill="#888888" text-anchor="end">70</text>
+
+      <text x="1075" y="857" fill="#888888" text-anchor="end">71</text>
+      <text x="1085" y="857" fill="#2e7d32"># Legend 1: Count</text>
+
+      <text x="1075" y="869" fill="#888888" text-anchor="end">72</text>
+      <text x="1085" y="869"><tspan fill="#8e24aa">from</tspan> matplotlib.lines <tspan fill="#8e24aa">import</tspan> Line2D</text>
+
+      <text x="1075" y="881" fill="#888888" text-anchor="end">73</text>
+      <text x="1085" y="881">sizes = [<tspan fill="#1565c0">8</tspan>, <tspan fill="#1565c0">12</tspan>, <tspan fill="#1565c0">16</tspan>, <tspan fill="#1565c0">20</tspan>, <tspan fill="#1565c0">24</tspan>]</text>
+
+      <text x="1075" y="893" fill="#888888" text-anchor="end">74</text>
+      <text x="1085" y="893">handles = [plt.scatter([], [], s=sz*<tspan fill="#1565c0">12</tspan>, c=<tspan fill="#a0522d">'gray'</tspan>, edgecolors=<tspan fill="#a0522d">'black'</tspan>)</text>
+
+      <text x="1075" y="905" fill="#888888" text-anchor="end">75</text>
+      <text x="1085" y="905">           for sz in sizes]</text>
+
+      <text x="1075" y="917" fill="#888888" text-anchor="end">76</text>
+      <text x="1085" y="917">ax2.legend(handles, sizes, title=<tspan fill="#a0522d">'Count'</tspan>, loc=<tspan fill="#a0522d">'upper center'</tspan>,</text>
+
+      <text x="1075" y="929" fill="#888888" text-anchor="end">77</text>
+      <text x="1085" y="929">           bbox_to_anchor=(<tspan fill="#1565c0">0.5</tspan>, -<tspan fill="#1565c0">0.25</tspan>), frameon=<tspan fill="#8e24aa">True</tspan>,</text>
+
+      <text x="1075" y="941" fill="#888888" text-anchor="end">78</text>
+      <text x="1085" y="941">           title_fontsize=<tspan fill="#1565c0">12</tspan>)</text>
+
+      <text x="1075" y="953" fill="#888888" text-anchor="end">79</text>
+      <text x="1085" y="953">plt.tight_layout()</text>
+
+      <text x="1075" y="965" fill="#888888" text-anchor="end">80</text>
+      <text x="1085" y="965">plt.savefig(<tspan fill="#a0522d">'DEG_and_Enrichment.pdf'</tspan>, dpi=<tspan fill="#1565c0">300</tspan>, bbox_inches=<tspan fill="#a0522d">'tight'</tspan>)</text>
+
+      <text x="1075" y="977" fill="#888888" text-anchor="end">81</text>
+      <text x="1085" y="977" fill="#2e7d32"># Or: plt.savefig('DEG_and_Enrichment.svg', bbox_inches='tight')</text>
+
+      <text x="1075" y="989" fill="#888888" text-anchor="end">82</text>
+      <text x="1085" y="989">plt.show()</text>
+    </g>
+  </g>
+</svg>

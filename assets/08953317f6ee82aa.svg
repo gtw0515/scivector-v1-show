@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" font-family="Inter, Arial, Helvetica, sans-serif" shape-rendering="geometricPrecision">
+  <title>EGFR signaling pathway and cellular response</title>
+  <desc>Publication diagram showing EGFR dimerization, PI3K and AKT signaling, TSC1/TSC2 and mTOR regulation, STAT3 nuclear transcription, and a color-coded legend.</desc>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 13 13" refX="11" refY="6.5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <path d="M0 0 L13 6.5 L0 13 Z" fill="#080808"/>
+    </marker>
+    <radialGradient id="ligand-gradient" cx="34%" cy="24%" r="78%">
+      <stop offset="0" stop-color="#69a9ec"/>
+      <stop offset="0.5" stop-color="#4389df"/>
+      <stop offset="1" stop-color="#1d5fc7"/>
+    </radialGradient>
+    <pattern id="lipid-bilayer" x="0" y="0" width="16" height="82" patternUnits="userSpaceOnUse" patternTransform="translate(0 182)" viewBox="0 0 16 82">
+      <path d="M5.5 18 L2.8 68 M8 19 L8 68 M10.5 18 L13.2 68" fill="none" stroke="#e3e3e6" stroke-width="1.15"/>
+      <circle cx="8" cy="12" r="8.2" fill="#d9d9de" stroke="#505057" stroke-width="1.45"/>
+      <circle cx="8" cy="77" r="8.2" fill="#d9d9de" stroke="#505057" stroke-width="1.45"/>
+    </pattern>
+  </defs>
+
+  <rect id="background" x="0" y="0" width="1536" height="1024" fill="#ffffff"/>
+
+  <g id="nucleus-region">
+    <path d="M0 858 C101 795 213 730 339 733 C541 736 711 833 820 1024 L0 1024 Z" fill="#e5e1f1" stroke="#c8bfe4" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M0 858 C101 795 213 730 339 733 C541 736 711 833 820 1024" fill="none" stroke="#9e93c6" stroke-width="4" stroke-linecap="round"/>
+    <g id="nuclear-pores" fill="#c6bae2" stroke="#766b98" stroke-width="2">
+      <rect x="48.5" y="791" width="15" height="33" rx="7.5" transform="rotate(-28 56 807.5)"/>
+      <rect x="61.5" y="796" width="15" height="33" rx="7.5" transform="rotate(-28 69 812.5)"/>
+      <rect x="175.5" y="744" width="15" height="34" rx="7.5" transform="rotate(-22 183 761)"/>
+      <rect x="189.5" y="748" width="15" height="34" rx="7.5" transform="rotate(-22 197 765)"/>
+      <rect x="314.5" y="725" width="14" height="34" rx="7" transform="rotate(6 321.5 742)"/>
+      <rect x="336.5" y="726" width="14" height="34" rx="7" transform="rotate(6 343.5 743)"/>
+      <rect x="482.5" y="744" width="15" height="34" rx="7.5" transform="rotate(-17 490 761)"/>
+      <rect x="498.5" y="748" width="15" height="34" rx="7.5" transform="rotate(-17 506 765)"/>
+      <rect x="611.5" y="792" width="15" height="34" rx="7.5" transform="rotate(-38 619 809)"/>
+      <rect x="627.5" y="797" width="15" height="34" rx="7.5" transform="rotate(-38 635 814)"/>
+      <rect x="737.5" y="894" width="15" height="34" rx="7.5" transform="rotate(39 745 911)"/>
+      <rect x="752.5" y="899" width="15" height="34" rx="7.5" transform="rotate(39 760 916)"/>
+    </g>
+  </g>
+
+  <g id="plasma-membrane">
+    <rect x="0" y="182" width="1536" height="84" fill="url(#lipid-bilayer)"/>
+  </g>
+
+  <g id="compartment-labels">
+    <rect x="9" y="10" width="263" height="40" rx="14" fill="#d0d0d0"/>
+    <text x="140" y="39" text-anchor="middle" font-size="25" font-weight="700" fill="#090909">Extracellular Space</text>
+
+    <rect x="7" y="204" width="165" height="56" rx="14" fill="#d0d0d0"/>
+    <text x="89.5" y="228" text-anchor="middle" font-size="25" font-weight="700" fill="#090909">Plasma</text>
+    <text x="89.5" y="254" text-anchor="middle" font-size="25" font-weight="700" fill="#090909">Membrane</text>
+
+    <rect x="8" y="385" width="165" height="41" rx="13" fill="#d0d0d0"/>
+    <text x="90.5" y="414" text-anchor="middle" font-size="25" font-weight="700" fill="#090909">Cytoplasm</text>
+
+    <rect x="24" y="879" width="151" height="44" rx="13" fill="#d0d0d0"/>
+    <text x="99.5" y="908" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">Nucleus</text>
+  </g>
+
+  <g id="egfr-ligand-and-activation">
+    <circle cx="141" cy="121" r="29" fill="#1e68d9" stroke="#d9c000" stroke-width="2"/>
+    <text x="141" y="129" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">EGF</text>
+
+    <text x="232" y="87" text-anchor="middle" font-size="20" font-weight="700" fill="#090909">Binds /</text>
+    <text x="232" y="111" text-anchor="middle" font-size="20" font-weight="700" fill="#090909">Activates</text>
+    <path d="M177 122 C211 121 247 127 282 145" fill="none" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <text x="326" y="91" text-anchor="middle" font-size="26" font-weight="700" fill="#090909">EGFR</text>
+
+    <g id="inactive-egfr">
+      <path d="M316 156 L316 278 Q316 285 322 285 Q328 285 328 278 L328 156 Z" fill="#9fc9e8" stroke="#37668e" stroke-width="2.5"/>
+      <path d="M302 113 C295 125 296 144 304 153 C313 164 331 164 341 152 C350 141 353 123 347 113" fill="none" stroke="#37668e" stroke-width="17" stroke-linecap="round"/>
+      <path d="M302 113 C295 125 296 144 304 153 C313 164 331 164 341 152 C350 141 353 123 347 113" fill="none" stroke="#9fc9e8" stroke-width="13" stroke-linecap="round"/>
+    </g>
+
+    <text x="452" y="123" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Dimerization &amp;</text>
+    <text x="452" y="147" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Autophosphorylation</text>
+    <line x1="360" y1="161" x2="550" y2="161" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+  </g>
+
+  <g id="phosphorylated-egfr-dimer">
+    <text x="605" y="49" text-anchor="middle" font-size="26" font-weight="700" fill="#090909">p-EGFR</text>
+    <text x="605" y="75" text-anchor="middle" font-size="26" font-weight="700" fill="#090909">(EGFR dimer)</text>
+
+    <path d="M576 157 L576 299 Q576 307 582 307 Q588 307 588 299 L588 157 Z" fill="#9fc9e8" stroke="#37668e" stroke-width="2.5"/>
+    <path d="M636 157 L636 299 Q636 307 642 307 Q648 307 648 299 L648 157 Z" fill="#9fc9e8" stroke="#37668e" stroke-width="2.5"/>
+
+    <path d="M562 113 C555 125 556 144 564 153 C573 164 591 164 601 152 C610 141 613 123 607 113" fill="none" stroke="#37668e" stroke-width="17" stroke-linecap="round"/>
+    <path d="M562 113 C555 125 556 144 564 153 C573 164 591 164 601 152 C610 141 613 123 607 113" fill="none" stroke="#9fc9e8" stroke-width="13" stroke-linecap="round"/>
+    <path d="M622 113 C615 125 616 144 624 153 C633 164 651 164 661 152 C670 141 673 123 667 113" fill="none" stroke="#37668e" stroke-width="17" stroke-linecap="round"/>
+    <path d="M622 113 C615 125 616 144 624 153 C633 164 651 164 661 152 C670 141 673 123 667 113" fill="none" stroke="#9fc9e8" stroke-width="13" stroke-linecap="round"/>
+
+    <circle cx="584" cy="109" r="20" fill="url(#ligand-gradient)" stroke="#245381" stroke-width="2.4"/>
+    <circle cx="644" cy="109" r="20" fill="url(#ligand-gradient)" stroke="#245381" stroke-width="2.4"/>
+
+    <circle cx="584" cy="275" r="19" fill="#ffdc00" stroke="#111111" stroke-width="2.5"/>
+    <g class="scivector-math" data-latex="P" data-x="584" data-y="283" data-font-size="25" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="P" transform="translate(574.6125, 283) scale(0.025)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/></g></g></g></g>
+    <circle cx="641" cy="275" r="19" fill="#ffdc00" stroke="#111111" stroke-width="2.5"/>
+    <g class="scivector-math" data-latex="P" data-x="641" data-y="283" data-font-size="25" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="P" transform="translate(631.6125, 283) scale(0.025)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/></g></g></g></g>
+  </g>
+
+  <g id="pi3k-pip-pathway">
+    <text x="727" y="297" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Activates</text>
+    <line x1="662" y1="308" x2="795" y2="308" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <rect x="802" y="280" width="101" height="52" rx="10" fill="#72a9dc" stroke="#050505" stroke-width="2.8"/>
+    <text x="852.5" y="316" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">PI3K</text>
+
+    <text x="990" y="222" text-anchor="middle" font-size="19" font-weight="700" fill="#090909">Catalyzes</text>
+    <g class="scivector-math" data-latex="\mathrm{PIP2}\rightarrow\mathrm{PIP3}" data-x="990" data-y="242" data-font-size="18" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="PIP2 → PIP3" transform="translate(935.9856, 242) scale(0.018)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="TeXAtom" data-mjx-texclass="ORD"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/></g></g><g data-mml-node="mo" transform="translate(2500.8,0)"><path data-c="2192" d="M56 237T56 250T70 270H835Q719 357 692 493Q692 494 692 496T691 499Q691 511 708 511H711Q720 511 723 510T729 506T732 497T735 481T743 456Q765 389 816 336T935 261Q944 258 944 250Q944 244 939 241T915 231T877 212Q836 186 806 152T761 85T740 35T732 4Q730 -6 727 -8T711 -11Q691 -11 691 0Q691 7 696 25Q728 151 835 230H70Q56 237 56 250Z"/></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(3778.6,0)"><g data-mml-node="mi"><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z"/><path data-c="49" d="M328 0Q307 3 180 3T32 0H21V46H43Q92 46 106 49T126 60Q128 63 128 342Q128 620 126 623Q122 628 118 630T96 635T43 637H21V683H32Q53 680 180 680T328 683H339V637H317Q268 637 254 634T234 623Q232 620 232 342Q232 63 234 60Q238 55 242 53T264 48T317 46H339V0H328Z" transform="translate(681,0)"/><path data-c="50" d="M130 622Q123 629 119 631T103 634T60 637H27V683H214Q237 683 276 683T331 684Q419 684 471 671T567 616Q624 563 624 489Q624 421 573 372T451 307Q429 302 328 301H234V181Q234 62 237 58Q245 47 304 46H337V0H326Q305 3 182 3Q47 3 38 0H27V46H60Q102 47 111 49T130 61V622ZM507 488Q507 514 506 528T500 564T483 597T450 620T397 635Q385 637 307 637H286Q237 637 234 628Q231 624 231 483V342H302H339Q390 342 423 349T481 382Q507 411 507 488Z" transform="translate(1042,0)"/></g><g data-mml-node="mn" transform="translate(1723,0)"><path data-c="33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/></g></g></g></g></g>
+
+    <line x1="909" y1="292" x2="1069" y2="292" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <g id="pip2-lipids" stroke="#44444a" stroke-width="1.4">
+      <line x1="1093" y1="238" x2="1093" y2="266"/>
+      <line x1="1110" y1="238" x2="1110" y2="266"/>
+      <line x1="1127" y1="238" x2="1127" y2="266"/>
+      <circle cx="1093" cy="235" r="5.2" fill="#dddddf"/>
+      <circle cx="1110" cy="235" r="5.2" fill="#dddddf"/>
+      <circle cx="1127" cy="235" r="5.2" fill="#dddddf"/>
+    </g>
+    <rect x="1077" y="266" width="65" height="42" rx="17" fill="#d1d1d1" stroke="#080808" stroke-width="2.5"/>
+    <text x="1109.5" y="295" text-anchor="middle" font-size="24" font-weight="700" fill="#090909">PIP2</text>
+
+    <line x1="1151" y1="287" x2="1218" y2="287" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <g id="pip3-lipids" stroke="#44444a" stroke-width="1.4">
+      <line x1="1245" y1="238" x2="1245" y2="266"/>
+      <line x1="1262" y1="238" x2="1262" y2="266"/>
+      <line x1="1279" y1="238" x2="1279" y2="266"/>
+      <circle cx="1245" cy="235" r="5.2" fill="#dddddf"/>
+      <circle cx="1262" cy="235" r="5.2" fill="#dddddf"/>
+      <circle cx="1279" cy="235" r="5.2" fill="#dddddf"/>
+    </g>
+    <rect x="1227" y="266" width="76" height="42" rx="17" fill="#79afdf" stroke="#080808" stroke-width="2.5"/>
+    <text x="1265" y="295" text-anchor="middle" font-size="24" font-weight="700" fill="#090909">PIP3</text>
+  </g>
+
+  <g id="drug-inhibition-and-kinase-signaling">
+    <text x="775" y="379" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Inhibits</text>
+    <line x1="837" y1="412" x2="837" y2="348" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+    <line x1="822" y1="348" x2="852" y2="348" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+    <polygon points="743,412 861,412 885,442 862,473 742,473 720,442" fill="#f23f3f" stroke="#080808" stroke-width="2.6" stroke-linejoin="round"/>
+    <text x="802" y="452" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">Drug-X</text>
+
+    <text x="1002" y="346" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Recruits</text>
+    <path d="M1237 310 C1168 303 1086 311 1040 371" fill="none" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <ellipse cx="1015" cy="410" rx="56" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="1015" y="419" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">PDK1</text>
+
+    <text x="1150" y="401" text-anchor="middle" font-size="20" font-weight="700" fill="#090909">Phosphorylates</text>
+    <line x1="1074" y1="410" x2="1223" y2="410" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <text x="1361" y="345" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Recruits</text>
+    <path d="M1279 310 C1292 330 1304 351 1313 374" fill="none" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <ellipse cx="1285" cy="410" rx="51" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="1285" y="419" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">AKT</text>
+
+    <line x1="1010" y1="452" x2="1010" y2="517" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <ellipse cx="998" cy="556" rx="60" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="995" y="565" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">p-AKT</text>
+    <circle cx="1050" cy="525" r="19" fill="#ffdc00" stroke="#111111" stroke-width="2.5"/>
+    <g class="scivector-math" data-latex="P" data-x="1050" data-y="533" data-font-size="25" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="P" transform="translate(1040.6125, 533) scale(0.025)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/></g></g></g></g>
+  </g>
+
+  <g id="foxo-tsc-mtor-pathway">
+    <text x="830" y="512" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">Inhibits</text>
+    <text x="830" y="536" text-anchor="middle" font-size="21" font-weight="700" fill="#090909">nuclear entry</text>
+
+    <ellipse cx="678" cy="555" rx="63" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="678" y="564" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">FOXO</text>
+
+    <line x1="928" y1="556" x2="758" y2="556" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+    <line x1="758" y1="541" x2="758" y2="571" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+
+    <text x="1003" y="622" text-anchor="start" font-size="21" font-weight="700" fill="#090909">Inhibits</text>
+    <line x1="978" y1="595" x2="978" y2="640" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+    <line x1="967" y1="640" x2="989" y2="640" stroke="#f32e2e" stroke-width="6" stroke-linecap="square"/>
+
+    <rect x="889" y="650" width="193" height="56" rx="28" fill="#c9c9c9" stroke="#080808" stroke-width="2.6"/>
+    <text x="985.5" y="686" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">TSC1/TSC2</text>
+
+    <text x="995" y="746" text-anchor="start" font-size="21" font-weight="700" fill="#090909">Inhibits</text>
+    <line x1="980" y1="720" x2="980" y2="767" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <rect x="893" y="779" width="183" height="57" rx="23" fill="#79afdf" stroke="#080808" stroke-width="2.6"/>
+    <text x="984.5" y="816" text-anchor="middle" font-size="28" font-weight="700" fill="#090909">mTORC1</text>
+
+    <text x="996" y="875" text-anchor="start" font-size="21" font-weight="700" fill="#090909">Promotes</text>
+    <line x1="979" y1="845" x2="979" y2="901" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+
+    <rect x="838" y="918" width="291" height="83" rx="20" fill="#79afdf" stroke="#080808" stroke-width="2.6"/>
+    <text x="983.5" y="952" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">Cell Growth /</text>
+    <text x="983.5" y="980" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">Protein Synthesis</text>
+  </g>
+
+  <g id="stat3-nuclear-transcription">
+    <ellipse cx="340" cy="552" rx="63" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="340" y="561" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">STAT3</text>
+
+    <text x="359" y="669" text-anchor="start" font-size="21" font-weight="700" fill="#090909">Translocates</text>
+    <line x1="340" y1="594" x2="340" y2="786" stroke="#080808" stroke-width="3.2" stroke-dasharray="10 9" marker-end="url(#arrowhead)"/>
+
+    <ellipse cx="338" cy="821" rx="62" ry="30" fill="#72a9dc" stroke="#080808" stroke-width="2.6"/>
+    <text x="338" y="830" text-anchor="middle" font-size="27" font-weight="700" fill="#090909">STAT3</text>
+
+    <line x1="340" y1="861" x2="340" y2="891" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+    <text x="354" y="878" text-anchor="start" font-size="21" font-weight="700" fill="#090909">Activates transcription</text>
+
+    <path d="M196 901 H577" fill="none" stroke="#080808" stroke-width="3"/>
+    <line x1="196" y1="901" x2="196" y2="941" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+    <line x1="390" y1="901" x2="390" y2="941" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+    <line x1="577" y1="901" x2="577" y2="941" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+    <path d="M132 975 H147 V940 H181" fill="none" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+    <path d="M322 975 H336 V940 H370" fill="none" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+    <path d="M509 975 H523 V940 H557" fill="none" stroke="#080808" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+    <rect x="156" y="955" width="109" height="42" rx="13" fill="#b6dbef" stroke="#080808" stroke-width="2.5"/>
+    <text x="210.5" y="984" text-anchor="middle" font-size="24" font-weight="700" fill="#090909">MYC</text>
+
+    <rect x="348" y="955" width="115" height="42" rx="13" fill="#b6dbef" stroke="#080808" stroke-width="2.5"/>
+    <text x="405.5" y="984" text-anchor="middle" font-size="24" font-weight="700" fill="#090909">CCND1</text>
+
+    <rect x="537" y="955" width="113" height="42" rx="13" fill="#b6dbef" stroke="#080808" stroke-width="2.5"/>
+    <text x="593.5" y="984" text-anchor="middle" font-size="24" font-weight="700" fill="#090909">BCL2</text>
+  </g>
+
+  <g id="legend">
+    <rect x="1160" y="550" width="367" height="459" rx="15" fill="#ffffff"/>
+    <path d="M1175 550 H1512 Q1527 550 1527 565 V594 H1160 V565 Q1160 550 1175 550 Z" fill="#2e5e96"/>
+    <line x1="1160" y1="594" x2="1527" y2="594" stroke="#111111" stroke-width="2"/>
+    <rect x="1160" y="550" width="367" height="459" rx="15" fill="none" stroke="#080808" stroke-width="2.8"/>
+    <text x="1184" y="580" text-anchor="start" font-size="25" font-weight="700" fill="#ffffff">Legend</text>
+
+    <line x1="1181" y1="615" x2="1239" y2="615" stroke="#080808" stroke-width="3.2" marker-end="url(#arrowhead)"/>
+    <text x="1257" y="621" text-anchor="start" font-size="20" font-weight="600" fill="#090909">= Activation / Promotion</text>
+
+    <line x1="1181" y1="643" x2="1234" y2="643" stroke="#f32e2e" stroke-width="5" stroke-linecap="square"/>
+    <line x1="1233" y1="633" x2="1233" y2="653" stroke="#f32e2e" stroke-width="5" stroke-linecap="square"/>
+    <text x="1257" y="649" text-anchor="start" font-size="20" font-weight="600" fill="#090909">= Inhibition</text>
+
+    <circle cx="1208" cy="677" r="16" fill="#ffdc00" stroke="#080808" stroke-width="2.3"/>
+    <g class="scivector-math" data-latex="P" data-x="1208" data-y="684" data-font-size="23" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="P" transform="translate(1199.3635, 684) scale(0.023)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/></g></g></g></g>
+    <text x="1257" y="683" text-anchor="start" font-size="20" font-weight="600" fill="#090909">= Phosphorylation</text>
+    <text x="1280" y="705" text-anchor="start" font-size="18" font-weight="600" fill="#090909">(e.g., p-EGFR, p-AKT)</text>
+
+    <line x1="1181" y1="717" x2="1239" y2="717" stroke="#080808" stroke-width="3.2" stroke-dasharray="9 8" marker-end="url(#arrowhead)"/>
+    <text x="1257" y="723" text-anchor="start" font-size="19" font-weight="600" fill="#090909">= Nuclear translocation</text>
+    <text x="1280" y="745" text-anchor="start" font-size="18" font-weight="600" fill="#090909">(e.g., STAT3)</text>
+
+    <line x1="1177" y1="759" x2="1520" y2="759" stroke="#111111" stroke-width="1.6"/>
+    <text x="1177" y="786" text-anchor="start" font-size="19" font-weight="700" fill="#090909">Color coding (components):</text>
+
+    <rect x="1178" y="802" width="58" height="28" rx="10" fill="#72a9dc" stroke="#080808" stroke-width="2"/>
+    <text x="1257" y="815" text-anchor="start" font-size="18" font-weight="600" fill="#090909">=</text>
+    <text x="1280" y="815" text-anchor="start" font-size="17.5" font-weight="600" fill="#090909">Proteins / signaling components</text>
+    <text x="1280" y="837" text-anchor="start" font-size="17.5" font-weight="600" fill="#090909">(e.g., EGFR, PI3K, PDK1, AKT,</text>
+    <text x="1280" y="858" text-anchor="start" font-size="17.5" font-weight="600" fill="#090909">mTORC1, STAT3, FOXO)</text>
+
+    <polygon points="1189,863 1225,863 1237,881 1225,899 1189,899 1177,881" fill="#f23f3f" stroke="#080808" stroke-width="2"/>
+    <text x="1257" y="876" text-anchor="start" font-size="18" font-weight="600" fill="#090909">=</text>
+    <text x="1280" y="876" text-anchor="start" font-size="18" font-weight="600" fill="#090909">Inhibitor / drug</text>
+    <text x="1280" y="897" text-anchor="start" font-size="17.5" font-weight="600" fill="#090909">(e.g., Drug-X)</text>
+
+    <circle cx="1208" cy="927" r="16" fill="#ffdc00" stroke="#080808" stroke-width="2.3"/>
+    <g class="scivector-math" data-latex="P" data-x="1208" data-y="934" data-font-size="23" data-text-anchor="middle" data-dominant-baseline="alphabetic" data-fill="#090909" data-math-display="inline" data-fallback="P" transform="translate(1199.3635, 934) scale(0.023)"><g stroke="#090909" fill="#090909" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><path data-c="1D443" d="M287 628Q287 635 230 637Q206 637 199 638T192 648Q192 649 194 659Q200 679 203 681T397 683Q587 682 600 680Q664 669 707 631T751 530Q751 453 685 389Q616 321 507 303Q500 302 402 301H307L277 182Q247 66 247 59Q247 55 248 54T255 50T272 48T305 46H336Q342 37 342 35Q342 19 335 5Q330 0 319 0Q316 0 282 1T182 2Q120 2 87 2T51 1Q33 1 33 11Q33 13 36 25Q40 41 44 43T67 46Q94 46 127 49Q141 52 146 61Q149 65 218 339T287 628ZM645 554Q645 567 643 575T634 597T609 619T560 635Q553 636 480 637Q463 637 445 637T416 636T404 636Q391 635 386 627Q384 621 367 550T332 412T314 344Q314 342 395 342H407H430Q542 342 590 392Q617 419 631 471T645 554Z"/></g></g></g></g>
+    <text x="1257" y="933" text-anchor="start" font-size="18" font-weight="600" fill="#090909">=</text>
+    <text x="1280" y="933" text-anchor="start" font-size="18" font-weight="600" fill="#090909">Phosphorylation site</text>
+
+    <rect x="1178" y="957" width="58" height="28" rx="11" fill="#c9c9c9" stroke="#080808" stroke-width="2"/>
+    <text x="1257" y="970" text-anchor="start" font-size="18" font-weight="600" fill="#090909">=</text>
+    <text x="1280" y="970" text-anchor="start" font-size="18" font-weight="600" fill="#090909">Regulatory complex</text>
+    <text x="1280" y="991" text-anchor="start" font-size="17.5" font-weight="600" fill="#090909">(e.g., TSC1/TSC2)</text>
+  </g>
+</svg>
